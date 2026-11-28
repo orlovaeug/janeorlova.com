@@ -1,5 +1,35 @@
 [
   {
+    "id": "gd78d962b3848",
+    "type": "nl",
+    "src": "RTL Nieuws",
+    "icon": "📺",
+    "title": "Jetten wil 'alles doen' om voor ASML schadelijke wet te voorkomen",
+    "date": "2026-11-28",
+    "sent": "u",
+    "link": "https://www.rtl.nl/nieuws/economie/artikel/5667706/komt-vs-met-nieuwe-exportbeperking-asml-jetten-wil-er-alles-tegen"
+  },
+  {
+    "id": "gd88cc3866556",
+    "type": "nl",
+    "src": "RTL Nieuws",
+    "icon": "📺",
+    "title": "Rob Goossens ziet dilemma in celebritystatus Rob Jetten en partner Nicolás Keenan",
+    "date": "2026-11-28",
+    "sent": "u",
+    "link": "https://www.rtl.nl/boulevard/artikel/5667695/rob-goossens-ziet-dilemma-celebritystatus-rob-jetten-en-nicolas-keenan"
+  },
+  {
+    "id": "g42f20d09a1bd",
+    "type": "intl",
+    "src": "De Dagelijkse Standaard",
+    "title": "Waterroof: kraanwater duurder en Heinen graait keihard mee - De Dagelijkse Standaard",
+    "date": "2026-11-28",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUm5LWUNQU25CNVF2UUFrQjhldVBMR0M0M0ZsVHpVczNaRlNyMzdGaExXQmdOMkxGbU9faTU5UmU3X2RMcVd5Q0NzaDE3bnkzN3RBc2J0ZHZzUkhLWjRNUjRYd21wYU43emVzSEFVSG9mWVJyY2RCYlBsbUdURExfVDhrUVRHTTc2MnlUM2t2ZkV3WU9lMFY1LTBxZUh3UmJXaTd0Y2VaYjVyX1I2RlE5TjFuTkMtWGY4U09PakxpblJEVUVtZnpr?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
     "id": "g7a4af0ddf39b",
     "type": "nl",
     "src": "AD",
@@ -170,6 +200,56 @@
     "date": "2026-11-27",
     "sent": "p",
     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14N29NM2lNamN6LVRnVVZJaU1HWW5lbFE5eDBsMDFJOFBDcklXa0haVzlMdlE1SVMyazZzbTJhSVl5QW5KN2RHRkx5ZFk3VkRzV2NJ?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gaf32d401e6b6",
+    "type": "nl",
+    "src": "AD.nl",
+    "title": "Geen akkoord over EU-begroting op ‘knetterende’ top in Brussel: Jetten verwacht ‘nieuw en beter’ voorstel van voorzitter Costa - AD.nl",
+    "date": "2026-11-27",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNazBOYlNEYUNMVURmVFhkN0RTVUxJek5sZXJiWmtMQlRwNGM0Qnl1alpXUUF4dngzamVZeThKT2Q1UEZnMFlwQU5tUG51eENqOHpYNlctV1RhQ2RTRVp5R3BXQi1wYkw4aEQxdFI2bm9qdnpWZnNFWnZxMC1TYmNVS2Qxb01XZzhDcHFOOFNtOF9YZXkxeklleC1RR01TYUJHNXhRWTlLcmhYY0xjZE1TamwtczJFSEl1V3RTYjl5ajVDQk5aOXNzNVg3WG1FMFRiV3FHMzJSaWpkS1ZQd1p2U09nUHpGeWFjbTlzYkQtMlBTdw?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g3dc29f49ed66",
+    "type": "nl",
+    "src": "ed.nl",
+    "title": "Premier Jetten wil ASML bespreken met Trump op G20 in Miami - ed.nl",
+    "date": "2026-11-27",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFZ6SVp1bUQ4ZG1FZlU2Z3pBdDJVQk9vbDRVcHB1eE9zWm5INGt6a0JlT0wyOW1QTVFGZUN1dFFJWmNWZjRURzlhMjdIWV9sZm5QN3VhcWNxTWc2UXFoRDJQQzRGVUVsZmpmYTZtUjBsS3BZeFBCRFlxcVRKenBFUklvaFVaSmZfdGhWMUxVM2RPRU50SE5R?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gf3d8cf27d31e",
+    "type": "nl",
+    "src": "WNL",
+    "title": "Jetten niet bang voor instabiliteit kabinet door VVD-onrust - WNL",
+    "date": "2026-11-27",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNYkNmWUlvb2djb0tpeVVQb3g5cmpvMHZCTXRKYzlsM3hjdDQ2bHRjbF96c1MybGRUN2hOekthNURNM3c1VzRwZy1LSmNBRHBPOHR0SEc5QjNQQ2syd1JfRXdxUnlFWFhKN0RBUEZGY3ZfSE5MZ0xtWGRrSmtOXzNSYjhPa0hvMF9OZVhPM213?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g88fa0ab65996",
+    "type": "intl",
+    "src": "De Dagelijkse Standaard",
+    "title": "3,2 miljard voor Montenegro en D66 wil Oekraïne in EU - De Dagelijkse Standaard",
+    "date": "2026-11-27",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHh5QVJtZjF3T1NlNGpDRzZ5anVCVTBHTGhQWi03aTRmOHFFQlp1S2dPSjdBejN2dDJ1U0IwLTQteENJM1RNMXJGVnF1Q0JNem1ETjZldk9OdHlpYjBGOEZHWjl6TXNpaHI4akVNazdEX2tMS0R6Z1VsYzE1MGFKQjhwR2JPX2ZCX2wxUVl2TkpHM0lRX25hQkRWaXB4dkJqbzRadnhhd081cTQ1Sk81cVpmWW5PYUJNcXJyUEZ5cw?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
+    "id": "g4c1c236e56b0",
+    "type": "intl",
+    "src": "Business AM",
+    "title": "Le Premier ministre néerlandais Jetten souhaite négocier avec Trump au sujet de la loi américaine sur les exportations de machines pour la fabrication de puces électroniques - Business AM",
+    "date": "2026-11-27",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxOaDBlbkRoUWh1SkZIdVJxeWdfSEZvMDRwQktteF91OWFPUHZMWGRUVloxQUd1YXhBUERnNkdrODl1b3VnSTdMd2N5S2lwNllPVnBDMDZ3VnUzUDctTW5tYmVTbE11WHd6Q0VsZExHRVhXNE5ESFJMZ3Q4NF9BZVE5dmNaX09BTmxCT1FWYmFsQUtXWTVXZm40NVU2MjloMnNzaDRycW9EWmp0LUZ6aElYUTZZWC1SSWhuMURLQXpFVWx6clE0N0l5WmtCVHJDUVVpV2ZJUFhyRElZM0FXRWY5aXBiNTJib1BxU2E0dWJqSDhLS3JGSFgwT1N6d1k2N3JjZVlFdHVCVUVmYXNMbE41bnVfV0xWS3J2ZWR6ZUV1S2N5LWVaWEE?oc=5",
     "flag": "🌍"
   },
   {
@@ -449,6 +529,66 @@
     "flag": "🇺🇦"
   },
   {
+    "id": "g446548bae85d",
+    "type": "intl",
+    "src": "Recharge News",
+    "title": "Dutch launch offshore wind tender: 'Important test for support level projects currently require' - Recharge News",
+    "date": "2026-11-26",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZDRfYmM5NHNhMmdveXo0ZWZRUGhqME01cHlkUkFZY2VSVS1CbUhVWXZMQXJGR1pYakV3c282dlJkcXVnSnJrTzBWT2pmVm1HY3N6WWQ4QWNLQmVkUWNPM3RuZFN5b19zbWlmZzZNd2J6WHVZY1R5OTV1TUVKNUU4QjRKWVE3cWNWSGNjYlZ0eUxBc2Z0SnJIUWlIbmk4NnZvQnpBRVBOSEZnSENKRWI4dEtORmJaeC1VY1A4MjBtZG5OLVFzekhubENSeFFFNGwxU2dHUVNGbGZkbnM?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "ge229d736c48b",
+    "type": "intl",
+    "src": "Європейська правда",
+    "title": "Netherlands joins Germany in backing proposal to link EU budget to Ukraine funding - Європейська правда",
+    "date": "2026-11-26",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBsa29JTjRBdlJzazE3SFREVmFvTW1SNm9Wckh5djMtX01KMjVQQXUzT2JtVlB1OFZiTzJLWDQzeld5YlZRZ1RzemZ1Qmp0MXV6NkdvNDUzd1ZDRldTWnpacUNVMjJyZVRoWHZSbVhDZ3o?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g088d5bdb4f14",
+    "type": "intl",
+    "src": "Hromadske",
+    "title": "Нідерланди підтримали вимогу Німеччини пов'язати ухвалення бюджету ЄС із фінансуванням України - Hromadske",
+    "date": "2026-11-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY2tXbF9KZzRaN1RqTDNwYWlOMUV0a3ppc19LVEIzVENOTEZQcFczY0ZnVG9MclgxWTk3RzRHbmNFbjFqbkU0azRrY0ZNOHAzX09ncjYyV3lWMndFUVU0bU9oeEc3eUw5VnpDQ2JtVV9WaXFXUl90dHI2elF5ZFpvUjhlQ0xSZmNBYUg1Zi1XaE4xMVFlVXBiM1B3Q1JKOHV3Ulo5ZXFYOGI1N1hnSHhldUQwckd1UC1xTHNRajBQQUR0VE5ic01oY2k5Vzk4bVdCaGxfM1R3Ml9MV2lHYmIw0gHfAUFVX3lxTE9ja1dsX0pnNFo3VGpMM3BhaU4xRXRremlzX0tUQjNUQ05MRlBwVzNjRmdUb0xyWDFZOTdHNEduY0VuMWpuRTRrNGtjRk04cDNfT2dyNjJXeVYyd0VRVTRtT2h4Rzd5TDlWekNDYm1VX1ZpcVdSX3R0cjZ6UXlkWm9SOGVDTFJmY0FhSDVmLVdoTjExUWVVcGIzUHdDUko4dXdSWjllcVg4YjU3WGdIeGV1RDByR3VQLXFMc1FqMFBBRHRUTmJzTWhjaTlXOThtV0JobF8zVHcyX0xXaUdiYjA?oc=5",
+    "flag": "🇺🇦"
+  },
+  {
+    "id": "gc72d9a18c212",
+    "type": "intl",
+    "src": "Korrespondent.net",
+    "title": "Нідерланди підтримали позицію Мерца щодо фінансування України - Korrespondent.net",
+    "date": "2026-11-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSWY4R2ZZSDNGWl9rWkVSTGd5SHFtQ3FDLTNqTDc3aExCdE5aaEMzc29HSGdxVlV2cHlEN2JkWHBtdVJsdFZHMkRjZjVNQXBjVVFoT19kR05PeDl0V0l1LXh3ellpeVFyb1VfaGhvREY3d2dkYVhMVXBPRy1KZkNMcXJDdDQ1N3k3TFFETmxsWWFTZWdKcmV3TVlXclJ3bmVISXA2QmZOQU9GQUE5czdJ0gGsAUFVX3lxTE5XTFFEY2xHU0tmOTluR1lnQ25qR0txeFdyeXI3VW15OWhoN3VpV1NsNGE0YndHRHJjVXc3dzJCTGp1dDVuQzhYUEdqSjhDamJCU2hIMWt2VFF1eF9SaFRQbDVrN1JvajFzdWJDMHlWQU00YklyTWlMbklsM0dRTFZVRjM4U3lsSzZVYXo4SmhCeVFVak1XZzJ6amNTSUtrOW9RdWhRWkNVWHVrRUg?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g560274e321d3",
+    "type": "intl",
+    "src": "MY.UA",
+    "title": "Нідерланди підтримали вимогу Німеччини: бюджет ЄС тільки з повною підтримкою України - MY.UA",
+    "date": "2026-11-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdjRuZFB5c05aTVU5VmNRWWFpc1BXVmtyMEZrcy0xTEVmZjd4dlZwME5rUjhuWG00LVhjYURHTmwteUw4WjZkeXk0YVRTbWloSks0bW92bkMxcXg4S3FENXFvY1JyUkRTUVJlcmtqRWV0aGoteW05QVFJM0FybDJzVU5oTzE0VHZOQzcwM0hET1FhMXRwVURsQXBfWGFCamc0c01UXzRSQXZvdFphSGZKT3d3X080M2cwb2N3OTI2WnRGVXRYZjBhY1Vn0gHLAUFVX3lxTE9IZWxGOVluLUprcDJwRTdMa3hzWmFXbDY4elNaODlQblM0eUdVTXE4ZS0xZDFpMEZHUVZiRXlVQjB6SDR2ZEs5b01hV2F5TFpGUTZtQjBJVGFTWm12eDhFY19zalFRVTVGVUFseUFnZG5HTm9aMnZaV3F1SjZtVlFmdUdWVzR0RGRSTVQ0QXpxM3dZcVFSZlhSS3c0ek9YTzdLdjl6S19XVFFWWTlqb081LWFyNXpvM3g3ZmNDUFcwbUE1U25zLXRnRzRv?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g5776f3670a0f",
+    "type": "intl",
+    "src": "MY.UA",
+    "title": "\"Жодних винятків щодо участі\": Нідерланди підтримали вимогу Німеччини блокувати бюджет ЄС без згоди всіх країн фінансувати Україну - MY.UA",
+    "date": "2026-11-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVGhYelhsZVh1TXg4MzNUaWlaMm1zY0VqM1l4YjZDcFU3bmdUTGhqY3BrN3NwRzZYeTUxQUpsdzdnb2VvRkdqcFZsNGRLNUZmVE8tYUg5SjJoQm4tUGpRbkVuT0pBeE9wTjB5ZDZsQjFZR1Q0MWlJUFhsVVpOak5RQ0Y3b19tSXg0Mjl6ZFpHN2ZfNjNDVzg3VlJKc2NxM1h1UXYxQUtVYjVLYW9IM3Ayck9hdWhGUTBkc1dzUDUwc0QtbGJEeXlJZldwdVM2WEdCSnM5c3dNOVVaaWJLa1Y0LXUyUDZQRkZ5OTNqYTRwM1ZGQVRGVmRLadIB_gFBVV95cUxNV2RPbjhpS1V0YU1OSEpQRTJubzlxSzYxT1NobTJmZnlBWEtxNkFvVWNfSERUdV9KOUVBR1hpQXk5ME5Rdi1Dak9Jc09UZFFOT2wzRGZCajlEdjZIVGR0dEhfYVhMVnpyVUZFYi1FVi1ZenpQemRfanc3M3ozbGd2dDVVMWxwRTBsQ1ZPdjVMOVMyQzdrZzVIVy1Remh5dTNkWWdaN3c4bTgzWlNqZzdRQkdqZTFiaVIza2pDbEZFZElmQ19aV3FaMDd2NTFVVnhJWHlSRkU2U2sycHNteWk1WUd1dGZMcEx2Z3F0U2ZDdjVFQVdrSG93MU1XaUlDUQ?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "gba067a831ff2",
     "type": "nl",
     "src": "Friesch Dagblad",
@@ -528,6 +668,16 @@
     "date": "2026-11-25",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVVF4eV90eXNQcW5hNWp2R2MxVUtDSXRvWlVwQVVRWWI2TnpNeklIaU9uOVdRTk1UT05vQ2VSMXpKbmVhVThSSG5RNjhaanNjdzkzSlhxT0JTcGRqYjlDNjBVR2FqZWJjWEVMWF9MSC0ySWwzSElsczZ1T3pxdld2dGx6Q0Y1Y3RwZ0tSRDZYM0U1ZzF6N3dNR3FxblpxcjkzSTZKcTA0QlU3MlA2RXF6am9nTHpjaEFtNjY0bF9zRFNxamtMbTdPMEE5REZZNEpPblNqdVBVNDV6SWFlS0VGbm5hbE5mWXhyb0Zj?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g335a437f19ac",
+    "type": "nl",
+    "src": "Headliner.nl",
+    "title": "Kabinet-Jetten speelt oorlog met de NAVO en wil in 2027 een grote rampenoefening voor heel Nederland - Headliner.nl",
+    "date": "2026-11-25",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWFFpQzFhY1BZMDNnMkt6VzlIaUdJYkNwVHpNSXVaR1VSNFVfWmhrS3Z3ck44SGpIME1QZV82djdOVnNOUWRQUV9LbVU2bW0xSEF4X3JwRFZsaHRFaXo0bTBUdnQyUVRnRnRwdUdua1l4TVRFQmRtelJHeEtocnFWQVNQVm5wemVMUmlhclFBZHlPbFdYdXRXUkxxYVY5OUp1dFMzQnh1T08zN2ZDb2IzZnc2dWZybEVZQ3BYMldzSWFrejNWeGtYNTN5b2F0N1AxYzd0NzBMNy1CN2lPaUQtYy02Mk1GYWtlWlJGUg?oc=5",
     "icon": "📰"
   },
   {
@@ -621,6 +771,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcEdac3p0MElKWjlFbjFFOU8wY1BmeC03Q1BGTldCLUttQ1B6U1A3dGNDaHozSjFpQTRsNVBZRmxsTVdLc0RUWEdCTmt1a0t3Q3EwWTFBLVktamZ3NE9WRnctN2NfejlIb1lOWjR3b2lTcVZnWEVKeHFfNmVqVlM5T1pTMG44M1hlN3Y1WTR6WlpQbVZSNFlPWWtEU2JLOGFlV21XYlYtN3JHNXFKdzFvc054TV9kdDl2?oc=5",
     "flag": "🇩🇪"
+  },
+  {
+    "id": "gaae948c48e99",
+    "type": "intl",
+    "src": "attitude.co.uk",
+    "title": "Dutch transgender activist Jason Bhugwandass dies aged 28 - attitude.co.uk",
+    "date": "2026-11-24",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMmNGMGJCaTNhaUppZl9oR0J4aXJhY3ZFQmxCVzFoQm1HWVNtbGZxbnMtM3JqdGx5YjlodXF3TElUNXhYT3FwSkFkY0RieEJ5aEUzMmQ0MEIycGxHOGxtbDg5SUFZZkJzdTBmNnpJNGtrbWRRQnVFa0ExMmp6M25uNUtPUW42a3Mta05NUXZtS280R2M?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "ge3a6492436c9",
@@ -1404,6 +1564,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZkpKZmg0ZHNYakJNNDVfRWo1UHBEYTVNcnNsa252ZG9NTHM0TkR5d3lLY0tZRUl3YjJkaU04SVQ1bGdJUEVCM24tX2xFSmJPcG52QjdrN042OXVHUFA3eDhnVjBiU2JPWm56RnZ5R19tRVdqVHNOZTQtSmVVWFM1UF9HNlUydG44cm5aU3h3R0pBOHNUMTZiLW9xRlpYRWw0MXhwWWRMRWUzUnNBT1ltdzJLU21iZWFfMnlEcy1xM2hoQdIBxwFBVV95cUxNY2ZwYWFIM3g1NFAxeVN2bnJKbmJKa0NQdk52Z1V4S1cxQ1k0eGdDZHJZa0N1cWtBbndMYnB3c0V6OFRxWkhWZHFiR0J3d01lVUo0M0NqNUIyclkwVXNhVDNJaUdCUlZKaUJUWXFDR3lRaVpHaGduYzRWcFc0elVyS0U0Q0VEbmZ3QlhoTnZDV05EZEhOcjlJNjUxRGt6ZTRvTnpZMV9PaVNfRmRhWUNRYWhnaGQ0ekpCOUVTYVhydmNXZHQ0TGVR?oc=5",
     "flag": "🇺🇦"
+  },
+  {
+    "id": "g3b2d4b09d2cc",
+    "type": "intl",
+    "src": "Espreso.tv",
+    "title": "Британія та Франція працюють над створенням багатонаціональних сил для посилення ЗСУ після перемир’я, – прем’єр Нідерландів - Espreso.tv",
+    "date": "2026-11-19",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNUVZsVFd6akNoZTF0YUx0SU1HMl9aaG9jNk5zbmRDQkRleDZRZl9tb1JQSE0weDkyOXByT2pCRVZPT29MTEg4UEtrR1BjYlBWbVhFVzJxUWtWeWQ0V013YnZqTW52dExFS3huY2dVSXpxdjl6azZoQlBlNlVUWEY1WHJSTnVobmdGV3loSlVJLVlGZzlGdVJVMXl3YVY0SXZjOTNNcjF3UFVWajU2VXhHcVU2Z1piT2NBWHEyTUZ3RlVxQTBzMXFPNUZWUW5oMWNxM2o2TkxmZzV0aExhbHBDOUFxX3FoREJlSDFSZTlNQ1kyZVE1T2Q2TNIB_gFBVV95cUxOY3pnS1kweWhvUkVHN3FvOE0tSXdiM1FmSHNfQkEzeFBOb2xPZDQyRnZmQTBBem5YNjU3RVBqSjY2cE8xY2VydWE1OWJrVmtUUjF6dlNvMjg3WnNQMTQ3UlFZRFAzWC1sQUFJSTlsQzM4ZHVoY1VFRHdwbEdrR1Z4WUNleGhiZlZrRVd3THhGVGhGeFZYMC00YkdHOFNqeHp3ekJWUnZwQjlXaW10bl9yMzByeWQySU5OY1pTQWtQb3U4QUpkYUVraG1jUko0T3FiSTV5T0xocEI0Q3NOVnRjM3dfdWZFd0JVZlA3UEk1d3B4Ujg1aGRJTHVBbHYzQQ?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "g3982dd2776b6",
@@ -2724,6 +2894,16 @@
     "date": "2026-11-16",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMXBvZDExaEZMNzFYSUU1emJ2RFREOEJXc0FoQUFneW9ZTDZzU0RLa2IydXlqWHZwQkJobHVxS25VLUVDZmZMNzVpTTRpX2x1cU13Wi1fMDhtMGVtX1huWTB0M1lXcWZTbGdfc1FJMWowQ1dyZ1FiZzkxR0RwOXZyUEN0dHV3bUdnaFNJSzdyV2E?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gb09ae34fce6c",
+    "type": "intl",
+    "src": "Yahoo News UK",
+    "title": "Dutch government collapse averted as feuding parties make up - Yahoo News UK",
+    "date": "2026-11-16",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZTdEUkNjejVCQ3pzNTdmNFRpT1lzUzVBM3hKUHp2QVFzZjRrLU1ieFVXWTUxVjNZdHBpQUctVEpHNDZtd0JWMlg1dWZ5SlBrMU0zM2JUaW04UlBGY21tQmEzbTI0M0thMmpOQ0hNS1hPTjh1Y3Z3SFA0YlVuUTVjcWpTYmlVMlFPbXc?oc=5",
     "flag": "🌍"
   },
   {
@@ -4654,6 +4834,16 @@
     "flag": "🌍"
   },
   {
+    "id": "g5d44189639d2",
+    "type": "intl",
+    "src": "Yahoo News UK",
+    "title": "Dutch PM: More talks needed to stave off government collapse - Yahoo News UK",
+    "date": "2026-11-13",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83M25CakpEY293Tnl5TnFPTE45YWlvOHlTU1Q0dC00aVdtbGF0dXZIZE5obksxS2lQbkZjWG1NYzVQNHlyVmNNNXdwdjZsbC1BT0lhR0h0U2NTTzRNbzBPaVBweXZjRWkzOWJpazM3a2dnc3hkMEE?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "gad56a21ce3be",
     "type": "nl",
     "src": "AD",
@@ -5467,6 +5657,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWU1sNGJmQzZ6eHdEOGUxaDlTa1E3SXQ2ZXVzMWNwTVdERzczbG9XUGpxU01LMWZfMy1WVF9nMXJMT2xpOTc3bUxSN0E4YkVLRTA2UTh5Z2ZHc0I3ZTRzRkEwUmZZLTJtM3ZvYTlNdHBzQW9icksxb3dtTlRDOWZ1Z3gxT2p5c0Jrb2puMVVLbVNibE1UdzZrckhRZkdEQ2JFWk4tTG1Ick1uUlNQR2txV05B?oc=5",
     "flag": "🇧🇪"
+  },
+  {
+    "id": "gdde678b518ea",
+    "type": "nl",
+    "src": "NU",
+    "title": "Video | Jetten wil serieuze doorstart kabinet: 'We hebben elkaar nodig' - NU",
+    "date": "2026-11-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0NVaXNKd1JLQ0hGT1VOd2FiSmxoVlcxeVgtejF5MGVXRlZBQ3lBM1hrMVJMak1HcXJqQ1lVdWhMSnVEVVcyR3pFTm94X2VqUmZWcmNZSlduc0EzSjkyd2VrU2RXY2FraGFjQXdLelFBV2FubVRUU050MkRKX1gxQncwZzJiSFppT1UyYmFrR085MGpSTzBvX3pQems?oc=5",
+    "icon": "📰"
   },
   {
     "id": "g83256ff71a69",
