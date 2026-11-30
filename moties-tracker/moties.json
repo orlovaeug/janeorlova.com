@@ -130255,7 +130255,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26139&did=2026D60610",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkca008fd503",
@@ -130269,7 +130269,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26142&did=2026D60613",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk8e8d63dd05",
@@ -130283,7 +130283,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26141&did=2026D60612",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk8ed4c74976",
@@ -130297,7 +130297,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26140&did=2026D60611",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkedcc021af1",
@@ -130311,7 +130311,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26137&did=2026D60608",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkd0dd065b42",
@@ -130325,7 +130325,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26138&did=2026D60609",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkd7d4c94f39",
@@ -130339,7 +130339,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26135&did=2026D60605",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk7f2e1c87aa",
@@ -130353,7 +130353,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26129&did=2026D60594",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk1c082ca805",
@@ -130367,7 +130367,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26130&did=2026D60595",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkf3958cf24f",
@@ -130381,7 +130381,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26132&did=2026D60599",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tke10321df5d",
@@ -130395,7 +130395,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26134&did=2026D60604",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tke53500ae4f",
@@ -130423,7 +130423,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26125&did=2026D60590",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk9abaf6e70e",
@@ -130437,7 +130437,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26128&did=2026D60593",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk64a2d7ecb0",
@@ -130451,7 +130451,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26127&did=2026D60592",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tke06d3df8bc",
@@ -130465,7 +130465,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26126&did=2026D60591",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk84dfc50239",
@@ -130479,7 +130479,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26123&did=2026D60588",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk8bd08550a3",
@@ -130493,7 +130493,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26124&did=2026D60589",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk0e987dc26b",
@@ -132735,6 +132735,384 @@
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26515&did=2026D61391",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tka2e8f83e06",
+    "titel": "Motie van de leden Beckerman en Bushoff - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "SP",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26866&did=2026D62213",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk0ac991238d",
+    "titel": "Motie van het lid Beckerman c.s. - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "SP",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26865&did=2026D62212",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk6bc5a57869",
+    "titel": "Motie van het lid Beckerman c.s. - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "SP",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26864&did=2026D62211",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkd6a022e446",
+    "titel": "Motie van het lid Vermeer - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "BBB",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26861&did=2026D62208",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk307737f891",
+    "titel": "Motie van het lid Bikker c.s. - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "CU",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26862&did=2026D62209",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkbf7cc42ffa",
+    "titel": "Motie van het lid Vermeer - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "BBB",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26860&did=2026D62207",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk3a944534bb",
+    "titel": "Motie van het lid Köse - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "D66",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "conform",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26859&did=2026D62206",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk0496401ae7",
+    "titel": "Motie van de leden Bushoff en Beckerman - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "GL-PvdA",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26858&did=2026D62205",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tke8844cb68e",
+    "titel": "Motie van de leden Bushoff en Beckerman - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "GL-PvdA",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26855&did=2026D62202",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkbb2cbe2e8d",
+    "titel": "Motie van de leden Bushoff en Beckerman - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "GL-PvdA",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26857&did=2026D62204",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkbdf1c80803",
+    "titel": "Motie van de leden Bushoff en Beckerman - Vaststelling van de begrotingsstaten van het Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (VII) voor het jaar 2027",
+    "indiener": "GL-PvdA",
+    "datum": "2026-11-30",
+    "thema": "Financiën",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26856&did=2026D62203",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkc3b7966ae8",
+    "titel": "Motie van het lid Van der Plas over een visie voor het bewaren en publiek toegankelijk maken van Nederlands digitaal erfgoed - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "BBB",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26813&did=2026D62092",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkc0010ca7d5",
+    "titel": "Motie van het lid Van der Plas over actuele en historische debatten in de Tweede Kamer zo veel mogelijk toegankelijk maken - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "BBB",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26815&did=2026D62095",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk841dd48c53",
+    "titel": "Motie van het lid Krul c.s. over voorstellen voor prominentie die zien op publieke en private mediadiensten - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "CDA",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "conform",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26812&did=2026D62091",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk8df685bc67",
+    "titel": "Motie van de leden Nanninga en Van der Plas over de reclamemogelijkheden voor de Ster niet verruimen - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "JA21",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26811&did=2026D62090",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk97668ce3ad",
+    "titel": "Motie van het lid Nanninga c.s. over het wetsvoorstel tot hervorming van de landelijke publieke omroep nog voor het zomerreces van 2027 bij de Tweede Kamer indienen - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "JA21",
+    "datum": "2026-11-30",
+    "thema": "Asiel & Migratie",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26810&did=2026D62089",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk142eb7388a",
+    "titel": "Motie van het lid Van der Maas c.s. over een bindende bovengrens voor de organisatiekosten van de NPO en de publieke omroepen - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "VVD",
+    "datum": "2026-11-30",
+    "thema": "Asiel & Migratie",
+    "status": "in_behandeling",
+    "alignment": "conform",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26809&did=2026D62088",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk11c813cf7e",
+    "titel": "Motie van het lid Van der Maas c.s. over afspraken maken met de NPO en de omroepen over besparingen op bestuur, directie en toezicht - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "VVD",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "conform",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26808&did=2026D62087",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk9fef71ed87",
+    "titel": "Motie van het lid Oualhadj over een samenwerkingsconvenant over de functie van de NOS als landelijke calamiteitenzender - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "D66",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "conform",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26807&did=2026D62086",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk6776bf777b",
+    "titel": "Motie van het lid Oualhadj over onderzoeken of de publieke omroep opgenomen zou moeten worden in de Wet weerbaarheid kritieke entiteiten - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "D66",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "conform",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26806&did=2026D62085",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkdf9fe6f767",
+    "titel": "Motie van het lid Oualhadj over een fiscale maatregel voor de versterking van de Nederlandse audiovisuele sector - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "D66",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "conform",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26805&did=2026D62084",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkd78ccbc17a",
+    "titel": "Motie van de leden Mohandis en Krul over inzichtelijk maken wat het betekent als in wet- en regelgeving een vast percentage wordt vastgelegd voor audiodescriptie - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "GL-PvdA",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26803&did=2026D62081",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk1dab3b5407",
+    "titel": "Motie van de leden Mohandis en Oualhadj over met concrete maatregelen toewerken naar een integraal mediabeleid - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "GL-PvdA",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26802&did=2026D62080",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk43d8fea2b1",
+    "titel": "Gewijzigde motie van het lid Dassen over in 2027 een investeringstop organiseren (t.v.v. 37020-XIII-74) - Vaststelling van de begrotingsstaten van het Ministerie van Economische Zaken en Klimaat (XIII) voor het jaar 2027",
+    "indiener": "Volt",
+    "datum": "2026-11-30",
+    "thema": "Klimaat & Energie",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26843&did=2026D62177",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkd6a1254dda",
+    "titel": "Gewijzigde motie van het lid Van den Berg over een SMR- of AMR-projectafspraak sluiten met de regio (t.v.v. 32645-180) - Kernenergie",
+    "indiener": "JA21",
+    "datum": "2026-11-30",
+    "thema": "Klimaat & Energie",
+    "status": "in_behandeling",
+    "alignment": "conform",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26838&did=2026D62165",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk0515939320",
+    "titel": "Gewijzigde motie van het lid Moorman c.s. over bij provincies aandacht vragen voor de ondersteuning van burgerinitiatieven gericht op de veiligheid en emancipatie van lhbtiq+ mensen (t.v.v. 37020-VIII-112) - Vaststelling van de begrotingsstaten van het Ministerie van Onderwijs, Cultuur en Wetenschap (VIII) voor het jaar 2027",
+    "indiener": "GL-PvdA",
+    "datum": "2026-11-30",
+    "thema": "Onderwijs",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26840&did=2026D62169",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkc0dd27fcf0",
+    "titel": "Gewijzigde motie van het lid Van der Plas over bestuursleden en leden van de expertpanels bij de autoriteit dierwaardige veehouderij selecteren op basis van aantoonbare relevante kennis en kunde (t.v.v. 37020-XIV-83) - Vaststelling van de begrotingsstaten van het Ministerie van Landbouw, Visserij, Voedselzekerheid en Natuur (XIV) en het Diergezondheidsfonds (F) voor het jaar 2027",
+    "indiener": "BBB",
+    "datum": "2026-11-30",
+    "thema": "Landbouw & Natuur",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z26740&did=2026D61927",
     "toelichting": "",
     "stemmen": {},
     "archief": false
