@@ -1,5 +1,37 @@
 [
   {
+    "id": "gd4558bf3864f",
+    "type": "nl",
+    "src": "Trouw",
+    "icon": "📰",
+    "title": "Jetten grijpt naar het wapen van Rutte",
+    "date": "2026-12-01",
+    "sent": "u",
+    "link": "https://www.trouw.nl/columnisten/jetten-grijpt-naar-het-wapen-van-rutte~bc98be9f/",
+    "lr": "left"
+  },
+  {
+    "id": "g584bf83aa8ac",
+    "type": "nl",
+    "src": "Trouw",
+    "title": "Jetten grijpt naar het wapen van Rutte - Trouw",
+    "date": "2026-12-01",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObmRIUVJXQW9MQ3RNYlBNekFCNU4zTC1TTjNIU2xtWl9qcVFFU0NMcFZvWldObEk3SlVjWkRPN20yQm4yOXFvdXRodThGVHJhZGNfRjFLczlyOHA5R0lEUEhZM0NTZjhmaUdfVHByTnh5bzBENGlURzBHOTZLQ1Y1QnJCSkNhVWVx?oc=5",
+    "icon": "📰",
+    "lr": "left"
+  },
+  {
+    "id": "g4ae8aeadf64d",
+    "type": "nl",
+    "src": "Het Parool",
+    "title": "‘De sfeer is echt omgeslagen’: Jetten neemt twee loodzware dossiers mee naar G20-top in Miami – Strafhof en ASML onder Amerikaanse druk - Het Parool",
+    "date": "2026-12-01",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOVVVmdHpBOFFkZ1RfbTNOYXNoeDRXbmQ2ckxaRFlFM0YwMENsUTNUVVY0T1ZadGt1UFBRdGZ0QjR4eUxsT0FfWTBjREN1YTdoV2Y4cGdtVFczdlYtOXNuMGpobVdkcEozRE5UMXRFUEdmU3o5b2w4ODFvY1J4cEJ3TzNzZEpCR0p4REF4WmctRG1kbmFmVkpwMHU4anROejVKeTRuaHhpWDdCdWxxdEd3T3F6UWtybnFETzRyMHJIX2RSWWtYYWRMRmhIYW5zZXg0MnR4clA0d0dnX2xGc1VZX2RMdGdwN24zalpib0M0R0d2R2FIUHF2MnRVS3hYdw?oc=5",
+    "icon": "📰"
+  },
+  {
     "id": "g3ea21bb348c5",
     "type": "blog",
     "src": "Follow the Money - Platform voor onderzoeksjournalistiek",
@@ -141,6 +173,16 @@
     "sent": "n",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHJMUktnNk5SN1R3dkx1Yks0QkQwbkFRUTRodllkbldKX3V4ZEZQLTZURmNjWmJ2NTU3Q2lueS1yaV9QcXBYeWVOR3hFSFVKcF9QVldFWkhhSHJKRXJPMEJoa1BaWWlaWmg2bnN3aE1EbzBDbUlDOFFJelVYWDR2NTRlWFJkS0dFaGt3eDctUVI2QXB5X3AyaVVOU053N1RMc182UkZQU3dYeHZxTnc?oc=5",
     "flag": "🇩🇪"
+  },
+  {
+    "id": "gccdfa760e2ab",
+    "type": "nl",
+    "src": "RTL.nl",
+    "title": "Jetten wil 'alles doen' om voor ASML schadelijke wet te voorkomen - RTL.nl",
+    "date": "2026-11-28",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQajZOMmxKbl8zaWRjbnNRdmJyeGRqSjMxUkhoVjRsRnZKWF9hMmRYd3dhY2hqSzNGOXktampzdFVFUnE1NThkVk5PNXZQdzlZVGpzbkVLWkRhSkdJT3dVMWlIVUdFX21VSy10LVhWbUZZVzFBZDZHMk5GQlNtZVRRa2JnZTRkSUk0YlZpXzFMTjBDb3EwY3RYaUNKSm1VemVzYlBoR0EzR0VXNTEwcDUtZWZIbDUtOWs?oc=5",
+    "icon": "📰"
   },
   {
     "id": "g7a4af0ddf39b",
@@ -404,6 +446,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE85a0R0OEZiS2RXS1NhVDRsbC1pcThYTldKOE5xWU5Bbm13Rkx0Vmx5NUc3ckpNWm8wYlczbFRhY3ZwaUxDX0dPSzFOeEVzamtKUDZSczdsUy1jN1dIVV9fNVdzU1Mtd3JTSWw5blA2RE5ZdHhpdHc?oc=5",
     "flag": "🌍"
+  },
+  {
+    "id": "gdaa99202a14a",
+    "type": "nl",
+    "src": "ed.nl",
+    "title": "Geen akkoord over EU-begroting op ‘knetterende’ top in Brussel: Jetten verwacht ‘nieuw en beter’ voorstel van voorzitter Costa - ed.nl",
+    "date": "2026-11-27",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQR2NNWXpiMndPNzFtaUlBR193ZWVDZEZQTUNubEswY2JBcHJKX29EUHprb2FuMlk1VGNuZXExQ1pZVS1lNEt0OFJvOGZPSmxRWWdXY29TU0xoS21WRmhoQlZ2a0RMV2g3RGZYdF90bXNOWTlHNGlWREdWSTQzSzl6dUNzZDdOaFJjNWhJZ3VJbWxRbUtzZ2doUDZvaWpJT2NYdVJRMVNKQndYRGlkdEFMV3F3Mmg3bFRXdWtJMF8yU0dlSW8yNXpNTVVBS0h4Z0tXV3RoU1lFODYtQXdWcm5SUGhoT2JKU2daVEV4YkFmczNOUQ?oc=5",
+    "icon": "📰"
   },
   {
     "id": "g0c7e81d6d5a6",
@@ -752,6 +804,16 @@
     "flag": "🌍"
   },
   {
+    "id": "gb3678420e5d8",
+    "type": "intl",
+    "src": "Reuters Connect",
+    "title": "Licensable picture: BELGIUM-BRUSSELS-EUROPEAN COUNCIL-PRIME MINISTER-ROB JETTEN - Reuters Connect",
+    "date": "2026-11-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRmk0X19kc3VMVDVGUmxTd25ZQzRtZlI2UVBrcTBCUzNHTTR3X2VvX1NCS3E2MFlYZFl2YkZmWURKanphNGM4clJjWTBWTV9WdGwyc2pkTnFublhDX2dETl9ERWIyTXdzYnlhWlhxMmQ1aHRRenVQZnVUblUzQnZOQm8wWFZBTi1ndWtabDFGX0d0cFZVQW83YzJpcVZUN1Jwd01LNkV1OEsyd1ZYTW1Sem52QmRFdnNFb3laNGdnM01YNjNFaHVjRVQxSlZYQXo0Q05ncE0ycDBSY3VtN2QtcmM5MHdzSUl1VkFBRzJucw?oc=5",
+    "flag": "🇺🇸"
+  },
+  {
     "id": "gba067a831ff2",
     "type": "nl",
     "src": "Friesch Dagblad",
@@ -842,6 +904,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWFFpQzFhY1BZMDNnMkt6VzlIaUdJYkNwVHpNSXVaR1VSNFVfWmhrS3Z3ck44SGpIME1QZV82djdOVnNOUWRQUV9LbVU2bW0xSEF4X3JwRFZsaHRFaXo0bTBUdnQyUVRnRnRwdUdua1l4TVRFQmRtelJHeEtocnFWQVNQVm5wemVMUmlhclFBZHlPbFdYdXRXUkxxYVY5OUp1dFMzQnh1T08zN2ZDb2IzZnc2dWZybEVZQ3BYMldzSWFrejNWeGtYNTN5b2F0N1AxYzd0NzBMNy1CN2lPaUQtYy02Mk1GYWtlWlJGUg?oc=5",
     "icon": "📰"
+  },
+  {
+    "id": "g716c4418e3cc",
+    "type": "intl",
+    "src": "NL Times",
+    "title": "Netherlands on course to breach EU spending rules, Commission warns - NL Times",
+    "date": "2026-11-25",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZnNZZW93b2RwWEZOR1BweEhzS2RjekROdUxrZHRjd0MxaVZySElPa0I2cDFsNVFURzhqcE5iREtUU0Z5RF80NFhWZUtiTmJTUXJSQ3dtZTNlQ3pmQ21XRHM2TmF1Vng0Wi1VZUpaREVBTDBqWjVxaHNrbDQ1VFlGdnBmLVlweVprbFlNWEdKeXBIZmh3?oc=5",
+    "flag": "🇬🇧"
   },
   {
     "id": "geaa16f931e7e",
@@ -1047,6 +1119,16 @@
     "sent": "n",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVGktQkZMbmlMU0ttVFdodktpMnJXSFVFZGVHTW9vcVpSeXgxT2tEOERkSXVxYzRnOEU0SVNQRElhYW1vS3RXNFEyUDdIZ0tiZVNodk8tVVVBblV6WTBOU21ZeVB4YVNTVThXX1NUYVdGbHg5T0V1ZWlCMWpWay1SWFViYVZwbXRReVNQclE5NXBJTVVWNVJjN1RCdWNvVnZLNkgzVl9XTjFIUkZRV2ZaTTdGaDdkajQ?oc=5",
     "icon": "📰"
+  },
+  {
+    "id": "g75a1e608a4e8",
+    "type": "intl",
+    "src": "DutchNews.nl",
+    "title": "Jetten and Burnham pledge to keep up support for Ukraine - DutchNews.nl",
+    "date": "2026-11-23",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNemlCbkFuLU9GSzFrTHNPalBSVnpuRFRMRkJBcnBZQ0JFMkhMLXFzb2k1Zl9XUnZVQ0xBNE5JLWlsQWJHeFc2ZzhaNFFSc1RGUjZUZVBsaXE4OEpCNEJhYkJzdldXc0Rzbm9oaEtsam1SS292OUVnTklfVGZKcmpvRUVGV011eXNWWDlCNnZXZXVrblk3?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "ga27ba70e1fed",
@@ -3321,6 +3403,16 @@
     "date": "2026-11-15",
     "sent": "n",
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNXRQVVFHUGRuVGl5S3lJQ0hLdFk0cXpOX0VrYXYxZGc2UHdOVXpWUzIweEtERWQ4bTBieW5ySXhSc1o1STJQb21BcjRuRE5oSzhYS3g0NE8zOS1hSVY4NWwyWHFLREpvNmlndWVCZVNlTzY1bjZIbXNkUzhlRXNEUFZoNjlmZHV4Sy1tRnpxUHU5T19RVEJLdUMxek8zSkRMbGw0?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g59d9ca02b015",
+    "type": "intl",
+    "src": "Euronews.com",
+    "title": "I Paesi Bassi sono sull'orlo di una crisi di governo - Euronews.com",
+    "date": "2026-11-15",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFJlUHN5YVZUbE5fOFE4aHMtQmhwRXNkUE5WeFBOVm9odG9qajBCUzBBVkJHenZGVlJXNTQtQWR4cThNSDVJM0V1U1dHNmdfaVZMZWJXQ0lyZWFEeVRqZzNiOGhTV1BnS210X1hrazYtd3JRSnlaQkI4dkkwQURSVDVKRHIzcmFESHR0WGRXTU43aFFWTnd3ZlVYeUJLSlhtSEhNcFFBV3gzNFEwajRyZ2MxQ3hfM0RIcUZLR1BQYW5WdUE?oc=5",
     "flag": "🌍"
   },
   {
@@ -5851,6 +5943,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0NVaXNKd1JLQ0hGT1VOd2FiSmxoVlcxeVgtejF5MGVXRlZBQ3lBM1hrMVJMak1HcXJqQ1lVdWhMSnVEVVcyR3pFTm94X2VqUmZWcmNZSlduc0EzSjkyd2VrU2RXY2FraGFjQXdLelFBV2FubVRUU050MkRKX1gxQncwZzJiSFppT1UyYmFrR085MGpSTzBvX3pQems?oc=5",
     "icon": "📰"
+  },
+  {
+    "id": "g5f8096d637c5",
+    "type": "intl",
+    "src": "Nau",
+    "title": "Niederlande: Regierungskrise eskaliert - Nau",
+    "date": "2026-11-12",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEtDcnc2NG9OT3JsbkZCY0U0MFRCVFNwazB3STIzdUNzMjk5WHFjVkJNSnBXSkduV081NXFzd3BPTVZVLVpyZjZaSDRhQ1FiNXAybjRidjY2VVhWTFMydXdlTDM1azlrMHRZa2hwMXNHQWg3Skd2S2ZsVVlpclBhTUxJYVhpcXRtNlFkMl9yREc?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "g83256ff71a69",
