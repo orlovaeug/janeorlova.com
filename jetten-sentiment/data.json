@@ -1,5 +1,225 @@
 [
   {
+    "id": "ge924e276f256",
+    "type": "intl",
+    "src": "Chosunbiz",
+    "title": "Netherlands opposes US push to tighten allied chip equipment exports to China - Chosunbiz",
+    "date": "2026-12-03",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQ1pxcVpjZHY2c0JmZXFEMFRYTWU5c0h1S3RoZUNmcWxfM3VudFlHdGtMaWdmejI2dGVpTklPOFA3S2UybWZBSHMtZkQzWFh0UFF0TkE3TkRXUVU2bVg4Tl9udEppXzBRM1VuVWtyOGFiRjdvT1lEV3N3MlgzR0hiMmFGMVVpaEtI0gGcAUFVX3lxTFByakVrRWh0RnNSZG1zY1dKUVl3VWFTQlZrdFIyLWNVMzNBX0g3NW85cHd2NW5rSkhNX0FnY25vWTVzcXRyVUpTS1NMd1pkWkptUWJnRnhLNTR5X2FrMjR4V24tNUc1MnpOeV9FSmhfOGtEYnpGQy1kb3hMcm1TLUZnNjNBZjJzZUVKMkxkcG03Q3JUSlhweFBSbUhXTA?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gb5b836958068",
+    "type": "nl",
+    "src": "AD.nl",
+    "title": "Timmy (35) schreef een brief aan Rob Jetten en kreeg zowaar gehoor: de premier kwam bij hem op de koffie - AD.nl",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTktyaV9VeUViRS1HOWNrUnhvNENiZTlKMFdSc3BZY0VLMHNmU1FaYzJiQW54MnB0RFZ3NzhZcVVseUlOc0tSNUk3YlZ0alpDSkk1aUEyYkhwNy12QjBiaHJVSGo0WjcxQmJvdmg3SnJIV3YwTVVxd2k3ZHUyUFNHWmhwTUpkQlo3Rnc2U0lfb09XTXFuaFE1Rmc5MFRNRlFnNldTVDN3aUFkbWlPa0FlbVJtUDNmcjBMMDlncHJySGVUUlBWMkNuVDgxOXNwYlBYZkdtYV9fUQ?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gcc847b0b191c",
+    "type": "nl",
+    "src": "Brabants Dagblad",
+    "title": "Timmy (35) schreef een brief aan Rob Jetten en kreeg zowaar gehoor: de premier kwam bij hem op de koffie - Brabants Dagblad",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQaXJELVhwZXJfRDZqR0NHUjdEY1VHNUVWZTFrdlNtM0tXWDFldmh4eHFzQTEtcHA5emJKeklMMXBPbGtuNVFudE9hNmhYOGdmWGsycXRlRVlpeThLR2RCQ2UtVlFxUVpWX0tMNi1lbk96TndJY3NQOGxXcW5ycFNVREdDdkFETWdENW5TVHQ0SjdLaDBVQ1RYLXdjVThjejYycFcteURobDRuQ3FkSGk5M2xlWG9xQXBIYkVnZDRUaGpjbUdadndhdjNsZlpQeUhFOUNmZ2NiYw?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g98ad2861c74b",
+    "type": "nl",
+    "src": "De Gelderlander",
+    "title": "Timmy (35) schreef een brief aan Rob Jetten en kreeg zowaar gehoor: de premier kwam bij hem op de koffie - De Gelderlander",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOUUxiZktpTy01SDNXWmY5Vy1kU2doNW1xN2g2VHljQWVfbkVqZldVbjZlaFVleWtRQU1xNGFYaTdaOFFrOVYzZm1aLVhqMFdGWUV6eDBYNHVmekVfb0pRZkI2NUstYWJfdW9aWmZBamFmNGI1a0FKaWNoTUJVMXVaSVFYeUZMN2s5QU4xZ2xvMG5Xd3lmTkdFbUxWRGQtX3RCcFpod3dTcUJ5QlYySmIyQWJMQmxyTW5VT25mdjhDc1hhWW5FemtTYWdKVE9fT2hLZUROSlJTbFJld3RlZzV6cmM5bnc?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g40a5db617bc3",
+    "type": "nl",
+    "src": "ed.nl",
+    "title": "Timmy (35) schreef een brief aan Rob Jetten en kreeg zowaar gehoor: de premier kwam bij hem op de koffie - ed.nl",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSVRKZVFBZ0NjRFJSd1RMMHZmQmlfZEx0a0NJWWlDc0FSQ09PS1FSZENkaTl2UkZHbjQxbXg2TEw2LTlnS0xnVml3TWxkMFNNelFPdUZCNGFyMklhTXA5ZEQzSG1YTFhIOFY1djNiQnAycTBsSExtX1ZJeXhMSFZTSUVLeUQ2YVBzRkNfWUo0VkNtYTJDeUdQMXMyS3NjUnVuS0pEaWNLOXp2dnk5YTdvZHh0aDdHZ2VoNFhTWEJfY01XRlZsLUJwVURCTWNidTlYTGdXUnhHOA?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g5e343042eb8c",
+    "type": "nl",
+    "src": "pzc.nl",
+    "title": "Timmy (35) schreef een brief aan Rob Jetten en kreeg zowaar gehoor: de premier kwam bij hem op de koffie - pzc.nl",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUjlNRl9vWUh0akI0c1JZX3gyUjV5UnZHbGdodDMwaGlZTE4yMVJiMm9JUXRXZ0pXZW1LeTJzZTg5MXZUOTgzem1ycHEwcE9TZ3RTOW1tQ2Y2WGp4MGk0XzRHWjNmRENpMVFYdHFqN1Z0Y2ZZTVExdDZvdmVVaHUwNVh4TWRwSmhwMlJvaVFVQVRZN2tXaDF0anBDdThUaTk3d0R4WTVjOFJYWWw5eDM3aVdVZEpqWnFrSHczMk5YZTN1NUJ6cDh6T0lmcWN4Vml0UUhDdjFWVkY?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g66a47bc1eef3",
+    "type": "nl",
+    "src": "de Stentor",
+    "title": "Timmy (35) schreef een brief aan Rob Jetten en kreeg zowaar gehoor: de premier kwam bij hem op de koffie - de Stentor",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMkgySGhBWEdQbFl2TjNsQ2NyS0N5Skp2YjBmblpPX0VidUF4VXNIdjlOSjdRQVhFNVliVGN4OHpHUzRlU2R3YmxYdzZNdS01UGZya0lFSnRwT0Y1aDl1bEg1aWJvdUo4Nlp5ZEdDUXJyT0FQTjM5Q1ZvYUROSFVJT0tvaTFPQS12eFVlNnAyTkxnaDJpeTNJU0FwTkNId3JXdERqZUpFUngwaWJreDRfTHRIdHBLeHNGNkNnZTc5UVh1eVRHN0Vuam1aTTJRZTNjZGIyREhBVmtMUy1wUXpqZw?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "ge03f129f7159",
+    "type": "nl",
+    "src": "Tubantia",
+    "title": "Timmy (35) schreef een brief aan Rob Jetten en kreeg zowaar gehoor: de premier kwam bij hem op de koffie - Tubantia",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObVRvd1RuNkdDZC05eU1qTDI0bktWMWZWVEhqRTN0Q3pNLWF4TTNEV0N3d0VHTkh0OTJUSzlJNUd0TUNkcndJVHZyYXByb2U4NnRrcmdaUWRGOWpvc3dSTFVqeTZPNE5YNW42dDg5MER1R0N1eXRlb0lMSXp5VV9WUV94X0dpYS1MbkxkWFpwRmwySkZaanM1OTJrRnZtWG5tbnNLcm9FTVlQX2dHUk85YkN6WjNmeFNseW1FUkZEc3RxbWZkdG9BbF80aEx1UEFoUEFYYUpWUmg3cU5SLUx3?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gaadce055619c",
+    "type": "nl",
+    "src": "DVHN",
+    "title": "Terwijl Den Haag vooral druk is met zichzelf, wordt in Europa de echte macht verdeeld - DVHN",
+    "date": "2026-12-02",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTFNyNzIxM3d4RUE5WEF0VXl2aEVLRWhLMlR0VEhOTElVakszSEcyMV9sZUhPWldJNnNXeHBfaXJJTDZIb1h3RzNwMXdIdkliY2RVUmp6RjZpRENFbHRJNU1FOFRFdWE1UV9CcUk2YUpFMEN3bW5TRDVhOF90ZGZLUUxGR1dlRU83dFJQZTdiZkszWG5pdkFEdFZlSkRsU2NUckpiRm94U3N6SS1vNHFZUUh1TDBiLXNGdllzeUNHaXkxTjY0QURJaU82aV9VakYx?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g2fa6c2765c99",
+    "type": "nl",
+    "src": "Nieuw Rechts",
+    "title": "Jetten erkent dat geheime staatsstukken ten onrechte nog bij Kabinet van de Koning liggen - Nieuw Rechts",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZ0R1ektpWlVKdktJMGtubDZPeXFpRGdUa19KYTJFbkl3VVhScnVvQ3dFTEZ4WFl4bUZEaUlJZGtkcFg4OE1XWUFQZUYtaG10ZVhCWmI1eEpsVFNWcWQzOHo3R2ktdGo0QVhtU0FaMUZ1LTdTaW5jZmV3VTh4OGJndUk2SjJnaUtzRnJobndiRFJEdV9rajg2ZFhaQ0RRZmJaLVBjMDNiN2pLR3NLejE1ZHQ3aWtkcjUzMkJj?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gbcee25acab0c",
+    "type": "nl",
+    "src": "Nieuw Rechts",
+    "title": "Buma tuigt 'miniformatie' op om kabinet-Jetten te redden - Nieuw Rechts",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTEV4UlN3MkZ4RlQtVXlUenRULXVkcHpOLWlwVzE1eUdIcEE0RzNfbkk4bEJMYUEzR2lYN2hudVdGNkJQVndRemJfaWZzbDUya0hnb1hrbHczRmhRV0R2NzMzZ254Ql9HT09lOGh4Q1JjRktMakJfaGZRbnpLUUNxeGFlWlZFOFVPZjVGeQ?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gf1e195545d81",
+    "type": "intl",
+    "src": "Table.Briefings",
+    "title": "ASML: Dutch prime minister warns US against “unwise” legislation - Table.Briefings",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVWtRcEZVaVEtQVUwMGVUTWxRVDU4RkltLXZvd20xbkFtdndEcncyX1RWS0RlSkRkblljLWptOGRyVTZiVVZnX3Q4bG9CZ1JCVEVhMnR6NzdreTBXWHJ6TW9pMXVTRkZaUjhuZVpHbFJJZnkyZWZGR1N2eUdYZ1BNMmdFYTdtcnExS1BSOS16VElORjZLSUFscFFMaw?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g0c15ce68048b",
+    "type": "intl",
+    "src": "Bloomberg.com",
+    "title": "Dutch Premier Calls Proposed US Export Curbs on ASML ‘Extremely Unwise’ - Bloomberg.com",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTjkzdXdKZDc0a085cUZtMmduNC10bnhYWXJ5cUprQmFlcm8xRXF6UG1lZUM3ODBoeE5UNUQzdTVaRnFWMTg3ODVPMTJWZ0lhRmdoUFE2dEtpNDUyS1dVTHcwZHlyNVFjODlMR1dmcTlGVFFsekFEWDhxaktmd3p4a1BHbjVCUnI2c3QzRnFkWXczc0MtTUNpbnk4czJGUTU4MU93ZnRxdFd2ei1RRDFORUFjMzRxVHNXYmtsTw?oc=5",
+    "flag": "🇺🇸"
+  },
+  {
+    "id": "g509e4d5897a0",
+    "type": "intl",
+    "src": "Daily News-Record",
+    "title": "France Netherlands Industry - Daily News-Record",
+    "date": "2026-12-02",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQR0VkS3M1NnpCYS1rRlp0RXlUQV9zZEVFZVNSc2FjOUNqR0hqSVlFbVcwZE1VUGNjZVNYa2ExaHJLMFI2TS0wRVd1TFdrUjNORUVzTk9lejA3ZEY1UHhCVk5JeXdEdkNSNUxjSnpvNEswUHptYldIdUd5VHNfSVlqXzJIZEEzTWEwWlV5UzRRYUQ0a1FhYlhOODdKVGlrV3U1aFhoZmRCbW5YNHVSd3NDNHlrZE94UzMyc3pwaVBkd1Q2TVBOY0NtUnFrSGs?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "ga74b265c8394",
+    "type": "intl",
+    "src": "Goshen News",
+    "title": "France Netherlands Industry - Goshen News",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcldNcU1JM2UwZWpKX0paTFJSeHdiUTdpUU9xTGhtNld3bEROaDVmRkNPZ0R3VzRVOFQ3bE96Ul9mZVBTdWx3cld2WDB6eVlTcEVDSm9jTGR1ckktUmgxeWpCVjVUeXNkZV9GS215bTZNQUpCT1dkcXBrYUFCemt5MnZ0d2h1dXBXUC1ZZUk5WWM0NUhZS2dhcEE3OWMtQUduVzhac2tuSzZJN2V2N2ZjUGZTV3NBSjJtdmcybmdR?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g9a854698eb42",
+    "type": "intl",
+    "src": "Euronews.com",
+    "title": "Macron and Jetten to co-host tech creators summit in Paris - Euronews.com",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTnhfTXVjbjJncWpSYVZvVW5ES2E5UnAyZTl4Z1JfbzVUbUtzREg0dWFaZEdWVEdEeFpqMUlFMnpCbWY0eW1kRnRTUzRmZ3R1dmdsTU5nWWlfSXpNMm8wY0Z5U1k2MDZ6U2lYcGdGcFJxaVhBVDZYSmotT2QyRDRjbTlsRU1DbHltbXFGTzZRRFpRNUllaEZNYnJ4U1VtRzNYc0xHUXQ0bTBjNUR2aHp3M0tRd24?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g6fd86876f517",
+    "type": "intl",
+    "src": "WV News",
+    "title": "France Netherlands Industry - WV News",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYU44Ym0wRlBmbjdrNmFjd1FqY2dSRWZmcUF0QjQ1SDdxLUgzR05RbmQ1eDEtLVh0MEVmTEYzUm5YUG5Ec3IyZ2NEZGU2ci1yYkl1ZDlKYzBlX0J3S0pUbS14dUs4a0UzbUZsRGNXUmtGelVweFdKVjBsc0taSmUwRHlCak00TXdSeW9pZXlsU0hLZUFybHRoT0ZmZzNnR0hHdk5OdUE0MzIzN192dkpYSWpHWQ?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g8e59c5ac6eea",
+    "type": "intl",
+    "src": "The Batesville Daily Guard",
+    "title": "France Netherlands Industry - The Batesville Daily Guard",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaGJGWGl2UWs4Y0ttbGlCMXd5RzRrRF8yeWhyMGxLeDI5MHlfcjRMR3JfME10a2haTHJtUHFsa0QxTW8yV0todUpyQWY2Vkg2ZjVfSnhTX2ExRU1FNjBSSXFIRDNJd1p1ek1admVqdnFuYndrVC1EN0pibUQyZWh3X1BFS0YxcTRJWGJlenI4Q01iZk96Vk5mT3NQaHZ3VmIxdDRGS2hVYlhWQjBYa2U1WTFjYnA?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
+    "id": "gade786bc1d3b",
+    "type": "intl",
+    "src": "A News",
+    "title": "France, Netherlands sign defense agreement on deterrence - A News",
+    "date": "2026-12-02",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQREs5bjVqRUcyZ0RJaWctWl81RE0wOFdHbktsZktGQ2Q5WFZsY0R1TDdBclJmY2RpMFFhdDN0MUZVUVlIUzBFSVl0b3RIZ1JsdUpENkdSY0JiX0FfOU42VTFKSnJfYTZfZktyZ0Rtc3JnQVJMWmJIMHZ6dTU3UzJkMkQzSXhyejZZQm5heTBQNUN6LXhnQkxNOXRoVHpxdw?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gea3163a55c9b",
+    "type": "intl",
+    "src": "The Straits Times",
+    "title": "Dutch PM calls proposed US curbs on chipmaking exports to China 'extremely unwise' - The Straits Times",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWHc1Um12YVJmSE1FMnpKZjFsejRtRUR4TE5FbTlkTUpUTjd1YVFtUDNrZTJqS1A4RUstaWoxMGV5Y2wwNTY5UzAyLW1IWXJ5UTR3OF9pbmtQODlSQy16Tk92QkRSZnpEY3NVUWFHN2IydDhoX1VaZFBKdDA3MnJoOEpHU1ZGOE9pRFR4UU1FcGMtUVVxUkhYOEtZS3VHWktwU2FVdXZhNzZtd05DZ1dlRFBxWHFvSzREQURsM2o5aw?oc=5",
+    "flag": "🇬🇧"
+  },
+  {
+    "id": "g2fadd58a5ca4",
+    "type": "intl",
+    "src": "Internazionale",
+    "title": "Dutch PM calls proposed US curbs on chipmaking exports to China ‘extremely unwise’ - Internazionale",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQT0c4Q0ttZEVrdGgtcTA3MndzRU1HQWxlaEUzdHUtZlZTazJ2Qmd1V0lzbEZSLUd2Z0FnNS1sMTVNV1hvdFBqS2dDUXc0U1pKOVZSZEtlQ3dmeGRPU1pNYXRBUVhjUnEwUUpvS2xkSHNhamppRGQ5MVpZbGhuR1pxSzJId1V2bXAxNEhEVHI2eDRnOHJ5eEFMR2htWGxFTkJhTS1maVJxQmM4WnB1b2xIdlZTeXlYeHZjT0x0dHo3ZHlZOVVuaHRlS0hJWTJLTDRzRHVvSndkV2JaTkhY?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "ga4d33c165dd9",
+    "type": "intl",
+    "src": "El Economista",
+    "title": "Países Bajos critica la \"imprudente\" propuesta de EU para frenar el comercio de chips con China - El Economista",
+    "date": "2026-12-02",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPb1NaT0ZJYlZCU0tLekZLcmdWbmo2blpkU3NGNW1DSDRWOFBSV2tYRjF3bXBBV1RxdFVSSVhjTUdxNG05cUQxbkwtX3lobVp4U3RORXZaS0FYRlVCd2RBdFpxT1ZHWmMtUXItMlFnaDZncEhqVmhGS2FYZDhOUndLajZwd0FFbjJ4Sy1pTDV1dzZ4LTRfbU9ULVBOQUEwcGNiZlVuSDRCblRzSHVqZi11RkozdGlEcEpwdHBScWR5TVgxblhaMnZLaFJCNnFfRm84RWVma0dDcGHSAd4BQVVfeXFMUGt2SDRRNzlCYVRzRHRDZXlCVnlpT3cwbHRCdzIzaVk0Q2swUnBfeTR1RjhwUWNlZHNNSGM2NEkySC1TMUw1aTdRbTlFQ1RDZk10cmd0QzA2V2pvTXZjNl91YkpKSTF1MUw3Wm5rZjBma1hZalNPS0MtVDVjMlFqOHNsUnNBTzV5M0tHRXNpaG5jeGNOOFB0eWNvNUp1V28wcmdXYWQzdE95b2tPa3BackxJekwwRzZHV1B3a0FOY0g5ZlJIV1JobkNCLVdFYUFZaVpkbElRTmd0UzVPU0tR?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "gd4558bf3864f",
     "type": "nl",
     "src": "Trouw",
@@ -814,6 +1034,16 @@
     "flag": "🇺🇸"
   },
   {
+    "id": "g214181372833",
+    "type": "intl",
+    "src": "Radio Pavia",
+    "title": "Battaglia sul bilancio Ue, premier Olanda: \"Proposta inaccettabile, va ridotta\" - Radio Pavia",
+    "date": "2026-11-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVWpLUUo0ZW9iY3lYUVNpb01WWmdlZGgtaWFBTkJtT1FIdS0tajRtc0pGS3p1MnczSGlJcXkyODBUZU1zU21nRHZha3dleW9yZlZzdEd5U3czaXltWF9qR0s5VHVFMGdfTkpDY3BCWU9oUG5nSnNmanF6aTBuZWp2VjlTbG5FYmE5X0FmQXJyNlgzRjI3UlFESXNuNnZsRmJfY21mZ0FBbVlwLXU0RzJjeHNXaW5IanVqemdfNA?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "gba067a831ff2",
     "type": "nl",
     "src": "Friesch Dagblad",
@@ -1616,6 +1846,17 @@
     "sent": "n",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPU0NxU1o3WE1RR1ZscVNkV3ZERllvZFJNWjhiMVRzem94ZzJmcUJXcjZQREFOcWtDR002M0ZyUzRuUUpvcVktSFVwVTRVcHRuT0ZIQ1JZX0FtMnROLXZsSW1ZTE1zTkFGWm5DeWZpNzk4Rm1iV0tRRGlHcGJhZW4yVkhVOFhOb1oyV0xBcXdiZjF5M1BMLW13dkdlOTlubGhnbE1tZ1VzQWNjUQ?oc=5",
     "flag": "🇬🇧"
+  },
+  {
+    "id": "gd9b34f816868",
+    "type": "nl",
+    "src": "bnr.nl",
+    "title": "VVD wilde kabinet Jetten niet alleen verlaten en stuurde aan op nieuwe formatie - bnr.nl",
+    "date": "2026-11-20",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1oWW9EemFCWVpRc3RySFFnTklnd3A1dmo2SEtzbDMwYmVqTG5XY045U01UTkwzRUFnSlFXeWVGWXU0QlhhSjZKRG9nek5aUQ?oc=5",
+    "icon": "📰",
+    "lr": "right"
   },
   {
     "id": "g4d3f58f2a7f2",
@@ -5120,6 +5361,26 @@
     "lr": "right"
   },
   {
+    "id": "g16a0f582b0cf",
+    "type": "intl",
+    "src": "Journal Chrétien",
+    "title": "Pays-Bas-Des discussions pour empêcher la chute du gouvernement - INTERNATIONAL - - Journal Chrétien",
+    "date": "2026-11-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ2JCR0k0ZFZRN3c0bTBYWW9sckY1OW9EcHR1eW1OT1duU0xRckZfaXNJUVdsMldWWU1mZkxqWk1POXJjb0VUT1NqWDhOQzhybU9BbGFVVE1Sbk1hUmVySl9JZ190eTBWbnNHcVI3RWo2UEE2cVZnXzU5OXp3X3Y3bHNYSXJ2SWNKcjRhTU80Vml0ZU0?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g20906192c0c8",
+    "type": "intl",
+    "src": "Aftonbladet",
+    "title": "Nederländernas regering räddad – tillfälligt - Aftonbladet",
+    "date": "2026-11-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQeUFNbGZaVWc5d2tPWmZubWtBMDRuVHl3UG96Y0JrdVk4QS1XalFJa3d3Q25TMlMzdWdCQ19JVlhTUDlHd1ZIVkhUZVNwVHpqUHIxOFBzXy1yTG80alJ2cksxMlhUeFNyeEphNzB3QjlRUG8wdjh0eVlObnFwd1ZJcFU1TkFsVVREU0wwMFVPOA?oc=5",
+    "flag": "🇸🇪"
+  },
+  {
     "id": "gad56a21ce3be",
     "type": "nl",
     "src": "AD",
@@ -5953,6 +6214,16 @@
     "sent": "n",
     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQcEtDcnc2NG9OT3JsbkZCY0U0MFRCVFNwazB3STIzdUNzMjk5WHFjVkJNSnBXSkduV081NXFzd3BPTVZVLVpyZjZaSDRhQ1FiNXAybjRidjY2VVhWTFMydXdlTDM1azlrMHRZa2hwMXNHQWg3Skd2S2ZsVVlpclBhTUxJYVhpcXRtNlFkMl9yREc?oc=5",
     "flag": "🌍"
+  },
+  {
+    "id": "g0acb19c11c06",
+    "type": "nl",
+    "src": "NU",
+    "title": "Video | Kamer debatteert in cruciaal debat over belastingplan van Kabinet-Jetten - NU",
+    "date": "2026-11-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPczJPRGd0WEpNX3pzWDI3dFItMUpVVW5jNUVLaERzQVpIcWRVTFJpX3pxSHVJbXZ0aXNTUnBUajRMLVUzdnhWVXRLY2stV3JFWldKYUgzREowYmhMeHpfOXVjS25maUZRWm9xVndqRWlhenBMd3hBTVFtc2o3dTZrMDZoTEF1a2lzQ2RjVmFiWHQySm44Z1NZV3FfNS1rTjdKdUN4YWpkdkhDSnUx?oc=5",
+    "icon": "📰"
   },
   {
     "id": "g83256ff71a69",
@@ -9794,6 +10065,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVGJlWFpvd25yRDdtVjR0YVJHWlhrbUlYN290SU5KWUVPSzFXbEpLRjg5cHpFV0hnWUItMkdON2I3M1d6WEFDZVg0U1hRQ0pkNjJTeXJTOTNIcjNxTDZ1MnFDUWhGR1hKSVczMVU0WkJOOHBBM0l4dVhiMGlfZ1paOWhUR21IQndLNXVTRlZPbHVxYUljZFRSQzB6eFVVY0NnMWw2R19admVLd2VuUFk0YlNnalBXQlJwSUI0b0ViRmdSV1BlZXZhdk55Nlh6dDFSeW9pUXRRUnZFUdIB3wFBVV95cUxPUUlCb3ZremVmUlBsQVBxYUJfT25RTmtGQXFiWHV5cWItektNS284dUE1Vm1NZ2JEVFhuNjVnc2JFTmV5Z2tRU1lEc0lkVGRxd2hPQ080Qjc0VmpEU29pNTFSSU9HSUdpdi1EbGpsZlZuUWVJZ1pGdDdfcG0xVzJoX0tPRm10OHdGSHNPejBPTWhGQVE3QmVBcS1PQ2NGTUp6SzcxNTdadlJkZDV6SGZEWlhfWWR5MUNJdlBKQ2NSdXd4aE5PdDhPSkI0cE5ROFUtcFJ2cExRSDVJLTFNaG00?oc=5",
     "flag": "🇺🇦"
+  },
+  {
+    "id": "g9b9bff2a6467",
+    "type": "intl",
+    "src": "Рубрика",
+    "title": "Зеленский прибыл в Нидерланды и встретится с премьер-министром и королём - Рубрика",
+    "date": "2026-10-28",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1EaGkxVXU1LVhNaDNEcUV6YmJ5WU1sdXFnLUJtOFBRRlM2eFFqYW5pZG5fcjR2cUZEdFFHSkNzaXBVODJuS1pGWi00MG5sT2xYTU9TeENxcXFIS1Q0YkZvalplSjZQdGs?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "gd5a25ccea625",
@@ -52201,6 +52482,16 @@
     "icon": "📰"
   },
   {
+    "id": "g0cb062d4941e",
+    "type": "nl",
+    "src": "ed.nl",
+    "title": "Rob Jetten beleeft vuurdoop op propvolle EU-top over Iran en energie: ‘Afhankelijkheid van olie moet stoppen’ - ed.nl",
+    "date": "2026-03-18",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRzhUN0lVR1plbk4tNTlTcm90aGxwZW9Xd3EzV2hrcmd6Qjc2X1RBc3dwOVlHWDFaUmk0blZXcG82aG5URFpCaUtQMXd6R3A0TW1VeTNEMkMxa09CS2tFOVFteHI3RG5XWFR2T3VKY0gtVFg3M1IwVW95Zmp4bHZGWmljYTFLUHJtNWpsSVVFWEgtWlRhMzBqckkxRUFUeUxySE45QXF4TGF0ZmdyanlLRl9pUzNNWmVBOWZuVm9zclpCUUExNmZJN0lVZzJqbmdJbk1TR28wdnRPallsNmc?oc=5",
+    "icon": "📰"
+  },
+  {
     "id": "g374729cc9747",
     "type": "nl",
     "src": "Suriname Herald",
@@ -59559,6 +59850,16 @@
     "date": "2026-02-23",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZEd5V2NlX2xWQ1NNY2VhQkRUMVlHeXJORXVuQmVNWG4yclBHeGplbDFtNllPMl95Z3M3aUZ6dWgzUVdvVFNIVHMza3dBRktsbmJzckFuWm5HOUlpb0ZyR3BkR0VPYnk5c2RwTk0xaGV4NFVjaDhnQ0dVbnY1TkQ4WUZrOTJyR2haRjc1ZW1UQWRXZGZ6QktRQjZuMVFWZ2RyVnQzZHZZRV9PN3FDV2Q5NDhyV3dibmFTNjJIbmR3b2pVUFVNZEJiRjVVT1fSAdIBQVVfeXFMTmFFQi1GRjhEU0lycUdGZnkwRW1pWE96VXVhSS1sWEMtMEloT0FGNGNYSTNjNUJjU19ZYmpsT2Z5T25LdmxTTjlOSkZIdEN1ak5DSk1KVVBDelEtWE1jZl91aEFHUHdmUE82U1NkdUEyWWYxUWpjNGk4Unp6M3RaRE5FcWc0WWctUE5WR2N4cTZNV2tuZF8xSlB1NGpNVWc2VXFyZXFIQzhMRmhQZFh4NkZvZlpYbUdTOTU1NnM1NEp1QWh4dmg5dkU5WEd4UzhvdEpn?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g94ce9e7bff3e",
+    "type": "intl",
+    "src": "Euronews.com",
+    "title": "Jüngster Ministerpräsident der Niederlande: Rob Jetten vereidigt - Euronews.com",
+    "date": "2026-02-23",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNcTI1OEc2YjUzSi1ZS3BNX2IwWDE0emMtdFZxOGVOYlhDZE1tSHd2VXVxam4yWHhFaTBzVzBZaUlNTksyVEphbzlFM0tGc19vZGNnUnZJUF94c2VTYWZaNUNxWXVjb1lVYjNEU2NFV2FKNEZNLXJLQkJnRmlKUjZPVTZqdWhleTZvclVZeWI3NzJESGs3bU5mblRuSXY?oc=5",
     "flag": "🌍"
   }
 ]
