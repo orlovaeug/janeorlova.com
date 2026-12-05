@@ -1,5 +1,15 @@
 [
   {
+    "id": "gc2a883a7ac3d",
+    "type": "nl",
+    "src": "KasLek",
+    "title": "Kabinet-Jetten pompt na 200 miljoen nog 18,2 miljoen in het Geuldal - KasLek",
+    "date": "2026-12-05",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGFxUEdPeHpNdlhkc2FfLUFDMGVBdW5NcDBRWWNTWU9sMHVJY05hc2NFcVM4a2tHclJtVXl2RGk0TFN3Z0JVN0VXMUZ3UElwSXd4ZHFJRGszR1VJU3lYRGF5MGpJLXJPVndkQXdfU29KWFR6OWJfTHNtRnB1ejZrcHZxZHpLODNEUTRXQTFfOWtNelNISlRZ?oc=5",
+    "icon": "📰"
+  },
+  {
     "id": "g542d4f6c29fc",
     "type": "nl",
     "src": "AD",
@@ -134,6 +144,67 @@
     "flag": "🌍"
   },
   {
+    "id": "g3af46dfd4a8a",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Premier Rob Jetten over veiligheidsissues tijdens staatsbezoek Koningshuis: ‘Rekening houden met incidenten’ - De Telegraaf",
+    "date": "2026-12-04",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOTHp0WlV6Z05KMVFfeGRzekxpc1BqYTdJbUJhRHkxZ1JFa0t5Y0l3T1F1VzBmazRoblJWX1lKYzhJd1Fnam53T2ZSY1JNZVNqa0NtQ1RPaTE0SWc3Tm9oZkRhMnNOdVhyYzV3ZlAzTmg4YVJwTjU3aDV0bnA5blFpZ05zSnNHRFNIaWk3Q2RFUllMaVVyU1h6NVpRQUNrMUtKRXpjYm5id1ZCaVFjcDd2R09Hd01MWHZYOGVOVzQ2eDZTcGE4MmZERlpzSmhYN1pCV1p5WTY5WnI0UC1UZkp3VXZvc0s0Zw?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "g3cf1a5dc7371",
+    "type": "nl",
+    "src": "Omroep West",
+    "title": "Premier Rob Jetten verwelkomt Sinterklaas op school in Delft - Omroep West",
+    "date": "2026-12-04",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQa3gtSzRZUmVCN2g1WXE1ekhlM1IycHc5bFlDZGZNemloTU0zZ29NalAzeUctZEk2QTBmdU1uYnVfS2JRYjBVUzNIWXE4UXh5UFVrQ3l4YnFLVmZhTGNPVllvcXBmUmNVMXdpSHNoTy1KSktsZGxsNkl1LWNwU2IwcFl3YkYzbjNNUFVYcHpIamNZUUVyalhTRGRnVDNBYkFHdllZaA?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gbdbc170a3283",
+    "type": "nl",
+    "src": "Nieuws.nl",
+    "title": "Jetten: ministers willen meezingen in kerstkoor - Nieuws.nl",
+    "date": "2026-12-04",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORnhJREFNLUVEV05EMEp6akpybXl2dFQ0OWxabTd6UTQ3RDRFSF9DcEQ5YUJaalRaenlZZ3pJNXhXVmtCVlFYYlpWY0RqRDdKc1dXV3Vtam5JOUItVzloQlRvLXRWSFpxUkhpbzVJbWJwRUs2ekVPWkJkdU1CQXhMdjRzZWlTUWJMTWZPLVNnWngwd2RMMXc?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g5398ca371a25",
+    "type": "intl",
+    "src": "NL Times",
+    "title": "Dutch PM urges U.S. Congress to reject Match Act; Defending ASML is a “shared interest” - NL Times",
+    "date": "2026-12-04",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOG5PYkRZQnotME55czBQcGZEc3pzZHFyUlZPY0owYVpxV19pT2xTdEN6Qmd4WURsdEZqUjlPeTJJQWVvTEx3NXdENnBTcEd4M1ZoM2RLcEpuQzEzNEh0a3RRZUFpRFl5UzdzaEwwN3pMbERnaURXd05acTgyNW1HYmJjanotVkpMMHFlZ09SSXl1UzMtdGN1aEgtZlJzTFdueldKd1c2cw?oc=5",
+    "flag": "🇬🇧"
+  },
+  {
+    "id": "g1d380bd001cb",
+    "type": "intl",
+    "src": "POLITICO.eu",
+    "title": "‘Exceptionally unwise’: Dutch PM slams US bill on chip export controls - POLITICO.eu",
+    "date": "2026-12-04",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc0JuUkRtaG52MGZ1WlA3Smx3T003U3hPaDJkbVk4VGE2Tl9Ic2JmN0FRVTdTSEM5cVVoSUZBSk1QdzVGT1FSdzFiRlNzUnB1bXNMa3gxTUUwR2l4X0t3RzlkMnV3NnhFeGxUbTBqQmlLbFViTF9MTENmZVhFVjNFQnJjYUlkNG5Cb3hXRC04U01KOGlXR1JRNGpEUVYwd1JFakdiRlIxRlA0N3hPbDFWWGZSMkI?oc=5",
+    "flag": "🇺🇸"
+  },
+  {
+    "id": "g56273776ffa6",
+    "type": "intl",
+    "src": "TalCual Digital",
+    "title": "Países Bajos expresa respaldo a la transición en Venezuela en encuentro con Machado - TalCual Digital",
+    "date": "2026-12-04",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdnJaREpuUVFBNVNRalZCQlNadFZlRThLNmc2X2JfbzdTaEE5aWZpVjc1X1NpdTYzWko0UTRmUWNMUmdhdXZPS0tnOGlYZXRZZUp3aGVJdGJER0NISFY4U05HaWh2TGRUQ0NOUXRva2x2ZTdUWjkxeXkwRXFnUmFsNXRKWlV1UkEwY1YzT1M5aURVek9iQUFpTVJyeWhRLVg4NllSMkh1M1lVcTBubDlfYlYwWkhuVnMtSDR3dQ?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "ge924e276f256",
     "type": "intl",
     "src": "Chosunbiz",
@@ -223,6 +294,17 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vNGtqV2FzSjljR2hON3AzM2RHYjRUQTA0YUwwUzlHbGpIajU1QUVtcWdUQVpYTjJzQUtpenJ5RFYtRVAzd3NlMGFwSDNQUkQ0c084ZExlLTk?oc=5",
     "flag": "🌍"
+  },
+  {
+    "id": "g0b578666a86f",
+    "type": "nl",
+    "src": "bnr.nl",
+    "title": "Buma stelt advies over politieke samenwerking uit, ‘maand is te kort’ - bnr.nl",
+    "date": "2026-12-03",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaldLR0ZkejctVE04aTQ0NDR1THVFUjVEMVhvRXJ4S2dXQ1lNNTJHQzY4cXR3RFlxUWlzanVWQXBMZUFXVkh3dDFvSENENEp2RlJON0ZCelV5RWtwTnQ5czJyM0JvcEdUQXFMeWhJejNsc1FaWG5hRkNvbGh2OHd2ODh6eWVaRHRKNUtsUTJNME81NFo2aXRMblFGNkpmX0g2U3JzREE3VXE5WGYtTHhTblhRS0pRRkNo?oc=5",
+    "icon": "📰",
+    "lr": "right"
   },
   {
     "id": "gb5b836958068",
@@ -452,6 +534,26 @@
     "date": "2026-12-02",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa0hXN293al9OM0g0SkRUNzc4dC1wMlRoRTlFMTNaN05QUWNSUHBlbV9PcTREVmNMcXpwLTdrcnV6YXFESF9YODFOdDhMNEM1WnZGSi1WZkdiVWU0RmhzeGt6S216cXYwVWotRFliMzJUNElhdF9tMWR4NGw3am5mYzE5VFF0dXY3VnVRQkdPcy16YzVwRmktaTVCZHJYMnpYU0NyUDl3ZUxQMTNZTW5acDBfUDNCZXBnVDJVZURoeWhCTUg4ams4SGdHWdIBywFBVV95cUxNa0hXN293al9OM0g0SkRUNzc4dC1wMlRoRTlFMTNaN05QUWNSUHBlbV9PcTREVmNMcXpwLTdrcnV6YXFESF9YODFOdDhMNEM1WnZGSi1WZkdiVWU0RmhzeGt6S216cXYwVWotRFliMzJUNElhdF9tMWR4NGw3am5mYzE5VFF0dXY3VnVRQkdPcy16YzVwRmktaTVCZHJYMnpYU0NyUDl3ZUxQMTNZTW5acDBfUDNCZXBnVDJVZURoeWhCTUg4ams4SGdHWQ?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g5a14663df10f",
+    "type": "intl",
+    "src": "GazetteXtra",
+    "title": "France Netherlands Industry - GazetteXtra",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSkN1VlBPMTVPelZ0aVpNQXQ3QjVLbWFDczlpQTVSN1JpNUp5SkpOLUpNdkdZYjRmUlJSbDVJX0NzV0dxSmIxWTNJa1ljbkJmYWJfMDlfYi1OV1NFell5XzFfRXZuOEI0OS12WTlKSXFfcjk3TVc5WWxKaGE3NzRqNDNxTk5XNm1NTEdhUl8zRC1QOHJGX1A1eXpQdEpZSzM4aXBWbUVTT1E1dmNha2NEdkpJNEJ4aTVxOFBKU3Nn?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g7012df039894",
+    "type": "intl",
+    "src": "Forbes España",
+    "title": "Países Bajos critica la \"imprudente\" propuesta de EEUU para frenar el comercio de semiconductores con China - Forbes España",
+    "date": "2026-12-02",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOZTYxOU1Fb2Y4aUFUQlFSN1pyWExUdGRpRkNiX2ZsLVd3UXJlelZRVWNMcUlqb0I0TGRlSm4wVWFrZW1ZLWhhWUNzNi1hMmdiTFNqUk55a3M5QlRDNURyOElkWFpXUGt0N2psOVI2V05fR3k1TmZ0enJZRUh0cnU0ZTNCTjN5NkVCWTFtSi1RaDNVU19wSzlkdnE4QmF6V182STBXb1lLRncxSGFaR2J5NEZ4QUk5S09IZ1lOSnVoLTBFTTZwY1JNemFvZzJvMUtfSUxzcW1mb1NleDcw?oc=5",
     "flag": "🌍"
   },
   {
@@ -2542,6 +2644,16 @@
     "flag": "🇺🇸"
   },
   {
+    "id": "g5e39e92d7b92",
+    "type": "intl",
+    "src": "Bluefield Daily Telegraph",
+    "title": "Dutch prime minister holds hours of crisis talks as coalition acrimony erupts over tax package - Bluefield Daily Telegraph",
+    "date": "2026-11-18",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNWXVLZE9pc2h4d2RxS2dDTzRJcFNUbi0xNEhZbml4Zk1ITDdUTXpEY3pNVzhIdWNxcXE3R1U2N0llTnRSd0ZIWmgtV1E5UjlpWkxPX0JYUnJNVDVVY2ZhRHdNU1IxOThDV0hRSkdIbVJyU1ZUSVd0OFh1Y2ZwYlFGS243N0N3VURfOGFfVUU2VVFpV3pKbkxaTE5YVUVhTmhxb1l5d2I1WngzbV9iOWxGZTlfZFk3VEhzSVZnaUJ6VEMzanJKZW4zbFBZbmJnVjhnTTFibnJIc1dKLWQyTFZ5ZWlnYzB0NjdUaDRUNGVLME9JSGVrUFFmdWRBbl9rR210X043UGJlNDA?oc=5",
+    "flag": "🇬🇧"
+  },
+  {
     "id": "gf7adc6f089c1",
     "type": "nl",
     "src": "AD",
@@ -3929,6 +4041,16 @@
     "date": "2026-11-15",
     "sent": "n",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFJlUHN5YVZUbE5fOFE4aHMtQmhwRXNkUE5WeFBOVm9odG9qajBCUzBBVkJHenZGVlJXNTQtQWR4cThNSDVJM0V1U1dHNmdfaVZMZWJXQ0lyZWFEeVRqZzNiOGhTV1BnS210X1hrazYtd3JRSnlaQkI4dkkwQURSVDVKRHIzcmFESHR0WGRXTU43aFFWTnd3ZlVYeUJLSlhtSEhNcFFBV3gzNFEwajRyZ2MxQ3hfM0RIcUZLR1BQYW5WdUE?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g5b0a21a80293",
+    "type": "intl",
+    "src": "AOL.co.uk",
+    "title": "Pays-Bas : le Premier ministre Rob Jetten prolonge les pourparlers de crise pour sauver sa coalition - AOL.co.uk",
+    "date": "2026-11-15",
+    "sent": "a",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb0ZOV1lKVDVCWUFDVlk2YnN2S2lGQXI3NDZWczlFRUwtSFh3dzhFRmZCRGsyV2RMMVNOcHBDcDhTM3I5R1k2ZGF0dnVnNjdPa0JsQy1teVNDV3hlOWR5QmFITDBDZDViMXFnTlVJb0sxdG1vZGFYcUpxanFzbGdieQ?oc=5",
     "flag": "🌍"
   },
   {
@@ -5656,6 +5778,16 @@
     "flag": "🇸🇪"
   },
   {
+    "id": "g4348e8ab3b26",
+    "type": "nl",
+    "src": "AD.nl",
+    "title": "Nu Jetten moet vechten voor zijn premierschap, dringt de vergelijking met Rutte zich op | Nieuws - AD.nl",
+    "date": "2026-11-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbzZiazFGcFNoZ29RT1haanpZWFp3VjhLME5SNERvNTRaOF8wcEtuUS1fZ2ZfS0hXeTJnYXNxSU53bU1Ha1dwNXFXR01wcTRiVTRrcHZJdUFid3dleHRqODc4ajNpOU9zNkl3QUQ2VUF1QmdDNU1PR1ZsbHZJdTlmQUpVcnkxWHdZeHN3NHRDakhzZmx1Y00wZ1RqR3kxREZQMUNKWERSRTB6WWE5dWozeXZyb0V1VXh0blFXajlIdXQ?oc=5",
+    "icon": "📰"
+  },
+  {
     "id": "gad56a21ce3be",
     "type": "nl",
     "src": "AD",
@@ -6499,6 +6631,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPczJPRGd0WEpNX3pzWDI3dFItMUpVVW5jNUVLaERzQVpIcWRVTFJpX3pxSHVJbXZ0aXNTUnBUajRMLVUzdnhWVXRLY2stV3JFWldKYUgzREowYmhMeHpfOXVjS25maUZRWm9xVndqRWlhenBMd3hBTVFtc2o3dTZrMDZoTEF1a2lzQ2RjVmFiWHQySm44Z1NZV3FfNS1rTjdKdUN4YWpkdkhDSnUx?oc=5",
     "icon": "📰"
+  },
+  {
+    "id": "g18d6bbe45382",
+    "type": "intl",
+    "src": "Daily American Republic",
+    "title": "Dutch prime minister concedes his coalition needs 'serious f... - Daily American Republic",
+    "date": "2026-11-12",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYkY0V2ZmRFhJUlNmVmc4TEt2aGx0UTdrV3BhUjBXMWVsb0pzaXE3OEd1YmJqbkNnVV83cDNJRWotWHVwcWRxLVZGcENrOGZsLUN5UEJHeWNiMnZaY3ZXZVFrcnB6ZjlYTkFJUmh0dzNITGM1eU5CVWs1N1o5bFdlZ0E0b0pzM3JmMG1ycUxsVkVLVGpSMHlzMm5DRllfWFR6bTF6RU9tVlU0OWdRbWxHdFJTTDNvY0I5dWc?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "g83256ff71a69",
@@ -18271,6 +18413,16 @@
     "flag": "🇺🇦"
   },
   {
+    "id": "g2f55b52efedd",
+    "type": "intl",
+    "src": "GOV.MD",
+    "title": "Премьер-министр Василе Тофан встретился со своим нидерландским коллегой Робом Йеттеном - GOV.MD",
+    "date": "2026-09-25",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU0c3WGc3YXVjZWhoeXZPQXBFcTg3Mk1Zb1pVZGxUMFVfYlRvV1NudF9NM3dJR09pUDdoOEdFYVI0ZjJHZ2dTN3NkQ3h2MkF2Q0pFR3J3dVo4dUd5M0ZrR1huenA2aWJGcV9yeFBnTVlKS0VCS1h0V1hXbXRGVmxmUUhpRldjaUpKV2FtWThHcXBqRW1FQjUwUXJzYzdFUHc0ajlwb05Fb0c5N1J4eEFLbXVvODRNQQ?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "gd256483115be",
     "type": "nl",
     "src": "NOS",
@@ -29705,6 +29857,16 @@
     "date": "2026-08-04",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xdzdMT2xsNU5NRWVZTlUta2hKOFZSYTBLRGk5aU45MXVqYlZIeXA3VnRlUEhtWEhaWnNPS0h2ZFR3Q3hvS1pTZV9Kemh0Ylp4WnQwV2xTbGhDanNrWllaWE5MQ1ZjV04xZGc?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g4dfd220ffe48",
+    "type": "intl",
+    "src": "Цензор.НЕТ",
+    "title": "Зеленский обсудил с премьер-министром Нидерландов Йеттеном подготовку Украины к зиме и усиление ПВО - Цензор.НЕТ",
+    "date": "2026-08-04",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNajQtM0thMWYzYm9WZUR5TjltS05QXy1yU0FGcGVfN3pJYlppUVp5UXpwcUNlUnc2Q3BpRDRkZ2piUHBaNXR0M2NFdTlFM3poRjZSU0l1UTVtNHhFQW5iUHZRbmFXM0NJcV9WMmJoZDc1bFpUdTA0QVRvLTRnOFFGTktmZWlXZ2ZXejlXbWZmVkc4WXVGbUJNMkxEdF9zbVBtbE5XX1d3TQ?oc=5",
     "flag": "🌍"
   },
   {
