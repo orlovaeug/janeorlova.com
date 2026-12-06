@@ -1,5 +1,47 @@
 [
   {
+    "id": "ge8df0546c0f9",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "icon": "📰",
+    "title": "Premier Jetten over nieuwe partij Mona Keijzer: ‘Benieuwd naar het logo’",
+    "date": "2026-12-06",
+    "sent": "u",
+    "link": "https://www.telegraaf.nl/video/premier-jetten-over-nieuwe-partij-mona-keijzer-benieuwd-naar-het-logo/165577010.html",
+    "lr": "right"
+  },
+  {
+    "id": "gee103a193a90",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Premier Jetten over nieuwe partij Mona Keijzer: ‘Benieuwd naar het logo’ - De Telegraaf",
+    "date": "2026-12-06",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYUZha21Rby1WUU5sUXRSVFo3VU9JVzdoWUlPWVlQNHBEZUs5NXBBa1lHQnZfYUhDeDQ5Q3AxaU55VnVYR3lNbi00R2l1NkRTc3F3NHd5MjIyTVN5eU91azFQUjF5bERjZlJISGhuQjk0QmY0MTlTWWhiUnNWczhVckRqWHVNaDN3Umw4dk5VNlNCdENBMWdDTWNEeTEzOFJ6Qkx2V2l0UTFwZXk2VlNaUXBQV3Rjdw?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "gf3c77a55acc1",
+    "type": "intl",
+    "src": "De Dagelijkse Standaard",
+    "title": "Karremans (VVD) lacht Rob Jetten openlijk uit en sloopt sprookje van tien nieuwe steden - De Dagelijkse Standaard",
+    "date": "2026-12-06",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVFDWUEyR2dYQk5kQUN0Wm9vQ2pWS2d1c0hOcU1XQVdVSmF1LWh0dDJaMWtKUUZNcHdCbWlsUk85bTg2TmR0dlU2QnRrZ25wbnQ0amtROU9CU0c2TnBRVTNJc0I0OXlnWDZvU1M4RDBQbndHWjNWM3dMLWx3Qk9QQkJ5M1JNemJBU1JRWXVJQ2VzbGh0WlBvS2lGYkFiaGVneF9YWnI3TmU?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
+    "id": "gedfe45476768",
+    "type": "nl",
+    "src": "Headliner.nl",
+    "title": "Kabinet-Jetten verraadt belastingbetaler en pocht in Brussel dat ngo's weer met hulpgeld lobbyen - Headliner.nl",
+    "date": "2026-12-06",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOalVfa0V1VGJHZFZHZDZ3QmhNZlJSU2ctTUxYVWRVX05HaW1HTV90c01HcGJ1MmgzWmt3VW5IemdiVmlSaEpwak1fX2FGc2VPaTM4bHpCOWRUVmotbk55VlNfRjBoaW1JZ0UwcEktb3JtVFJ3LXZvdVp0X0hvWFlQUXlfUlZmNFZLRlFzSVF0VkdBMXJ4NjJ6TWdaTnBYWXhvcDZHRFNEUEszNmFReVlBMGg5bkh2eVgtX1RFQjJ2SVd0SWZucWlFNTQ1R2xhaXV5dXgwOE94ejhnTFg0bDVINDhMODg?oc=5",
+    "icon": "📰"
+  },
+  {
     "id": "gc2a883a7ac3d",
     "type": "nl",
     "src": "KasLek",
@@ -8,6 +50,17 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbGFxUEdPeHpNdlhkc2FfLUFDMGVBdW5NcDBRWWNTWU9sMHVJY05hc2NFcVM4a2tHclJtVXl2RGk0TFN3Z0JVN0VXMUZ3UElwSXd4ZHFJRGszR1VJU3lYRGF5MGpJLXJPVndkQXdfU29KWFR6OWJfTHNtRnB1ejZrcHZxZHpLODNEUTRXQTFfOWtNelNISlRZ?oc=5",
     "icon": "📰"
+  },
+  {
+    "id": "g27b79b20338c",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Premier Jetten steunt Geert Wilders na Pakistaanse dreiging: ’Weerzinwekkende beelden’ - De Telegraaf",
+    "date": "2026-12-05",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSTNPLTBiVkNkTzRzTThHSDVnNVVGdjJNSktqTEpLR2VWTFgxbm5RcVM5NVVqaUdWcmI0eHpEYmo3RS1CNGF2Y2JtQ1dQYzlpWDJfTlhGTWxTY3UyV3cxVkVxS0tfTEJPUFJWdWJnV05rb3lUMDU0ZWY3Zjd5QTZma0xNY29BN3E4V2FwRm9hY0FhZmxtQ2xldmoyN1BHcGlscEltYTZDeU5pTG4yRjRYV0hsODVkSUt6YVNwSW1vRW5pWFNsUlN2V09MWFY?oc=5",
+    "icon": "📰",
+    "lr": "right"
   },
   {
     "id": "g542d4f6c29fc",
@@ -6895,6 +6948,16 @@
     "date": "2026-11-11",
     "sent": "p",
     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOEduVGVEc2M0dTRhWGpQcWplZ195LUhZTXFEYjhZMEtoOHF0OHBHMFNjVnA4eXpnQUNQZ3J1WmJ1YlZsV3pJdTZhZEhNYkVnU2RZQ2tUY3BOYTdmcVo3WEN4b2g4X0poUTVQZGYwMEo5TzVVblFBdlVFYUtIVERHdUkwNUU1bUFteGc3WDZjYw?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g3a82f7b78d9e",
+    "type": "nl",
+    "src": "AD.nl",
+    "title": "Jetten ‘vanwege de actuele politieke situatie’ niet naar EU-overleg in Dublin - AD.nl",
+    "date": "2026-11-11",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3hScENtZllYMFh5LWJjYm1MczVSeHFBaFpmLW5ZQUU3aTNLNzFCZUIteFBQOGxuMFlnU3ktelpjQjROR3U5M2xsUDZLSUFIOVc3eExscllaY0RNeVpINGNwanVEOUtYV2JfY0RBVlNQSVB1QVV3Tkpybm5kN3lXOUVWOUFkdjZFSXRYWlRHamhjNGc1Zkc0TUpaWWE2alQtY3ZQbTViUFUtd1FYOHFMcWdR?oc=5",
     "icon": "📰"
   },
   {
