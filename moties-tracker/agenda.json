@@ -1,56 +1,8 @@
 [
   {
-    "datum": "2026-12-08",
-    "tijd": "2026-",
-    "titel": "Stemmingen",
-    "locatie": "Plenaire zaal",
-    "soort": "Stemmingen",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09087"
-  },
-  {
-    "datum": "2026-12-08",
-    "tijd": "2026-",
-    "titel": "Regeling van werkzaamheden",
-    "locatie": "Plenaire zaal",
-    "soort": "Regeling van werkzaamheden",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09088"
-  },
-  {
-    "datum": "2026-12-08",
-    "tijd": "2026-",
-    "titel": "Tweeminutendebat Milieuraad d.d. 11 december 2026 (21 501-08, nr. 1066)",
-    "locatie": "Plenaire zaal",
-    "soort": "Plenair debat (tweeminutendebat)",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09193"
-  },
-  {
-    "datum": "2026-12-08",
-    "tijd": "2026-",
-    "titel": "Begroting Justitie en Veiligheid (37020-VI) voortzetting",
-    "locatie": "Plenaire zaal",
-    "soort": "Plenair debat (wetgeving)",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08433"
-  },
-  {
-    "datum": "2026-12-09",
-    "tijd": "",
-    "titel": "Aanvang middagvergadering: Regeling van werkzaamheden",
-    "locatie": "Plenaire zaal",
-    "soort": "Regeling van werkzaamheden",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09089"
-  },
-  {
-    "datum": "2026-12-09",
-    "tijd": "",
-    "titel": "Aanvang middagvergadering: STEMMINGEN (over moties ingediend bij het Tweeminutendebat Milieuraad en eventueel over moties ingediend bij het onder voorbehoud geagendeerde Tweeminutendebat Energieraad (formeel) en klimaatonderwerpen Milieuraad)",
-    "locatie": "Plenaire zaal",
-    "soort": "Stemmingen",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09196"
-  },
-  {
     "datum": "2026-12-09",
     "tijd": "2026-",
-    "titel": "(onder voorbehoud) Tweeminutendebat Energieraad (formeel) d.d. 10 december 2026 en klimaatonderwerpen Milieuraad (formeel) d.d. 11 december 2026 (CD 8/12)",
+    "titel": "Tweeminutendebat Energieraad (formeel) d.d. 10 december 2026 en klimaatonderwerpen Milieuraad (formeel) d.d. 11 december 2026 (CD 8/12)",
     "locatie": "Plenaire zaal",
     "soort": "Plenair debat (tweeminutendebat)",
     "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09195"
@@ -74,6 +26,22 @@
   {
     "datum": "2026-12-09",
     "tijd": "2026-",
+    "titel": "Aanvang middagvergadering: STEMMINGEN (over moties ingediend bij het Tweeminutendebat Milieuraad en over moties ingediend bij het Tweeminutendebat Energieraad (formeel) en klimaatonderwerpen Milieuraad)",
+    "locatie": "Plenaire zaal",
+    "soort": "Stemmingen",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09196"
+  },
+  {
+    "datum": "2026-12-09",
+    "tijd": "2026-",
+    "titel": "Aanvang middagvergadering: Regeling van werkzaamheden",
+    "locatie": "Plenaire zaal",
+    "soort": "Regeling van werkzaamheden",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09089"
+  },
+  {
+    "datum": "2026-12-09",
+    "tijd": "2026-",
     "titel": "Tweeminutendebat Eurogroep/Ecofinraad d.d. 10 en 11 december 2026 (CD 3/12)",
     "locatie": "Plenaire zaal",
     "soort": "Plenair debat (tweeminutendebat)",
@@ -90,7 +58,15 @@
   {
     "datum": "2026-12-10",
     "tijd": "",
-    "titel": "Aansluitend: STEMMINGEN (over alle begrotingen en eventueel over moties ingediend bij het onder voorbehoud geagendeerde Tweeminutendebat Landbouw- en Visserijraad en bij het onder voorbehoud geagendeerde Tweeminutendebat Raad Buitenlandse Zaken)",
+    "titel": "Aanvang middagvergadering: Extra Regeling van werkzaamheden",
+    "locatie": "Plenaire zaal",
+    "soort": "Regeling van werkzaamheden",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09423"
+  },
+  {
+    "datum": "2026-12-10",
+    "tijd": "",
+    "titel": "Aansluitend: STEMMINGEN (over alle begrotingen, over moties ingediend bij het Tweeminutendebat Landbouw- en Visserijraad en over moties ingediend bij het Tweeminutendebat Raad Buitenlandse Zaken)",
     "locatie": "Plenaire zaal",
     "soort": "Stemmingen",
     "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09198"
@@ -102,5 +78,29 @@
     "locatie": "Plenaire zaal",
     "soort": "Regeling van werkzaamheden",
     "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09090"
+  },
+  {
+    "datum": "2026-12-10",
+    "tijd": "2026-",
+    "titel": "Tweeminutendebat Landbouw- en Visserijraad d.d. 14 en 15 december 2026 (21501-32, nr. 1863)",
+    "locatie": "Plenaire zaal",
+    "soort": "Plenair debat (tweeminutendebat)",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09349"
+  },
+  {
+    "datum": "2026-12-10",
+    "tijd": "2026-",
+    "titel": "Tweeminutendebat Raad Buitenlandse Zaken d.d. 14 december 2026 (21501-02, nr. 3515)",
+    "locatie": "Plenaire zaal",
+    "soort": "Plenair debat (tweeminutendebat)",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09350"
+  },
+  {
+    "datum": "2026-12-10",
+    "tijd": "2026-",
+    "titel": "Debat over de Europese top van 17 en 18 december 2026",
+    "locatie": "Plenaire zaal",
+    "soort": "Plenair debat (overig)",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08121"
   }
 ]
