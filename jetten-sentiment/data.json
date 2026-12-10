@@ -1,5 +1,181 @@
 [
   {
+    "id": "g2ddd72eadd77",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "icon": "📰",
+    "title": "Begrotingen kabinet-Jetten door Tweede Kamer aangenomen: links is steunpilaar bij probleemdossiers",
+    "date": "2026-12-10",
+    "sent": "p",
+    "link": "https://www.telegraaf.nl/politiek/begrotingen-kabinet-jetten-door-tweede-kamer-aangenomen-links-is-steunpilaar-bij-probleemdossiers/165926378.html",
+    "lr": "right"
+  },
+  {
+    "id": "gffa0076b827c",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Steun in Kamer voor harde lijn over Brusselse begroting, maar D66 minder streng dan Jetten - De Telegraaf",
+    "date": "2026-12-10",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOUHN2Q2J0VlR0STdvM0RQbW4wSFFCZ2hLbkhaQVEzMHJQaE9CdFYzQW9aQTVJbm1XMXdiYi03WFRaSTctVjNGOW51NFFVc252aUJ5QUx0a1A3WFV3MlZwTlVUbjR4bUMza3k5NnExMXB2eWhZQUstaXFCY2d2UmVUa3h2X2pjZkY0d1dGZHUxWXMweXk2SFpzbjdyYzgwbkRSVU9rT0I3LXdSYXhGR3lOQlh0ZlB3Z0dVOWNkSkNqVXJtamNXR2tvLWNoLXBDTVRhTVB4bw?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "g7e9dc5a5cc80",
+    "type": "nl",
+    "src": "WNL",
+    "title": "Oud-minister Jet Bussemaker mist leiderschap bij premier Rob Jetten: 'Dit kan eigenlijk niet' - WNL",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM2xsZUFKUDMxVEJsdlFXMXB0NllmaVdIYUU5WUE0Q2M1OC16a1FuM1hOQ1hRdUNfLU9ySVF0TXlwVU91U01tZnJTZnlzd3lpdUp5d21DM3VMbV9Rc1VLenpTSWd4Z1NkYlh6QV9waV9LWmV2cUZGNnpHckVoWDkyVFZ0UnR3d1dsT1RiN21mSmZtWmptNUNKT0I1bGsyN0ZKdExTQl9naFBmaGk4WVJvSW5hZTZFZ2M?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g4651b822a447",
+    "type": "nl",
+    "src": "Nieuws.nl",
+    "title": "Jetten wenst Eisenkot succes bij 'grote uitdagingen' Israël - Nieuws.nl",
+    "date": "2026-12-10",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUlg0U2VoUHVaSE5XcHNscC1pY0lpTjBFRnJvLUNKenBRa0l2a0xIaFI5LUI2YktkT1VYUHZBQjhIWHMxbVVyTDhOd0dtTGpLNEhfa2Fucmg0SERMZ1otb1hfeEZrSmFhQXhBcjVVYUhvOVctVFVfRUN2SFFZejZBZXBLYVRDOUpfMDFkbg?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g0dabd1976ddf",
+    "type": "nl",
+    "src": "1Zwolle",
+    "title": "VIDEO | Premier Jetten bezoekt Zwolle: ‘Alleen meer geld toevoegen is niet de oplossing’ - 1Zwolle",
+    "date": "2026-12-10",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNM09ycFc0eUVRMVl2Sk5PZURVSjBnXzNZUlBDVkoxMTZyUmN3NDRMYlQyN285eHloa1Q5OVhKZlhnSUVWLU9jeW9OVGJqR3Z3NkdwQlpIRnJ3bTZtUWNONVdaNVVRN184VE9qWFBTbEZUQjliM3lzUWY0QkhDSXlYNjhQeWIzUkJXVW41Y1RCbXc2WGRQX3FKRndYdWxDblh3cTZpSUIzakFLTm5HdGRvNkRsQWd4STI5bXNiaEFn?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gbbaf1daecae3",
+    "type": "nl",
+    "src": "ZwolleZuidNieuws",
+    "title": "Premier Jetten onder de indruk van jeugdhulp in Zwolle-Zuid - ZwolleZuidNieuws",
+    "date": "2026-12-10",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRUN0UW1OelVUVGVEdkRTSldoZmdwbGc5Ny1WNm9oUjdVVVlDUUNudHBGNlhMLU5zbzk5RlpGZWJSbFhvcVhfYVFmTDJ6bGQ0SDZNbU9PQ2Z3dnlUcmNnMmp2UDhRQjU5NC05M0c2a1E1WWhrNEdUdV95eTRqMzBnVXdBMDdOOTFwemxRSW5NS3lQZVQwUHVkbWtzV0Njci1B?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gff39e0d19259",
+    "type": "nl",
+    "src": "AD.nl",
+    "title": "Jetten: We moeten de aanwijzingen van sabotage in de Rotterdamse haven ‘bloedserieus nemen’ - AD.nl",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQSDhJbXUwVldnYVMwX1VmT3hCeFgwOEdDQWV1NnNxRkltWm5ScklTckRvb1U4Zy1ocVZiUTVZWmtFTG13aWtFT1E1d1g3a3dqaThVTG9GRUdzU2dsYzBhV2RKbktqSm9yN2s4VEZVd2JiV25md3hLMW82bU14VkR0OVZkYk9PN3NKLXdJMHI2UURORjlKNVBrclJsdGhNeEdZR3N3MWhqTjI5Z2xVNzJuQTlHb0g0aUU5WGttSm1HV200T2s?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gace7d98f3b26",
+    "type": "nl",
+    "src": "SpoorPro.nl",
+    "title": "Jetten benadrukt belang snelle aanpak kwetsbaar traject Zwolle-Meppel - SpoorPro.nl",
+    "date": "2026-12-10",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDQyRURyOFNmZEFRTUQtTjk1MW9CWTdlYnoyamw5RXpILThkNEhjY0lSR01FLTR5M3NheTBXQnVfblg0VldwMWFzNW91VmFTd3VrYkI1WlJMZWNBXzMwTFN6ckJBZDR1TXl0YjRwZDR3aDcyVkI5ZXlKb3NmMlloLU1fRkZqWkQzWDVDcE15ajFKX2hMRnFJVzUzMnFZUFVwc0Z6Q29PcWhYQXFZNVdDNzZuSk4zMHJMMjF6ZQ?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gae1dc6b94dee",
+    "type": "nl",
+    "src": "Welingelichte Kringen",
+    "title": "Jetten wenst Eisenkot succes bij 'grote uitdagingen' Israël - Welingelichte Kringen",
+    "date": "2026-12-10",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYnJKOGE3ank2cDNORnptUjFqVlBiS0pYaWtERHlKRld6ZkNSNENxaFY3ZVMyV1NtZW04UFVEaDdXRGZaVjFzRkVUaXVZbzQ2M0lCdS1pVmRlTS1KbFJIaTZ0M2xoQWljWUVCanBEcDZPX0tfaExmSnM2cUpYa0o1TUZQTFlVR2pqcG9PaFV4Q2pPX3E3T1VuR01xTHhVV1Y3MzhTR1FETmg?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gacec1f3aed72",
+    "type": "nl",
+    "src": "WNL",
+    "title": "Jetten wil geen escalatie van maatregelen na Match Act - WNL",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOODZwWFg4SlBWR0x5bTg0bDR0Rms3dGgzNU5pLU10bjBNcjl0STNDaVowNzhJTUVHMkdaSEx0RC1zMnFDRDF2VExyTXpja29pc01pRXBORFBxQkVyZ3I2aVFXUVZTaFdtcWM3eHdfbmpFUlZZYUZqS3cxR0s1MmVkcWVuMWNNTGc?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gaf14cefd3754",
+    "type": "nl",
+    "src": "Trouw",
+    "title": "Kamer steunt begrotingen kabinet-Jetten, maar rechts moppert - Trouw",
+    "date": "2026-12-10",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVkZTVnZZT3dWUDFfYnM2d1kwa09hODVIUjFFRDgzRHFKcjVnUW5VbXQwUURZOHAwbjRiT2puc2twelpMNmNrTk1jNjgyZlp1MVAwd055cU1qTktRR1RBaG1kbUU2YWw0TjJlMjM5LVlQWkE1bHEzdkQ4Q3NQbHFZcmhhZElyb1FOcEFlSFljYW44ZXkzQ0RhbU1MREJHSGxR?oc=5",
+    "icon": "📰",
+    "lr": "left"
+  },
+  {
+    "id": "g4eabf7e823f4",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Begrotingen kabinet-Jetten door Tweede Kamer aangenomen: links is steunpilaar bij probleemdossiers - De Telegraaf",
+    "date": "2026-12-10",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOLVpYSm1HcVM1NVo5TkVVVGtJdHVVdl9hTFhaMklfR3lTNXBxZlA4VThPVENNT1B5Zk04LWVWTDVNQVo5VVN4eURLUXp6YjMtMTlxMDMwNXFmakUzSEY2WkZ1SGlNd0o4UjMxd0s3Qm9wY0ZaM2JEaWVJLWwxU0dQaFNOTFQ5cEJjU2NkZXdhc1FZd0VyWkxpUFlUcFhNaF8weV94V3ZOXzV2R21BenRSVXNHNkY3aHJyRW42dnJkWm9JdWlaWUJhNTRiRUw1TkRxT3RoNTItRWF1VXlCOTVj?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "g024c3c6a59a3",
+    "type": "nl",
+    "src": "AD.nl",
+    "title": "Volgens premier Jetten houdt het kabinet met alle scenario's rekening: 'We moeten ons niet laten intimideren' - AD.nl",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMDVOSmRYWnB0ZWQ5N1R4RlZUdHNFaTA1cGduTl9QNnZsOFJFdFNqbWZhQnctcTRmV1ljR3JHOXVVcDhMUUp0eDVobkVxZ1hZVnlIOUFzQ2kxNlZGM1hKc3R1SmV2ZWF6UE5xcVlDM0ljeFhGOWw0a2hYcUVjb3NXYUtURXdlUDBFQTQtSkpjVEt2Mi1tQi1XOUpsWVl3OWx3NHdXdjNqMTJjMC1GdGFkbmprLVJtUmtEYWtMNzVBaHlHd3ZWeEVuTDEzV25NeHY3LWhOSy1GUzZXS3VBYUZndG1QVTBoYkhXRWlwSlFWVnktLUpPV21OZEs0Zw?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gcd9288a22ebf",
+    "type": "nl",
+    "src": "LinkedIn",
+    "title": "AI-deal van 33 miljoen euro helpt kabinet-Jetten aan meerderheid. Oppositiepartijen Progressief Nederland en Volt Nederland hebben met het kabinet afgesproken dat Nederland de komende jaren 33 miljoen euro investeert in AI. Met het geld wordt onder m - LinkedIn",
+    "date": "2026-12-10",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPazhiV1daUGtldVVBV2RLZ0ZZLXhsZFF6endncWx3MEVJR0M2ZFVVTHEyeDAxemppWm5jdzVYUjZtbVlrQ29MdThqeFRydEVSdm5IYkdBeHdCeG4ycXVTeV9kakJ3azJnbDFCTHJhWFQyOU9EeHQ4ZUQwaHRBcHd5LTRqc1dOcFlReUpObmZjYWFlNXJqNnVrSXNCNzJZUWhHY2VHMUNVLVEwSXFjNl9oR0dfZ1ZaT3pIWDVnS0V6cVEzSzVzREE?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g92903f3f9b26",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Nieuwe suikertaks van kabinet-Jetten maakt hagelslag 71 procent duurder: vooral mensen met kleine beurs geraakt - De Telegraaf",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQY09vNERxZzJTRjVncmh1OEtvOTlVRGxFZGlfQ0xMVXE1dk4zdmczT1FsMVQ4Mlo0bnZQOVpiU0RJMnNRV1lUMy0yLXlWQ1RtTzBkbERTY2otdEJ3cXlkWEFaRkhmaktPX1F1WlRULW16dVAtY3lYa2tNSWgwbVdzcWtfN3R2MTdfa0QyQXZ4ZTJTVXZfd0dDZ2wtbl9UWG04anhSMmFET2FhYXM4bDJIMjRjRUVhUi1TWUVyWmUtdTk2UlkzU045VGhuQkhPOWViOGgzQlhYUEJ0djc5emwxSHZSUFJTMEwtNmZady1pdlk?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "gf5fea2d75ede",
+    "type": "nl",
+    "src": "bnr.nl",
+    "title": "Pro en Volt trekken met AI-deal van 33 miljoen euro begroting kabinet-Jetten over de streep - bnr.nl",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObXUtVWk2Vk9kbGVaOUUwUlRSNDhXWjY0amZGOWJBMnQyVWdpeWNfVEpGa2JwQ1hQbHQ3WmZrNW9IbUtUaUYtLUdudDZpb1pHN0ZhN3Nmakh3TGgta3ppOFhMOHoxY2JKYzY1elBSb0NCWFg0RzZZNjZzQnI2Q0tqbHJpZzAzMkVrczJXNGt4eFZreTRuU01mclRiU0RQSHE4ZUw0eGhGQlJxS3lzUDZaLVlrd1RxN21xUzdWYUs0M1VUUEs0c0E?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "gab793db44bb6",
+    "type": "intl",
+    "src": "NL Times",
+    "title": "Dutch PM: Foreign state, sabotage real possibilities in Rotterdam hydrogen fire - NL Times",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPRnlQcEtJSmNGQjZsWXVmWmNGR3hrVGhtVk5kYXp0b2t3M0lZWlBFa1BKVkNvUWx3NHJ1Vm03RVptTmphUHoxTDRzZHdUUWN6VTM5S1BySUJuWnZiNjV1LTB0bXhaYlYxdnU1OVZ4T2x5aU9pckg5NjFLMXVPenhwbmI0U3pFNDcwY2FzSkdCNTZMMnhEOUY1Vi1PNmdhU19xRjktV1otcw?oc=5",
+    "flag": "🇬🇧"
+  },
+  {
     "id": "g7ab643e6daf8",
     "type": "nl",
     "src": "de Stentor",
@@ -433,6 +609,16 @@
     "flag": "🌍"
   },
   {
+    "id": "g49a7dae7c086",
+    "type": "intl",
+    "src": "WTVB",
+    "title": "Dutch trade minister travels to US to lobby against MATCH bill targeting ASML - WTVB",
+    "date": "2026-12-07",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQl95eHJjY1hCTmQzdHlWbVg3c25hS0VyeGd2bFFCamRpaV9mRWdxSWs1NU5wd2w0VHM1cmxtZmNfeUZmTjJYc1NCa3NKRGZERjl3bGFzWDk0aXM4c1VyeWtOSEFFWS11Y3Z3ck5YTDlSR2t3Z2hWcFRleFAyRmVReDh3cV9HQjRWbFhZYURBMWVidVVpX0VLVTdtNTVKeGs2RE80b09ZUWFTczBS?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "ge8df0546c0f9",
     "type": "nl",
     "src": "De Telegraaf",
@@ -544,6 +730,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmlQYTl6WllCcUh3UGZ0eGk2MWgyb3RqdkVLMUJqVHczVmpoUVVWUVhKYmNfN2VHWk9UQzlVdjRMR1U3dkhodUdReVF3MlpzZmVqRVhaeHhVRTZpTFVIQVpMdVFYWGh0cTFTSlRZYTNSWVVUc3lPMFE1Y2JIclVsc2Fab25zb3B1Znp6bGlNTTVEZUNMTHcyeFZva3gyUkQxb3lkXzdfeXFZeEpyZGhBUVRId3I5UDFm?oc=5",
     "flag": "🇩🇪"
+  },
+  {
+    "id": "gfd2f9fa54320",
+    "type": "intl",
+    "src": "Reuters Connect",
+    "title": "Licensable picture: Dutch PM Jetten to meet Belgian, Luxembourg leaders at Benelux Summit - Reuters Connect",
+    "date": "2026-12-05",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQNFZhTE80c2pxUjQ1d0FQb0RkT2VVX0Z2TzRKeU54OGc2MDNIRkF6X21uVUh0ZkU2dEphaEdhMFltcUZ0NEprQm9Nc2IzYTcwM0NtM01KblZWSnoyM21kSW5tMHRfZ29ZY3hPdTFXV2dxWmpPdm5pZFBFQXltUTNyOFFxMS1lUjB2MGtuSEY4akRTZGN4R05jTkR0aXFEMjh5MHhpYnZZX3BVQlJHTkFYb0hvaTBNVXBWZWdMZGJlVDU4UktQRnVvc1l1Z0hmVXBuM3FzOHFhYmZYV1htSWhBbGpTOHB3Vy11STdDbFJ0RVZwR01JdUl4RzdaLUJQSVZyZ2pEaF9CTVVkNkxjd3hHaWhaTGM2Tl8tT2dqNzUwY2NpVXpYWlNXVDQxSkJGSjk2QXFSSWRoOGE3OFVMd29OTnFWZ0d3c1JhRVc5cnF1cXZkRGlZdnM0?oc=5",
+    "flag": "🇺🇸"
   },
   {
     "id": "g542d4f6c29fc",
@@ -4647,6 +4843,26 @@
     "date": "2026-11-15",
     "sent": "a",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNb0ZOV1lKVDVCWUFDVlk2YnN2S2lGQXI3NDZWczlFRUwtSFh3dzhFRmZCRGsyV2RMMVNOcHBDcDhTM3I5R1k2ZGF0dnVnNjdPa0JsQy1teVNDV3hlOWR5QmFITDBDZDViMXFnTlVJb0sxdG1vZGFYcUpxanFzbGdieQ?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g1fcb97e84f25",
+    "type": "intl",
+    "src": "Euronews",
+    "title": "La coalición de Gobierno en Países Bajos pende de un hilo - Euronews",
+    "date": "2026-11-15",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMEt0WGpMV2xMZVpyQ2RqVmhuS2VyYWZpSDVVSllla2xnQ2IwQlFYSDZZWWhlTHp4MS01NnB2RWhqX0tzS2o0VGs5dVkzaXkxVTNDcGdxSHBkY09mYXFtZjRKVDN3clRMZnFpZ0NOZGZmQm5la0pnUEtCZ0NBVFZTLXpKQXRzSnE1eTFNSjlhaXFfYmFzT0RnUENzaFlPLUh3UGZ5YjlNZldzRHdVeTV4QkR2VWZZNWFpZ0x3WUVOdHM0enc?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gc90fca52c44a",
+    "type": "intl",
+    "src": "Euronews",
+    "title": "I Paesi Bassi sono sull'orlo di una crisi di governo - Euronews",
+    "date": "2026-11-15",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFJlUHN5YVZUbE5fOFE4aHMtQmhwRXNkUE5WeFBOVm9odG9qajBCUzBBVkJHenZGVlJXNTQtQWR4cThNSDVJM0V1U1dHNmdfaVZMZWJXQ0lyZWFEeVRqZzNiOGhTV1BnS210X1hrazYtd3JRSnlaQkI4dkkwQURSVDVKRHIzcmFESHR0WGRXTU43aFFWTnd3ZlVYeUJLSlhtSEhNcFFBV3gzNFEwajRyZ2MxQ3hfM0RIcUZLR1BQYW5WdUE?oc=5",
     "flag": "🌍"
   },
   {
