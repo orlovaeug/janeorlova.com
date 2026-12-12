@@ -1,5 +1,116 @@
 [
   {
+    "id": "gf898ffecbbab",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Premier Jetten in gesprek met Wouter de Winther over ASML: 'Nog geen afspraak met Donald Trump' - De Telegraaf",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPb0Y1UndRdVBvaGdjQUNUSmpnMkVYdk5FSXAwa2tEN19UQVNzODlRRmRhcGpmTFprQ0tUTU9WSlZsamx6Vm9TVE1VSDJORUlNSkp1Z245blFmc0g2cG91R2MyU0RxR3FwZE5GR1BCVmNZY0Q5a25zblV0TkFGVjhLVWtYamlrbVlMYWxOUVlsMnZXQ1FPTnhtUXBOSExtWjBwSW9rX2Z1WVV4NzNrd1lGeWw4N2dQc3pSNUdJSzZuS3U2RWIwcldpbHNfNmR0eGhvcGpZZA?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "ge64f53087d53",
+    "type": "nl",
+    "src": "Leidsch Dagblad",
+    "title": "Premier Jetten staat stil bij enorme tragedie in Servië - Leidsch Dagblad",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmpwUjhfLVBoOU9CT1JyYkZPb25nSm5KMnlxdXhDRnE3X1FZaHFGenVhYjFaYmJMbllxU2h5Z3lSR0NOb25LUEJrU1ZFNnZUWHh1bnNNSUNvVzBfTzNPaC1ZSXZSUHhDV3B3WC1tajJIMzZHLXJjRldZQ2R2SmgxRWtJQkdXektTT2VpOXpqTnBuY0ZNN2hfZzczVEZ0S3A3VEotR1UxVWM0RG5EOTF6Sw?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g4f414a7c3fd5",
+    "type": "nl",
+    "src": "Nieuws.nl",
+    "title": "Premier Jetten reageert op explosie in Servië - Nieuws.nl",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQY2w1WDk1b0lmVU81QzF6dHRuMEtuSXNKc19Bak02NmJpVDRsRi04NmxIbm5Mb0V5NldFeGtpRE90eDFIczhjRUltaUstUms3NHRnTm9jZGFNMmtrUGlqdTFsb254N282d3JsTkk1R2I4Qy1MaktWRWdoZlZLMWxGSzVZc29qbW04aWJTQ3BnTmFPcjQ?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g3322ca9e104a",
+    "type": "nl",
+    "src": "Bright",
+    "title": "Premier Jetten noemt de miljoen satellieten van Elon Musk ‘heel slecht nieuws’ - Bright",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ0NidHJaTzd6MnpBazMxRXhoRU56RWFZSU9IVm1ObEk5LUFvLUFtVWJnV2dUdzBFOEltV1d0bTZ2U3JTWGJPWkdyeTY2UGhHZG53eHl5dDN5N1M2UmdHbWtBUDFtekg4dTMzVUQwcE5HSGRQYTdnck9CR0FrWDEwZlh0MXBaLUljcTdqcjBQQjFiX3MySS1kX2J1TWN1Nl9fVDUwdmZpVm4xNE5NMnRmMGcxV3FHT0NWU1E?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g3ef6c747bc8b",
+    "type": "nl",
+    "src": "Welingelichte Kringen",
+    "title": "Premier Jetten staat stil bij enorme tragedie in Servië - Welingelichte Kringen",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSnlabE1zTTBSSjIxWWJwZGlPSnlnN0x6Z1ptSG9HUTQtSnFsVmtuWXA2TGc3Q1pCb0hDdi1UTU51UXpvZnQ2Rkp1SlBJcDVZcV80SVptV0ZQaUJ6S2xja3ItUk0zSEQ0TlJ0aTA1ck4zbU9RcWk0VjFmT1l6MXIwMjJxQ3ZEZ003LTdDbEp4eDZFUUJ5RUF2eWRYNGJOdjh4ME4teTBB?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gceef82036702",
+    "type": "nl",
+    "src": "Noordhollands Dagblad",
+    "title": "Premier Jetten staat stil bij enorme tragedie in Servië - Noordhollands Dagblad",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWEQ4eERMMGVoME16SkxJRFRFeS1LbVcwY3hBckFIQmJ5UVpOdklmb0FsN2xuOTQ4bVFicnczXzJBNlZLUTN3VmMyZUlRcWtraVZWSXVLSmhVSXlXU08xQlZ5OU1pbHE2ejVNLXVxd2JaVmp2STFHdTdpcFMwMlhPYjVtckhDQzZHLUw2cmt2NEk4LXZNY3RwWm9vMGlSckNxWEpIMmpvd2dHd0txMlpFNjh3NkM2VXZR?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gb768c4290f1a",
+    "type": "nl",
+    "src": "Nieuw Rechts",
+    "title": "Jetten maakt hagelslag fors duurder: ‘Genieten met mate’ - Nieuw Rechts",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPdDZNTFlIX0QtZFV5ZG5aQ2xIVDFJYzM1bDBjN3BKNTU5NXJHUGFqemtTX214dXo4VkNncTZuTXBwMm5qR25fRFlzMlhvYlVpckhpV0xPQ2hkTElrbGVNQTRGcjZOamtOaVlwZXNiQ1BETnBreXBmR0RTYUJ1dVhjTGdVZS1jMFNvSktz?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g291ffefab69c",
+    "type": "nl",
+    "src": "IO+",
+    "title": "Wennink wil twee commissarissen voor energie en digitalisering - IO+",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZHZMbnl0bkZYMDVKRDFBcWZIelVqNzI5eW9vbmtnMHJkRU5oTV8xdWdzY3BRLVFuZEgwNVlnNUhXN1VLUEl3cHpsamVRbmNyRHVhNFRGRzk5Y1RqTF9VY3FfekNjeVBtekpVb084RjM3UlRmbkp3TnMxdFpqQ3hmLU0zOUVCc2RDMExsN1huWGVIU00?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gc7f06649b35b",
+    "type": "intl",
+    "src": "De Dagelijkse Standaard",
+    "title": "Krankzinnig: Raalte zonder stroom, Jetten sloopt het gas - De Dagelijkse Standaard",
+    "date": "2026-12-12",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemg4eUpSVnBOcF96aHhabThfQm1tMUptNXFtRmR1TkRpdW91b1NFcEdHdlRxSU4tZ04zekJONVZydG1MbVhRVWdyMTh0dXJSR01qeXlfSHE1UGJYeGc3a2dEanp4RkJMWjYxZ0VBSWFCei02RnFWVFJPVXpFN2g5ZTA4Qmc4UlRaUnVsTTlMN0dLSmI0NUVkMGtUSnhaT05QYzBaV3gzZFh4LUJsZ0JGcEVyM0h6ZVE?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
+    "id": "g693f5851dc54",
+    "type": "intl",
+    "src": "Dealroom",
+    "title": "Den Haag is too hesitant on investment and the Netherlands risks a gap it cannot close, writes Peter Wennink to PM Jetten - Dealroom",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNd3ZpdGJNZWhGd0ZhX2dtbEtDX3UzUnRmRmh6SUhYQ0JBVWdqT004aFc3bEhjVmYxdmNuQ1dxRkZGNXJRNkVNS0k4OTUtNG1IZGE1S0oyN1NaWjRLVlJLY0xPMll6LXZyRlJIdWhyRXYxaWxteFVzWGlJaXVIcTRfVjl2NTRWTlJXZnBmZmFheE9rSThQZkRzenNCa0hwaDR4MTdRTDdnOWtHMmFUMkZyajZmTW9sMnYtR3V5VEhTQW03dnEzUlpKZ0xYdlE3WTBrX01uQkFOQTUtQTB5Z2tuS3BhTmE2ZmNWTFE?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gdad43f22d7f4",
+    "type": "intl",
+    "src": "Diario Estrategia",
+    "title": "​Países Bajos confirma el emplazamiento para dos nuevas centrales nucleares - Diario Estrategia",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa1hzemwzb0lldjZiLVUtRFlLYWQzY2xYUlp1RnBUd3FtWWw2aU9CckFCTWZXWHFlYV9WUzgza2Jac3pJVWx5MnRnR3NTM3pIQks5YWlwZDA3OXM4MWM2RHFpWU5JTEx1dS0waG9GY212T0hENDdNLTFzOTZWUkdUbXJWRFQ5eGxFUzNCcHlKU1FiVThab1JJaGVLcnVDUjVINmd6WGJmUUFwNnlELXN2el9UcmpwWThlNnlTZk1uWk8?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "gd12cfb9f9f07",
     "type": "nl",
     "src": "NOS",
@@ -471,6 +582,17 @@
     "flag": "🇩🇪"
   },
   {
+    "id": "g38c7e00638f1",
+    "type": "nl",
+    "src": "bnnvara",
+    "title": "Na dreigende kabinetsval heeft kabinet-Jetten meerderheid voor alle jaarbegrotingen - bnnvara",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEpLU2hmZS1lU3JjNDZGU1p1eW1ubUlzcHpVVi1hbmw3TFFFWnRwdF9obzZXM1luYVRqQ0RKNklsZVdPZEwzREwwZS0tRkxoeHJpd3ZkemFvVktXN1NCdjA5WFhNdVEyYXl3dDZFXzNLbkVlbFdPZGpTSWRjLVYxeFFJdy12S0U?oc=5",
+    "icon": "📰",
+    "lr": "left"
+  },
+  {
     "id": "g7ab643e6daf8",
     "type": "nl",
     "src": "de Stentor",
@@ -741,6 +863,16 @@
     "date": "2026-12-08",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMmtnQjZKVENyNTIybklzTmp1bWNKOUtxM1ZVakhDZXVQb0piWTc0RU9fSUx0WE1IcXE3OGdYVUhTRl9BMV9INW9XTkhzbk5GUUNZVVlHZE85RFBoODJfWldodFVhWlRSci1xWnhvM1U5c3dkcGpXWF9wdld1LWdSd2c0ZktyMW93SEMzRmNVZU56UVJCTmR0TDRLQnZBbS0yZjFoV0xWNF9sSTI0YUJrUUZB?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g7033e4fafed5",
+    "type": "intl",
+    "src": "out.tv",
+    "title": "Erster offen schwuler Premier der Niederlande macht Sichtbarkeit zu seiner Mission - out.tv",
+    "date": "2026-12-08",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbngxc29hVDAtMUN1a1hneTQ4YmZXX2RKZ1JnMW9uZ2ZxUUJGemlKZGlxYUFkeGJ6ZmpqU3paQTA4ZnZ5UGFaWGYxVTFweFA4OUtORmxvdXlGd1FyanVCQ2tmYzJlb1Nzekg2X2lxckVyMERkelppSVk1bUo3MktkMTQ3RkJzaENVZHd4QUNjcVQ1N2ZLc0dqSUVpeGRIWnI1c3pHQWs3MUo4QVlZUGFRRmJR?oc=5",
     "flag": "🌍"
   },
   {
@@ -1857,6 +1989,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQajZOMmxKbl8zaWRjbnNRdmJyeGRqSjMxUkhoVjRsRnZKWF9hMmRYd3dhY2hqSzNGOXktampzdFVFUnE1NThkVk5PNXZQdzlZVGpzbkVLWkRhSkdJT3dVMWlIVUdFX21VSy10LVhWbUZZVzFBZDZHMk5GQlNtZVRRa2JnZTRkSUk0YlZpXzFMTjBDb3EwY3RYaUNKSm1VemVzYlBoR0EzR0VXNTEwcDUtZWZIbDUtOWs?oc=5",
     "icon": "📰"
+  },
+  {
+    "id": "g0a0bc53acea1",
+    "type": "intl",
+    "src": "Firstpost",
+    "title": "Dutch PM Rob Jetten to raise US MATCH Act with Trump at G20 summit - Firstpost",
+    "date": "2026-11-28",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeDFhaG9WdkxUMjZ0dFVIUFIwTEVfYWpIRVFFZDY4NEloQXNaRzJ1a2RBUENoWkdTZE8yNGo1NDY5RjRuQU9wZHlPQ2xBVnZlSGtxTE11cFBCMEhHMXI2dnRLLU1JQmV4Mm90YnFpSU5abGYyYng3YUF6ZHBWUlRMM1JBUUJZc29JMExNdXJnMENBU3JtUzRHMWFXV3J3TE9vUXBTaGhHMGFmT1ZMM1EyOEhn0gG3AUFVX3lxTE1FZEVLbDA4Vk1fLVM4SGVia2xYQXlfVlNWS3hpd2RhMEZHM1l1N0hLMjNyYzJyc0lJWW5IdEJTS29RbVA3NVB0UE5RSXMxS2d2TEJDSkZyV2Q5VGtrUTRzUElzT2V5ZTk0VnFNX0JjQTA1bkJkTklsUjQwQUM0VkxtaE1PQkZCWjJ6OE9aV2VhNEs4U0h1bzQ3TW9FbElSbWpSN19hUmlNSFd5UHlBaWRIV3ZQVVJ4Yw?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "g7a4af0ddf39b",
@@ -4603,6 +4745,16 @@
     "flag": "🌍"
   },
   {
+    "id": "g157a5120f315",
+    "type": "intl",
+    "src": "Briefs Finance",
+    "title": "Dutch coalition strikes deal to stay together - Briefs Finance",
+    "date": "2026-11-17",
+    "sent": "a",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV2tkbjBoWjZBSnpreUdXOHgtM1NHNUdUTXBLdWVMa0RfYjlXdUdnTFZJcXZ4cXEzRDV6TWp2Nng5RDRvLVFkV24wRTZ1U0FsT2VjQnBLUmtMLXIyb1ZhTElHWV9ZZ1NsbVVtdUNsSzlqUm9fVXhDNlZadWpWN29WdmtsS3JjbkwyQnc?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "g27259a227f7d",
     "type": "nl",
     "src": "Rijnmond",
@@ -6915,6 +7067,16 @@
     "icon": "📰"
   },
   {
+    "id": "gc653f5d7383e",
+    "type": "nl",
+    "src": "RTL.nl",
+    "title": "VVD-leider Yeşilgöz: minderheidskabinet is mislukt experiment, 'op deze manier kunnen we niet door' - RTL.nl",
+    "date": "2026-11-13",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdlM3Nkdob0U3SDgzQmhzWElFUHNWbUlyVVF4WXBIejBrQzZCV3RBVDVuTlpDZUVLOXFUeUZzdE1rVFJ2eXpsRExNRzBsWEpHamNkWXByZkRVTXpZRWp4dkhFUnRZZXNtQ3N5VFRmaXBzT18zMkZlM0g0aWYydGYzU3hSQ2FaVXBSU2xleWtTM1JoSFFyYnU5NzFOVlYwNm1xZTZKcTlONU9IcS1lLWxpV3BLYlRMRlU?oc=5",
+    "icon": "📰"
+  },
+  {
     "id": "gad56a21ce3be",
     "type": "nl",
     "src": "AD",
@@ -7767,6 +7929,16 @@
     "date": "2026-11-12",
     "sent": "p",
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYkY0V2ZmRFhJUlNmVmc4TEt2aGx0UTdrV3BhUjBXMWVsb0pzaXE3OEd1YmJqbkNnVV83cDNJRWotWHVwcWRxLVZGcENrOGZsLUN5UEJHeWNiMnZaY3ZXZVFrcnB6ZjlYTkFJUmh0dzNITGM1eU5CVWs1N1o5bFdlZ0E0b0pzM3JmMG1ycUxsVkVLVGpSMHlzMm5DRllfWFR6bTF6RU9tVlU0OWdRbWxHdFJTTDNvY0I5dWc?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g76a0c346f94d",
+    "type": "intl",
+    "src": "Jacksonville Journal-Courier",
+    "title": "Dutch prime minister concedes his coalition needs 'serious fresh start' after anger at tax deal - Jacksonville Journal-Courier",
+    "date": "2026-11-12",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObElkUGN0dWlpclhpUi1LVFNBWWhPSENWdzVnYVY0bzBrNXBPdllObTVveUcya3FPSjNLY1gxUVJQdDFMR09vSmNMM1JOWUFjLVcwWEFRcHdKTVZHSVJRWWZTSE9JWXBRQ2hfODQtbXZNV21zZXQ5Rm1mSmY1ZVFtZVQxZ0NJdlVPY1JUOFFBM1pmQ0tVa09HZG9YSnpKNUdIc3RENXhvbDJkNUF1MXVXYXN2RFY?oc=5",
     "flag": "🌍"
   },
   {
@@ -12265,6 +12437,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdjlXWDdwUlZUTmpKMTBaM0hFQU9tVlVuZFM0MWFPRGVHemZObmZDTFk4bjhBT2h1N3VadzMxYzE3eF9QSzEyc2ZPQ2k0RU8teUtobGVQYmcxZHZYZENBR0JmU2EtR2tueVNFdnhDWGFuTkRmOF9kaV81THU4Y1NMamJTLTFJak91UDBndTJBNVhPQ1ZZRVozSGtZUERYVTI0YkZwQ2FlQ2FnOVJfaExVTHYzTm9heHBSajFEbTdXYnhtNkFrdnFFajU2TnZBSUU3T3dvNUlXZ3p1MUxXWXlBWm1Gd2VRQ0NoMFJ5bERVT2xhbnpjVVhNWVhpZw?oc=5",
     "flag": "🇩🇪"
+  },
+  {
+    "id": "g6aa95c45edd1",
+    "type": "intl",
+    "src": "NZZ",
+    "title": "Rob Jetten: Baby durch Leihmutter – niederländischer Ministerpräsident wird Papa - NZZ",
+    "date": "2026-10-23",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdjlXWDdwUlZUTmpKMTBaM0hFQU9tVlVuZFM0MWFPRGVHemZObmZDTFk4bjhBT2h1N3VadzMxYzE3eF9QSzEyc2ZPQ2k0RU8teUtobGVQYmcxZHZYZENBR0JmU2EtR2tueVNFdnhDWGFuTkRmOF9kaV81THU4Y1NMamJTLTFJak91UDBndTJBNVhPQ1ZZRVozSGtZUERYVTI0YkZwQ2FlQ2FnOVJfaExVTHYzTm9heHBSajFEbTdXYnhtNkFrdnFFajU2TnZBSUU3T3dvNUlXZ3p1MUxXWXlBWm1Gd2VRQ0NoMFJ5bERVT2xhbnpjVVhNWVhpZw?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "g6ec14b4ce873",
@@ -33166,6 +33348,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRVZoMzFJbzZEUGkyVDdYeHJXQWZEWTBqbGtVa1E0ZFNCOU5uWURHbzZpQlNma3prVXZKcUxjSHhOUzJYU0YtUnVvRGMxWHBpZHNRc09vOE5wamNwMm5VLTQ0NnY1VWlXWnpSSFFKT2VJV3d5NVhjVHQ3WEc4dTQzQ0F5YmNFWldNWHNkQXQ3dXdZMl91ekFaaXg4MWpnMWVWLXA2WVYzVFdhSzYzTmc?oc=5",
     "icon": "📰"
+  },
+  {
+    "id": "g00999ac67932",
+    "type": "intl",
+    "src": "Life.ru",
+    "title": "Москва учтёт слова премьера Нидерландов об ударах по РФ, заявили в посольстве - Life.ru",
+    "date": "2026-07-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE5TSVE5bUlDSjhYSGJJalgtNEFyVFdsdVQyaDlvd0NwbktNVnl3cDJybnhkYmgwbGhpT0x0UTdB?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "gb6786e32152e",
