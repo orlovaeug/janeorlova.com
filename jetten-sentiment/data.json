@@ -1,5 +1,55 @@
 [
   {
+    "id": "ge94d910facbc",
+    "type": "nl",
+    "src": "AD",
+    "icon": "📰",
+    "title": "Jetten vliegt naar Miami voor top, die voor Nederland op een ongekend lastig moment komt",
+    "date": "2026-12-13",
+    "sent": "u",
+    "link": "https://www.ad.nl/politiek/jetten-vliegt-naar-miami-voor-top-die-voor-nederland-op-een-ongekend-lastig-moment-komt~a9d32595/"
+  },
+  {
+    "id": "g288be2e7659b",
+    "type": "nl",
+    "src": "RTL Nieuws",
+    "icon": "📺",
+    "title": "Rusland aan tafel, Jetten op jacht naar Trump: spanning op G20-top",
+    "date": "2026-12-13",
+    "sent": "n",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669873/g20-top-miami-sergej-lavrov-rusland-europa-match-act-vs-trump"
+  },
+  {
+    "id": "ge4f96938f37b",
+    "type": "nl",
+    "src": "BN DeStem",
+    "title": "Jetten vliegt naar Miami voor top, die voor Nederland op een ongekend lastig moment komt - BN DeStem",
+    "date": "2026-12-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOWktRmlYVjlMR2ppOU9tODUta0MteGZTV2JiOHU2ck50UndzVUd2VlFlckdvWnhTM09jXzRmeE5XZWJ0TGt0NDBYQnByempSRUZuR0FpRmMtTGhpc0k0clc4VFdLUk1CeXF4dE9OWUlyUXFvR1JwWDBUay1MSkVUY1JOenFReEw3REtxdTlUNHZtMDNaaUxGWGQ4OGwteEVxN0pzNHczc0xWaHVPeG5XS3E1b09WTGVMUHV5VjdWbkJFOFdDWnpiQ05R?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g19a7164d2832",
+    "type": "intl",
+    "src": "De Dagelijkse Standaard",
+    "title": "Jetten (D66) preekt over ‘genieten met mate’ en wil €900 miljoen uit de broodtrommel graaien - De Dagelijkse Standaard",
+    "date": "2026-12-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYjk2UW83LWE2eTBGOHVsR1V4ZDEtVkpxWkJ1eFBJa0pfRkVtbngwWTBOZEEtaU9UTGk3ODU2WnFXWnd3WTlEcW9mSE9zcXB3X2tLaDQ3M2RlNks2Qi1Kby1seWc5NUdqVEt6cmlPX2lUUWcxaUZxTXVKTGpFWGxpZnFPRllfLTNGYXhBNEswN2NjTkVwdUdqbFcyaTYtekhhckpLakE3WVZoQQ?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
+    "id": "gd72451786d2b",
+    "type": "nl",
+    "src": "De Gelderlander",
+    "title": "Jetten vliegt naar Miami voor top, en dat komt voor Nederland op een onhandig moment - De Gelderlander",
+    "date": "2026-12-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXZ4Zjh1X29YREhCa243NjF3d0h3d3pSTE9JdmtLRkJSVTBGaks0Nk9LSmVTaUhjMDVIcXVSM0ZXT2ZTd0R3bS1CZ2FmUm1Za0Q4a1l3NnJScnJaU1NiZlgzY2RTYnhncDFOUmZFdEVKQjVyNzNfUk1LVFhrZU93NUV1UWs1Zzl4OGlFQlZMcnhmVkdTb3Q0R3hRZ0dOQktKVFRFT0diQ3NPNEtvTzQzQ0FNRW5oX3Z0dmVnTXJ3UjhBZHF4UXYtM3B3?oc=5",
+    "icon": "📰"
+  },
+  {
     "id": "gf898ffecbbab",
     "type": "nl",
     "src": "De Telegraaf",
@@ -109,6 +159,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOa1hzemwzb0lldjZiLVUtRFlLYWQzY2xYUlp1RnBUd3FtWWw2aU9CckFCTWZXWHFlYV9WUzgza2Jac3pJVWx5MnRnR3NTM3pIQks5YWlwZDA3OXM4MWM2RHFpWU5JTEx1dS0waG9GY212T0hENDdNLTFzOTZWUkdUbXJWRFQ5eGxFUzNCcHlKU1FiVThab1JJaGVLcnVDUjVINmd6WGJmUUFwNnlELXN2el9UcmpwWThlNnlTZk1uWk8?oc=5",
     "flag": "🌍"
+  },
+  {
+    "id": "g13c9814f4a1b",
+    "type": "nl",
+    "src": "Haarlems Dagblad",
+    "title": "Premier Jetten staat stil bij enorme tragedie in Servië - Haarlems Dagblad",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT1luWTMtaGhtbzhaX2JYdzg4VFVHTE5TMUlhbkJobEtRb0wwRGRGdnZBXzJ5U2Q2b1k1V1ZqbW1mSWY4QmJ2UW53STJ5bnNsMzltZlVzSFBZdWRQcFY3bXR3N1dfV2JJcWw4cW05YnA0enBvUHRtdnpmYUc0M3hwS0lzeUlFc0U3QkdYOEswcDRta0pLbGtpWmRQZVBvMXByaTBFc1Q0b2dNVEFlenNqNjJR?oc=5",
+    "icon": "📰"
   },
   {
     "id": "gd12cfb9f9f07",
@@ -591,6 +651,26 @@
     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdEpLU2hmZS1lU3JjNDZGU1p1eW1ubUlzcHpVVi1hbmw3TFFFWnRwdF9obzZXM1luYVRqQ0RKNklsZVdPZEwzREwwZS0tRkxoeHJpd3ZkemFvVktXN1NCdjA5WFhNdVEyYXl3dDZFXzNLbkVlbFdPZGpTSWRjLVYxeFFJdy12S0U?oc=5",
     "icon": "📰",
     "lr": "left"
+  },
+  {
+    "id": "gccb531edc905",
+    "type": "nl",
+    "src": "Tubantia",
+    "title": "Volgens premier Jetten houdt het kabinet met alle scenario's rekening: 'We moeten ons niet laten intimideren' - Tubantia",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOT0lGN0k0VHJJQXg0NkE3dVpPb2o2cHVVaUtOM2g3MkF0aURjS3dhWWRzcGgweDFMUTZySGtvYndHbTlGQ2k2UmhzZVJLUWFvR0x3TEkydkhLanhzWDR6OW5pWFJOZFZlQmNrX3ljc21GNi1wUExMaVc3UktBQmc4U2hsQmNUbFlYOHRQaVc5bGVEeFU1VUc0cVkzSUcxZ05nVjgyYzlabk93N2dHU095ckp3elZRc2t6NlhRdHFQdWlkM2MzdnpqUlJFSk9acUZNV1Zvc0RNbWJVd0pROFpGMlhuOGFaZHpMeFdR?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g2326c5048475",
+    "type": "nl",
+    "src": "NOS",
+    "title": "Kamer stemt in met begrotingen minderheidskabinet, alleen landbouw volgt nog - NOS",
+    "date": "2026-12-10",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUNsalNHbThtVC1uQS13NENEUWFKaDJfNUlVa241WFlTVURBMjlYSmVxd1FfejctWWZBbGQyZV9GdXhzZldaNHlZR2FOa2lBWXJZZ2doTHF6eHlyenYyb2N6SEhtMThKd2pKUnBZTDVXVnlxS2hTN2d0aVpvWGI4RndCWUhIWXdGbXVtdHR4MTBic2RaemV3b1A3bFNIalc0ODZ6QTFjQy1hQQ?oc=5",
+    "icon": "📰"
   },
   {
     "id": "g7ab643e6daf8",
@@ -20323,6 +20403,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1kN3hqczRNX1lLa011TmVIdlB0ZHM2b0VvTWxzelZfaXpRYlBaa2FibVRUZUhqYklVb2trYk9zR01RbEZCNDVXUjdUZHBKUTdwamxKZVdQeHB1WjBWekE?oc=5",
     "flag": "🌍"
+  },
+  {
+    "id": "g70b9ce06c379",
+    "type": "intl",
+    "src": "Bloomberg",
+    "title": "Niederlande-Ministerpräsident sieht Knot als perfekten Lagarde-Nachfolger an EZB-Spitze - Bloomberg",
+    "date": "2026-09-24",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ1VLRThrdXRXRGk5MkZ2LVdyVUlBRTRnZ1A2VG1pSGptNElsZU1ScTVKOWlHX25QVWNHWnc1TlhpOHJ6TkxFQjcxRUFoeWNaelhKZXRscmtWTVg4RkdHYk1JZHFlTHpWLVRTR28zNUs3U2RBR1F0OXNhYUI4ZGE0QW84emxWRzBVT1FuN0ROOUR1REhvaHkycldVc1c1S0NuSUNnSlpVTEMzTkhMalJjT1BvYkpTSUtxMTR4cS0tV0FlX1NhVEV3?oc=5",
+    "flag": "🇺🇸"
   },
   {
     "id": "ga911e203d34c",
