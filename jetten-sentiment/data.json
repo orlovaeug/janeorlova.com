@@ -1,5 +1,578 @@
 [
   {
+    "id": "gee58812a689a",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Jetten spreekt Rusland toe op G20-top: ‘Maak een einde aan de verwoesting en het doden’ - De Telegraaf",
+    "date": "2026-12-15",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRk1zSXNyVVpKQnJ4MW5aWVBRdUFSQkVPakhYMzFpVUx2SG50OGFKcWRJZkt5V1pSX0Izak96cEkyQ3ZOR0xJMU04MUY2Y3FfcjdfVUdMQlY1aTA4bGRtYzk0by02b0lTRF9GVnc3TTd2LWxmRy1wUlIyMHFqZV9nR3FrMXNBcXN2b3BLRl9UXzlmYWFPZlh0N0FXS1dZVEVRVnBmOHZYd2Ria1pDaTZSMnVxbmN6X3Noc210aTF2N3RZa3dHcW5USXVB?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "g1655015c1f17",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Jetten op ASML-missie bij G20 in Florida (VS), spreekt kort met Trump: ’Iedereen kan profiteren van internationale handel’ - De Telegraaf",
+    "date": "2026-12-15",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOalVucE1KVkZtQUFXUHR5enJmS2QzU1NTSE8yeWJtNGhRckg5c3FCaHpCd2h5ZThsbXZDYnBiQm13QUJvdTZkSnZsRkcxd3V2TlRObTNkWXMwbk9QV3FOWVFpLWpmbnNEcXBoTEQ4NEZCNERiVEt6SVZ4UUNEUGs5U3c2R1FzQlZfQmQ2U25zYU1qLXhKYklaeC0wTk9SUVpLcDViWFFsM2VuY0Y5Q28yVjBMQW9hRnByb09VQW5uc2dUTmhUbzRvLWxzbVZiWm13UjlxSzlZR3hTRHp1RGJWWHBxWWxkRkNmeFd2NjRDOGgzblIybEdKdklrdw?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "gf5b4d28acd90",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "‘De kans dat Rob Jetten dit nog gewijzigd krijgt is heel klein’ - De Telegraaf",
+    "date": "2026-12-15",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdUVuTXpydHBYWGcyREk4SGdycWFDaXR5Y0tMeFBwT0NHUi02b1k2QllrYUlJbEd6QnM2Q05fYms5Q0NJR3RGUHA4UHJyLVVHNW9Jd1p0Y0JsSE5wU3hWQU52V2lwUzkyMzkxNTdlMmhia2JqV2ZpVzBULWxZMGs2VW1aQ1NXOEhncVFKYmpUZ04wM3c4ekZGRUpDeDEydkxhVWN0dWdPc1VLSXc?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "g18cfcb6e2765",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Wouter de Winther: navelstaren in Den Haag bedreigt economie - De Telegraaf",
+    "date": "2026-12-15",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVmlna3RBUnR6ZGdEUW5fdGMtTG9ydFZnWWdka0ViYUNPSURHWXoxMVNhcXJ6RFFoTy13eWpaRVQ5VlExUFlCSi1yUmlneHJFemlBYkcxLXdDdlF1dGVValdieGZRTFp4Skx2NlY4UDR5dktOSHZrZWFGbFdGdS1TSmphZm5DSzhPdUNLeGFyODJHbHBzVGRWOFhyeVJFRmVmQXp6Q3hBWlI2QQ?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "g17b016dcca9a",
+    "type": "intl",
+    "src": "The Herald Journal",
+    "title": "G20 Summit Trump - The Herald Journal",
+    "date": "2026-12-15",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ3M2WW9JNEh3VnZ0MllHanBFTXVMQ29pTHJyWDM1TFdoSFJQaDZoTlcxazNSTWFLckNKUVNLeXRpZlVDUmJiVVpUc2V5SmRkLTdPZERfcmxmWEJaU2JkYXlpRUVKOFFtbGt2dWlKSHg1MTRpRWUyazR6SEN1NXJOcnpqNDNoVXJyTnB0QkYwZFRULW81ZjRUNVhCOVk0N005c1dR?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gaef553c9b697",
+    "type": "intl",
+    "src": "Qazinform",
+    "title": "Kassym-Jomart Tokayev, Rob Jetten discuss investment and economic cooperation at G20 Summit - Qazinform",
+    "date": "2026-12-15",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzZIUU9zbm5CMzNpRGpVQzVjRGhLbmRwS1h5cnBYOG4xQ3MyU2F0QTdkTXoxdjFQbmxlVmlHSTdraDlva1MzZFNxblVUYXd5Wmphc3RFNWdoMGE0azdLcU9ZWnR1VHZwLXZvLVVOT0xyLUNkdHFPbDFhN3hLN3JBXzlxUGRsM1psaTZlNUpFbTExeUUxVi1qVV9XUFpPZVhPSHY0a3NnOWQyd09sU0lqNTVQeFBaSFpTRFY2VERkeXHSAcABQVVfeXFMTXpFWTRkVFREcDhzWGJkVEVHd3gwUThITk5rZFc1RnlKbk5iaGROc1FQVUNkZk5zeDB6Q3V2cWx5R3U2SzJoOHc2LVpBUUhXcFk3SmlsOEpJWjA4cS01WFRMM3RNcVpGVmhEXzVWaUNQNE1QdFBLeHZDRk0yMlNoR3BTRFA5ZkRGUU9KOF9rVWpmdXFOblZZYXlDWUVuQnM2SW1QT0hTUzVORmxaX2pRSnQ3eUJxR2F2S2U4cjNnenBN?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gfef712607e58",
+    "type": "nl",
+    "src": "NOS",
+    "icon": "📺",
+    "title": "Premier Jetten voorafgaand aan G20 in Miami: 'Iedereen voelt enig ongemak'",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://nos.nl/l/2643848"
+  },
+  {
+    "id": "g3166fd5b267b",
+    "type": "nl",
+    "src": "NOS",
+    "icon": "📺",
+    "title": "Nieuwe eurobiljetten bekend: vanaf 2030 briefjes met vogels en rivieren",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://nos.nl/l/2643847"
+  },
+  {
+    "id": "gbf33fc06edc1",
+    "type": "nl",
+    "src": "NRC",
+    "icon": "📰",
+    "title": "Vogels en gebouwen: dit zijn de nieuwe eurobiljetten",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.nrc.nl/nieuws/2026/12/14/vogels-en-gebouwen-dit-zijn-de-nieuwe-eurobiljetten-a4943547",
+    "lr": "right"
+  },
+  {
+    "id": "g2f162c281b22",
+    "type": "nl",
+    "src": "NRC",
+    "icon": "📰",
+    "title": "Jetten: Europese leiders geven Poetin ‘heel duidelijk weerwoord’ als hij inbelt bij G20",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.nrc.nl/nieuws/2026/12/14/jetten-europese-leiders-geven-poetin-heel-duidelijk-weerwoord-als-hij-inbelt-bij-g20-a4943787",
+    "lr": "right"
+  },
+  {
+    "id": "g0cd0c1ac169c",
+    "type": "nl",
+    "src": "AD",
+    "icon": "📰",
+    "title": "Regeringsleiders blijven zitten als Poetin praat, even later spreekt Jetten: ‘Rusland moet stoppen’",
+    "date": "2026-12-14",
+    "sent": "p",
+    "link": "https://www.ad.nl/politiek/regeringsleiders-blijven-zitten-als-poetin-praat-even-later-spreekt-jetten-rusland-moet-stoppen~a3758f9e/"
+  },
+  {
+    "id": "gd6db999b900f",
+    "type": "nl",
+    "src": "AD",
+    "icon": "📰",
+    "title": "Zo gaan de nieuwe eurobiljetten eruitzien",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.ad.nl/economie/zo-gaan-de-nieuwe-eurobiljetten-eruitzien~af417a57/"
+  },
+  {
+    "id": "gcf0208740fa9",
+    "type": "nl",
+    "src": "AD",
+    "icon": "📰",
+    "title": "Jetten zal niet weglopen voor Poetin bij G20-top en belooft harde woorden over Oekraïne en MH17",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.ad.nl/politiek/jetten-zal-niet-weglopen-voor-poetin-bij-g20-top-en-belooft-harde-woorden-over-oekraine-en-mh17~a2b9b248/"
+  },
+  {
+    "id": "g6f47819b97c5",
+    "type": "nl",
+    "src": "AD",
+    "icon": "📰",
+    "title": "Vanavond worden onze nieuwe eurobiljetten onthuld: worden het vogels, of toch zangers en oude wetenschappers?",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.ad.nl/binnenland/vanavond-worden-onze-nieuwe-eurobiljetten-onthuld-worden-het-vogels-of-toch-zangers-en-oude-wetenschappers~a8038038/"
+  },
+  {
+    "id": "g9792cd0db820",
+    "type": "nl",
+    "src": "NU.nl",
+    "icon": "🌐",
+    "title": "Jetten en andere leiders geven Poetin tegengas na omstreden teksten op G20-top",
+    "date": "2026-12-14",
+    "sent": "n",
+    "link": "https://www.nu.nl/buitenland/6419870/jetten-en-andere-leiders-geven-poetin-tegengas-na-omstreden-teksten-op-g20-top.html"
+  },
+  {
+    "id": "gc8950e3a6e1c",
+    "type": "nl",
+    "src": "NU.nl",
+    "icon": "🌐",
+    "title": "Vogels en rivieren op nieuwe eurobiljetten na bijna 10 miljoen stemmen",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.nu.nl/economie/6419857/vogels-en-rivieren-op-nieuwe-eurobiljetten-na-bijna-10-miljoen-stemmen.html"
+  },
+  {
+    "id": "gc25564672279",
+    "type": "nl",
+    "src": "NU.nl",
+    "icon": "🌐",
+    "title": "Jetten krijgt hulp Merz en Macron bij confrontatie Trump over ASML-beperkingen",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.nu.nl/buitenland/6419834/jetten-krijgt-hulp-merz-en-macron-bij-confrontatie-trump-over-asml-beperkingen.html"
+  },
+  {
+    "id": "g687b5cb0dcc6",
+    "type": "nl",
+    "src": "RTL Nieuws",
+    "icon": "📺",
+    "title": "Jetten gaat in op uitnodiging en slaapt bij Trump op G20-top: 'Niet ideaal'",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5670556/jetten-over-logeeradres-trump-resort-op-g20-top-niet-ideaal"
+  },
+  {
+    "id": "g09f92b2700b0",
+    "type": "nl",
+    "src": "RTL Nieuws",
+    "icon": "📺",
+    "title": "Dit zijn ze: de nieuwe eurobiljetten waar we vanaf 2030 mee betalen",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.rtl.nl/nieuws/economie/artikel/5670497/euro-nieuwe-bankbiljetten-ontwerp-betalen"
+  },
+  {
+    "id": "g6a471f36e369",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "icon": "📰",
+    "title": "Jetten spreekt Rusland toe op G20-top: ‘Maak een einde aan de verwoesting en het doden’",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.telegraaf.nl/video/jetten-spreekt-rusland-toe-op-g20-top-maak-een-einde-aan-de-verwoesting-en-het-doden/166157241.html",
+    "lr": "right"
+  },
+  {
+    "id": "gc0af829c2939",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "icon": "📰",
+    "title": "Jetten op ASML-missie bij G20 in Florida (VS), spreekt kort met Trump: ’Iedereen kan profiteren van internationale handel’",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://www.telegraaf.nl/buitenland/jetten-op-asml-missie-bij-g20-in-florida-vs-spreekt-kort-met-trump-iedereen-kan-profiteren-van-internationale-handel/166150447.html",
+    "lr": "right"
+  },
+  {
+    "id": "g538514641fd5",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "icon": "📰",
+    "title": "‘De kans dat Rob Jetten dit nog gewijzigd krijgt is heel klein’",
+    "date": "2026-12-14",
+    "sent": "p",
+    "link": "https://www.telegraaf.nl/video/de-kans-dat-rob-jetten-dit-nog-gewijzigd-krijgt-is-heel-klein/166152032.html",
+    "lr": "right"
+  },
+  {
+    "id": "g9448ca573fe6",
+    "type": "nl",
+    "src": "NOS",
+    "title": "Premier Jetten voorafgaand aan G20 in Miami: 'Iedereen voelt enig ongemak' - NOS",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZmlfc1RiVkNlNEJaY3l1SlJqcmNqNHJ5bS1fWmtVdkJYMjI2LUd5VDd2b0pRekFZRFdIVGtrVTB2cW80SlN0ZTBNOVdtZm5NM2J5M0lTQllVWmFpODhGNTA5SFd5ekQ3aFFvb2NRUE9FdzVJVFdWSk9wekl2VVpHRE9XUnRvTk91dWYwSm9SVWplblBFd3BTSlRiQW9DdHZock9kaQ?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "ge9c95e966401",
+    "type": "nl",
+    "src": "AD.nl",
+    "title": "Regeringsleiders blijven zitten als Poetin praat, even later spreekt Jetten: ‘Rusland moet stoppen’ - AD.nl",
+    "date": "2026-12-14",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPLUEyaXZOT1B4UWtBQkZWUjlkZXFQRnAzcHltaVdfYXlVdHNTZTcwa1kwZkhVS2VORUVhcmZUb1hvZVNWcGJzdTJMTEd2VkNzLV9faF9RbS1wUkVhX1puWXJsbDc1RFQyVnlMY29lYTZ5Tmx4dHc5eFZIRmRnQkdLTTFiQVJXd0xrSmtmX0hwYjViLVR1Q1RhTERoNHI0NFIxMFAxU1hsTnZnY0RlaF9aYXZRVDdOcnNjOG1DZEhSQ09NZFQ5MjkwcG1rcDk?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "geebaeaf5603c",
+    "type": "nl",
+    "src": "De Gelderlander",
+    "title": "Premier Jetten weigert weg te lopen voor Poetin en belooft harde woorden over Oekraïne en MH17 - De Gelderlander",
+    "date": "2026-12-14",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNODk3cHJyLTFCempnMGhhZ3l3RC1ZUk5QdFdPZmpnVE1UOEtLX1dROGNkYkt1bUM4OHdZV0hobGwwSzNKRXFGMjlMbENZQm5PMy0tX0tsakJERnFkOE81MkRENXNQV3Y1cVNfdEFZTWtGUXlPeGMyWExjbHZyc205SEZUeEtvV2wyU3Z0dy15WVdvQkZrQWszUnpWWjBfb0JsQnRLZHc1eDVESElZQXRuLWhkYXFTeU9Xc1ZCLVZwQ0traE9DXzNaSkU1d185SUVEMFF5NXMtc1k?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gbd64c729c22a",
+    "type": "nl",
+    "src": "Noordhollands Dagblad",
+    "title": "Premier Jetten brengt zorgen over Match Act over aan Trump - Noordhollands Dagblad",
+    "date": "2026-12-14",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPY0tVZ2tsVWpFRW9kLXVWbF93OHJpdlpHTjdOZzZpTm5WenhhWjVDVkFmcDdkdkViOExkTllIbjhrRzdDWGtlWW9WOWFVRkFZc2VKaU5VaXpZNVNQQWxjNXJYUlRla1NRSzJybnJkbF9UTnF2Z1hEVHY2a2tuTUtmR05NTURqZ2xKTWdqR3Y5TGNIb0VteWx3NENOU1JabC10UzV5V2kyX3RuNW0zcHFvallxT21pRWc1NjB4cw?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gae5a7bda450c",
+    "type": "nl",
+    "src": "RTL.nl",
+    "title": "Jetten: wandelgangen G20-top vermoedelijk belangrijker dan de vergadering - RTL.nl",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2hRVG1ubU1kVU9weDhzeDAzYUt1VVpzbXpjbllNZjlXWmJKalJOSzhCSDRoYktiLUh5R0t1Y3lqLXEwQVczRjQ3bmJFRWNuOXBmVlR3ejRKQkRNMW92cWg4bUl4WkJvNlRHS21GRFNVQ1l2bnlzS2pPUmdFc0cwTnc2UzJhRFVlUkJVS2RhcmdMcGV4UWhNamtEdU9DU2E5eWpj?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g5c17f10e2371",
+    "type": "nl",
+    "src": "EenVandaag",
+    "title": "Amerikaanse wet slecht voor ASML: hierom doet premier Rob Jetten ultieme poging om het tegen te houden - EenVandaag",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBXeWVjdTFjc0twb3cwekN4dlAyMWZKcEI4NjdqNEhJR25zMXJNTlBmRWZibHJJMjR0WEF4NENWb3lnUHNqYUVlbDQ0Smc2bnhmNWNVTGRDTm1rcklLbUl3UUxR?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g8527e787a01e",
+    "type": "nl",
+    "src": "NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+    "title": "Jetten: Europese leiders geven Poetin ‘heel duidelijk weerwoord’ als hij inbelt bij G20 - NRC - Nieuws, achtergronden en onderzoeksjournalistiek",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ0RTSWpVNC1XVEVlbGczMHAzd09fM1BKWDYxUnp6Yk1udmhuazcxQTRqX0FWWVdHcU5NaFdTekJZR3VldE1ETm9PVWVWRXYtUTllUkVWUHBSb3RzWTEybmlRYlp5dndrSzJ1R09MSU5uZEdyTXp6NXlmNzFvVVM4cDJaaVdjUkZPTG10QWlfSHMxQlpDYVQtcG9wOUdVemdfSDZsdWNJOVBGd0NyRXVJaGZPeWtqNjJDZkctVHYtY1BMaVZWaVhkazF3?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "g176f40bd2e89",
+    "type": "nl",
+    "src": "NU",
+    "title": "Jetten krijgt hulp Merz en Macron bij confrontatie Trump over ASML-beperkingen - NU",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVHd3TDBpRmZMLWhFMWRteDJTM3BPdzBmOG9XUnFTbGRuNGRtd0tmYjJfcDlVUm5STURsOTE2ZTFzQUF5c1l4VEVFc3pBMGpRWUZ3NW1yMk9BZURCcGpacHc0TmNmTy0tM2lBeDAxTTdnSXUwWkU5VEU2NUgzM0tTLVdWaVVCN3llRzFSaEdoTWdubW9aSldxOW5Rei1DTnlMR2ctN2dXZWNNeC1yRDVGYzlZMXBLMEJnZ3YxMQ?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gde30d5fda425",
+    "type": "nl",
+    "src": "AD.nl",
+    "title": "Jetten zal niet weglopen voor Poetin bij G20-top en belooft harde woorden over Oekraïne en MH17 - AD.nl",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQk5FV3VIOWdBR0ZLT3hfelFpTEhKQjE3b0hzU0VOVVZ5a04ycDhldnVUR3JfZEZFQThHSHJkN1did3VWYkhnNGdNMldhSWtBaU10ckltb1REdk9pbWhaelNLVmZTSXdjRHRMY04ySzJEcWtNYjltODZKRDhIdW5ucUFtZ0hGeVVLTkNoZ0ZXX3hmQjN4T1VpaHdkUG53YjROM0xfVlVuaGNyOThiMjR5WmJaNkx0TjJiRWpSeTZPU05qUW9yTlZKWHRxUXI?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g81650cfb1b7d",
+    "type": "nl",
+    "src": "Solar & Storage Magazine",
+    "title": "Kabinet-Jetten pakt de energietransitie weer op, maar ‘het hoofdgerecht moet nog komen’ - Solar & Storage Magazine",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZEM5bkFWbDFTV0RLUkJuVmtwajlFUDRGUzRhbHhJZVR4MmRuaU9Mc1Y3ckJmLU9aZ1g5azlwdUlLRUZJYXJpN2xnS0RlcXBJMW4xOXhGVHg0QzNQNTBOT0MwaTdqMEI1TDc0RkNQcDJiSGtoUFhHSjBMYVduUUZRTmR1YW01SWVMakh4OE9tUEkzd19idmlEMFIwN2UyZ0c3dUxKQ2hjc3d2OHVaZEkzQXlPNTFjXzlrTVVGdzl3OVZxWThvNmlMMG1yMkE2cjZsSGZn?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gf6b5b7c2fbf0",
+    "type": "nl",
+    "src": "bnr.nl",
+    "title": "Jetten wil Trump in G20-wandelgangen overtuigen om Match Act te stoppen - bnr.nl",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTExXTG1rUk1qNThBQldDZmJPV1ZTWk1YdUhLTl9PWTA1VUE1alNGbjljTExYU21xVThDdVVnSWdnWmVrYjNWMHg0c3hVTUYwM05Mdm00WlFnNzhJV25fbGlLcVQ3ampKTTNWVW5GbHZhSGlVME5MMmVSUHlOaVQ5RW80Y2ctSC1iQkZUOFpMMjhudi1POEdTeTZrXzNZUENOWUg4NnlPYzBDWEs0WFNoUG5xUDItLWxMZDd3S21B?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "gb3343fde12c2",
+    "type": "nl",
+    "src": "bnr.nl",
+    "title": "FNV-baas Spekman blikt terug op overwinning tegen kabinet: ‘Ik wist dat we dit zouden winnen’ - bnr.nl",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUnpoQVdOWUh4b2dPTmZVQnNWTTVFdU1MNEgzTGhRSnR6RERFSU4tTllndEpKSUZjRXczYkJIUmVDb2c0dW1qbEhZR3VWTlBuYXFINHhsTjJid0JTRWUzRVdNVzdQUEdnbGlKa1hLMnVJcjFkTmdmdGhxS3lNc3dvR19YNVhBVFBDeWJsbDZQWTlxa0h0MTlxbEtCVk5KYVJxX1F6TGp2QUtlUkJNLWNsMFFZX1FXdFBqRm5ZZWF3SF9LQzhoanhmRXh3NDEzeFpsNktCOF9NNHE?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "gc004fa54a5f1",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Kabinet legt zich niet neer bij ASML-sancties VS: nieuwe lobbyronde aanstaande - De Telegraaf",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcWtyNUc5ODJGU0FxTzlGUUVVT0Q5WFkxZm82SnFFbVBlNFVfZl90SHAwclBUeEtHcXlZR2MwZ3dfUnAtdVRLNXR6ZUx0bFRRem0xLU15eFVYbm5GRUxOekdYVGZOd1NxdzM3b3JYOUZHWmlKeWFGTWFDVU9xN0JXRFJxcFdwS3R3QmNIblRnaEJQVWx5YXM2MTJBcXFLU2t0NFJ2S2pqNWtQcVBBcUZBNUVOU0cxQUxBVGFxbE5FcmZqbXFM?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "ge83807dd3bcb",
+    "type": "intl",
+    "src": "CNBC",
+    "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20 - CNBC",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9uR3Vvb1BjYkZxdDhzaTMxamMyNlFhT0pmUElKSnc0T2xTVFJ0d2czOVNiT0RVb19oLW16M0tBbVQyRkJ2VEM5a211NzFRc2J3TEJkMFRyWUc4a2tMdXBkNWdLdzZodnRvcjlCeWxQTdIBdEFVX3lxTE1aSXFPTzFhRHFRTUowN3ZTVHVtbDgwY0VneWsyUkh1d0w1bXVfMGNzdEJkLWI0SjhTMWZVcE9fRnRmWWhaVUtVRWVyUC1WTW1yN0Y1YWNUYXpLdmh2c2dKVlgycW56SEpmVklyZlZXZDhxUy1a?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g5814309a55d3",
+    "type": "intl",
+    "src": "Euronews.com",
+    "title": "Dutch PM vows to lobby Trump against US chip export crackdown - Euronews.com",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWVNNRUlnSWdYdnRRanJ3Y1djaDZBRHNvem5oc0IyWkxtanZYcm1wN1dCaXhrbzFYOGxjUTF2bG5KUndHYlJKMmtFN3pZcW5Eel9ncU9VQW9PZ09Tb29wNm92SnhJYlotSWNGNnE4dy1tNHBlRXhLZlFZWlBjUHF2NXdpLVhVcHhuSWJGX3JkaG5ubzdmN2g1QWt3dk9adw?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g8fd646366026",
+    "type": "intl",
+    "src": "POLITICO.eu",
+    "title": "Dutch leader Jetten will lobby Trump to block chip export control bill - POLITICO.eu",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYS1SQ0R5al85TXc1Mlh6RDVkRTRobVAwZ0d5c0FYTTV5QUthUHVnZEhTc2xzUkVCRENseGxiODJ4R09SbEVpU2hwcGg3N2tOeGY1UXdDeXAxd09LZ2lqTi1KRlgzVDhvMGJvVGNXMWVIZG91VmZsSU5DSXBSNTE4ajVJeXVMOGlpZGdoQ2F1cw?oc=5",
+    "flag": "🇺🇸"
+  },
+  {
+    "id": "g0c81be9db16a",
+    "type": "intl",
+    "src": "South China Morning Post",
+    "title": "How US-built components give Washington leverage over ASML’s China business - South China Morning Post",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNR1dwNUNJeEVCUzhobVRhRFpWUGdaajNtMnZxNEhDaGNrZDdQYnVud1FMdkthaWlNbG11YmI1VWFXcHZmRHZJYzIwUWxiWkV1aG9ERHBHcVozR3oxQXM4UlBBLVhVenY3blNTSmlVU3FEQTI2eTZETFN1RVZDYk9JNXdCOU5OSXBjOENUMnZDUGV1bkNwemluOXN0MkdXb185elBjWElKQkRKdkZyMUNQdkRRN2MxM2xQeXN3dENfQ1FWM3dMc3hnZW55aUxIdmfSAc8BQVVfeXFMUFo4MTVGSmxwZlZnVXJYdUVRZndmNzdpVGkyTHpxUU15d3RGdEQ5UF94Z190WDJJaVk1Q2xBQ2ZFY204TWVtWGN1aTlGbkF5cVA0NFFmNjFpUDljVGV1b3JPNm80U0taeHdVOHp3Slo4ZXN4UUJrTFlEWllLUjJHcXM5aDhzRVRPZ19kUEJtRFM3ZmJHZkxic3BDRTJPZFo5UnNYRXJkV0NCTXRsZlJ6cHFmVDhNcTVsR0g0cEZzY1ByRmg5Wnc2Smg4OFV5cUhN?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g03531e51dc58",
+    "type": "intl",
+    "src": "Quartz",
+    "title": "Netherlands plans to press Trump at G20 to block chip export bill targeting ASML - Quartz",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE82UUkyTlpqWWxOOU9GZ19oUV9sSzllSmFOdUtaUFRMNW5JRy1qQTFsR1NOVUd0TWNzaWFJQzczbFpMY19IQzdwbzdtQzdVU2FmRkF2RVpkRmluUUJpVGo5ZXlTdmtuS1BkUUIyb2g4WE5rZkNqVDdr?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g3a122df2ec21",
+    "type": "intl",
+    "src": "South China Morning Post",
+    "title": "Dutch leader expected to shift to damage control on US Match Act at G20 - South China Morning Post",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNGZIR0JTYWVPbzV1UzN5WEJwMUNYMzYxNTRkSlNteldKTmZrMWRTS19pc2RJUUxEM2JtVWpkNnFScmt2Vnl6eDRpR2I1WmppM3ZEa1hTVVNFS3ZFbGxFbWJxQnZmMG1FZktIWjFaQThxcHFzMXVpR1FtZjMwWUZDc3hKRFNiZnZHTnZFNkl3Mm9Xd1d4WmdaaWdfYkVTakZyWEVFdWZ1UXFtc2ZERmZaTnBtd3o0aF96d0JB0gG7AUFVX3lxTE96eU55Z0pKWTFlU3lvVk1LWjR0NklVREtfZ2liQmppR0FYenFGZGVqYzRyak41SVBKcUhYNW1OS0p5elpjekpRSTVlLThyUE42Nk12elhWX3NVYlJDRUpYR21xY2hYY2ZWbF9zLTdtMG9JbG90WlEyUndUUEJ2dWJ3VlJ2OFBmV2l2R3ZRMVU2T29WM0VoTWI2UnJZcnpkS3h5bnRFNjZuZko2TzVSbXhxc2FOMlI2TF9QNmc?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gbc6e1c7ce70b",
+    "type": "intl",
+    "src": "France 24",
+    "title": "Dutch PM urges Trump to fight US chip export bill - France 24",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORzhRSDFyMTZWMU81SlFNZm5Ha1dzMHVHcGJvTnNsTmVpNm9mRjQtT2VpY05QQVQ3NVQtWkVHWmp5V3dsbFpFcU5ndWdGUkFqcGcyUGNTRWo3V3ktQUZxdmlXLS0tdFRfeEExUFRQWUhMNjQya1Z4OW9CRnc3SkV0TldjbFAxV1REWHdTMk51UllVbWFQbEprU09FMXM?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g862d537e2812",
+    "type": "intl",
+    "src": "Morning Brew",
+    "title": "US–Dutch rift over chipmaking tech comes out at G20 - Morning Brew",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaTRKYTkzdUs0N21qV2xpbkRuU2xKTzN4VEdMZnJBZFVPVWV5S21GVnFVUEJtcjl5VVNYM3hNYlpNUkVGR1ptTnlaSFpYb1M2TXpqRmZNOEczTUF2Uk9wczJ6aGlUcENaNXRLOUVheG52WjdlYWtqQzlTUFpTRFJZSGV1SFF4NktDM1NHQWlQSVQ?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gf14467d41554",
+    "type": "intl",
+    "src": "Times Argus",
+    "title": "G20 Summit - Times Argus",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVTFnc1FHSEktai1fa0lHeVZZQ3NZZktkWFdBZ201Tndlc1BDbWxSZTJKMV9HalVyQmJoMEg0Uk1ZcjlKMHhvTG8ycVF3TVpCWWRrSE5oUUV0cjhTNDN0Z251WXdib3VQZDVkaHZkWjJsR2RpdXhZNFV0MHllazZTcE5LaEROUVMySE9kdzl0bTFhWUR2cW8zSlNJLXlXMGlO?oc=5",
+    "flag": "🇬🇧"
+  },
+  {
+    "id": "g1be646fff820",
+    "type": "intl",
+    "src": "NL Times",
+    "title": "Dutch PM Jetten to lobby against ASML restrictions, ICC sanctions in sidelines of G20 - NL Times",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaTVnaGtINV9rZk9hWVdRbnB0VFZULU51VmpmWkc3YU8zWVNtbHUySkY2alUzRzBkdmwxT0J2c3YyVEhkTDd4NENkNlpPemxNZG1jMFlDUTNySFV4WDQzcFI1QVhvazNFTGdOZGV3ZDgyX0F2NjVEc09fZk1tTW12dWlmNFNUVmVBeFJoVEpQU3dXVjV6WlM0ak5haFg2Zw?oc=5",
+    "flag": "🇬🇧"
+  },
+  {
+    "id": "gc777d720518d",
+    "type": "intl",
+    "src": "Anadolu Ajansı",
+    "title": "Dutch premier stresses importance of energy security for economic growth at G20 summit - Anadolu Ajansı",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSG5aNGJYQzdDdXJtUVBFNExFR2xuVWxXYmo1X0MtVnVlOVpBN0tJczNSWlhVRVFzNzlmaEdHOVFIR1FIdk9pVENjdzJPQlQxcXhMZThWRG9hamRITVhTWVZMa2Q2OURvODRYY0xqQlNKOFZfLWc4dzZzZTdmXzJkNTU1UG4yb0E2ZDUwNFE3bTNacnlxWW1GUWExeXpudnN0R21ucTlybVRhMzNzS0x5X3ZWZWRpampMNVlGdVMtaGpoTXNO?oc=5",
+    "flag": "🇹🇷"
+  },
+  {
+    "id": "g606d9562c98c",
+    "type": "intl",
+    "src": "GazetteXtra",
+    "title": "G20 Summit - GazetteXtra",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSV9JOXpsbTkzODQ1cVZpN1RlNUJlOW9hbk9Ua1dwX01jVXpBY2hnWlo5Mzk1LU1wel83SzB3LXJVMkR5aVlCcmE3VFBaZVhuZEVpRzJEQlpIX3V3Y1dUQXNleWtNMk1IMnZfSW12RFJ5czZ2Z3dNN1A2blJESEo5dS01U3BScThzS21DYUoyZ2Y2cUltUXltaUFZNmw4Z2Z0VGEzdllLRQ?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g12f320e65b85",
+    "type": "intl",
+    "src": "Het Parool",
+    "title": "ICC, ASML, Lavrov: Rob Jetten’s G20 trip is packed with political headaches - Het Parool",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeVN0Zk1MdWRaQ1dkTlc4LTVjZ1U4Q3BCbTRyZVRKOHluSjVuQ3RLVU5ON2ZnY0N4aWRpTUVQZ3JtSGJMbzhlbjV1Rm5ETGs4bjJfYm1JVkdDR2Vrb1NJa01WeUlHRVlpUWdRLUFRanJKc19tNlpvLUV1Wkx0RmEzREpwb195Z1BxSmM0RldpSmpXYldKWjE3bUNsOEFNT3VLbnRtQUZ4ZjMwSUtpYXBqMmVsakVhclNXNUxR?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gf601d854b4b8",
+    "type": "intl",
+    "src": "Trend News Agency",
+    "title": "Dutch prime minister urges G20 cooperation on energy and AI - Trend News Agency",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBmQWVFQnlXTXpzQVRMSnFRR0c0N0V2ZjZiaHRPMlhhX0N0QXdRLUNybVpjdzBpR1pVZ0R2STF1dXEtOEFsemJZRHJYV1Vlc2dm?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g508990bec5a5",
+    "type": "intl",
+    "src": "CiberCuba",
+    "title": "Le Premier ministre des Pays-Bas exprime sa solidarité avec la cause de la démocratie à Cuba - CiberCuba",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdUlxYU9NcFZqeHlDZ1RTWWdDLTRYMGNFWHhMdzNudkpuV0RHaFJ2dlUxLXZkVlM0enlBS281aWk4aGw2LXhsa1JGOFZ2X09HanJFbC1RS2laWUJBeHU2RzhjV3U1aFZZZ0VOaWxUM1FIY2VSb1d5dXBaQzhoajRhOFJpNElHVUdKblBMR3paYkNlRmdKby1YdTB1VVpVUzJQVGhKZnlfWUN2Y2VjWEpSMjJZbXdHa1Q5aVE?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g80ee66508a4d",
+    "type": "intl",
+    "src": "CiberCuba",
+    "title": "Primer Ministro de Países Bajos se solidariza con la causa de la democracia en Cuba - CiberCuba",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbzljeDBBUDlMQzRZMmV3RmVGUHFjZ0x5TnA3S0FHLU9aczRrd3FNaElYdnZhb3Exb2M0VmJBNkhka3duQ3pfcHp0dTVOa1dFNExoUDg1X1l2NjBMN0dnU2lMcW9GanJ6aW0xdUNtYnBqc3FJQ2pYWkFLSkh1MGhaa0s5VlVlOVRtRkhlWWN1WFpEVG9KaHFPQ3YybXQzdWZidENmazNvWS1CcGE4QW5LYWNGaWhnb1E4ZWJr0gG7AUFVX3lxTE9vOWN4MEFQOUxDNFkyZXdGZUZQcWNnTHlOcDdLQUctT1pzNGt3cU1oSVh2dmFvcTFvYzRWYkE2SGRrd25Del9wenR1NU5rV0U0TGhQODVfWXY2MEw3R2dTaUxxb0ZqcnppbTF1Q21icGpzcUlDalhaQUtKSHUwaFprSzlWVWU5VG1GSGVZY3VYWkRUb0pocU9DdjJtdDN1ZmJ0Q2ZrM29ZLUJwYThBbkthY0ZpaGdvUThlYms?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g49304d61707d",
+    "type": "intl",
+    "src": "Cubanet",
+    "title": "Primer ministro de Países Bajos aboga en Miami por una Cuba “libre, democrática y abierta” - Cubanet",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPWTJoRWIySDRMY2NYZndPdUU1VWhzTllYS012cHE4VzlObXNwTWdPYjhnX1JnZGFXZjhIeDlrRTdPNVlxeWZWZk9oVkxwaEhxNHI5dGw5bVJHVnk3UnZIcWpJbVRrR0VKMlNYcXFIMTZKUWJFSGpQaGtJMmxYcTk1MTNKWnRuYU1KczdsT09EeVlpY2hUTXkwUW5vZkg2cWluR2tsaVc2bUNvUGQtYnlYZA?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "ga7e5774c3916",
+    "type": "intl",
+    "src": "Martí Noticias",
+    "title": "Primer ministro de Países Bajos expresa solidaridad con los cubanos que aspiran a vivir en democracia - Martí Noticias",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMEF1UENaeHdzcEZWMERUaWxLNFk0LVdaZUV0Y3g0UmJjSjNfX1RDS0RKRDd2QXJaZ0x3bko4ZjRQTDk1dTJaTlFSS2xWWTRJaThveVlyNzA1SXE2bGE0SW9LNEplR01reHNpLXJNd2lqUEY4eG5Fa0ZTVzF2VFZRVUk1VXBtTXU1WkpoWVkzLWdxdDUyOUhVWVh4LVBnWENWbWVvdC1GRUVOOGkwV1VPNWw1czRXNmJzVWVLYlY2TWtJSWVVdTZad1BhNGExejV3OVpjSVpPUXdTbzRsS3lOTWlmUWPSAecBQVVfeXFMT2RRVkNBcnRHOHNnMk94NzhfZjFJM1JJanFBc010ZmJJelo0YjNlaXNPZkhVRzFZNkZKNzFvUTRnWmtjaEZya0d5RU1adFVYaVBWZUVfMFhsdFFGS1NyWFZSdU1ZdVdEcmcyRk51UDhEY1lYYnBOdHptendQSmp0NGlFV2J6cWM3OERrdjZJelFDdmI3ZlZBMk80elluWmg3QUp3WmN1WVJ2anJKSFZkeTkyRXBPVklCX3hDcXlsaF95c1ZJTU5naWdUT085cktrU2t6YXVIb2MwbU5BbmtMZGgxaHd2ZTJJ?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g376cdb200adf",
+    "type": "intl",
+    "src": "Por Esto!",
+    "title": "En Miami, Sheinbaum Pardo aborda acuerdo comercial México-UE e inversiones con Ursula von der Leyen y Rob Jetten durante el G20 - Por Esto!",
+    "date": "2026-12-14",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQbXk5TklDN3hIeEZYMlNUVU9rR2pZZWpHWG1OZkhRZjRDVzFaaXhQempBUXVfLXdLNUNKWjB2dXpmYXpacjhESWZwcktIX1VlMmVmNDVtZDk3RXFWZi1FalNDNFRqU0ZwYmFaRjhzWWxGQTBzWUJEdVJ1Vkh1Q2FGZWVwRVBXQUxMRDBfSDA5a0F2NHhuejBfakcteGFLZGZUN2x3eEpiVEdjb3pDYUVQUG9NUjVQU1dsb2F0a1V5V2Z6WkN0aDhQSTRZUlpzdklTbFVvb3J6d1lJYTFaX3B6SjhZNHUzeXkwcml6X0pPMDLSAfYBQVVfeXFMT3NPRWpZQkJwUGd3RDFTOGIzX3p1RldDa3RQWjdGbGhjZG5LY1RDclJ2X1pDVjJBSTk3c0ZTb0Z6bHkxeEl6Tk42QURjdWRUbm9felNkQWVxeXF5a3hCR1oxWkhKS2ZEdmx2c1RDaDFfak9pcjFQa0FCUHhoNnVEcjBGRlprRzZCNG9ETDh0Wlo4VmN3UHRqM3ZnaUhnTWpTTTRLTEd3aEI2MFRiNWVFMkc4alBUQUJGa2VOZlkzeU9JUkhCSTNsdy1xZUs5dGlPamhCdWs1RThhcUg2WEdoVXE5V3JXdi02dDFpR0RHcjB0WGJEc2pR?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gf01e4b4a6cd3",
+    "type": "intl",
+    "src": "Periódico Cubano",
+    "title": "Países Bajos envía un mensaje a Cuba desde la cumbre del G20 - Periódico Cubano",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNWUwdTZLTDdqQ0dGNFlwQ1ZPQTBCR2Z4MDEwMDlNQ2FZVmNkZEs5LXZLZ2xfWFEzZU9MM2JCVHVjcmgxVm1aZ3g4R2E4REtLa3BNaFJnRldWbFkwLXdzd3N3SVV1UzBmeXE3dnFHR2ZTT3ZrbnhHUXFRTmowRUNXdHJjNUNmdzVFaTByY3NSMnhWQjI3Q0l0cm1KRms2WGN4NXhHT2ltWm_SAbABQVVfeXFMTW1uSTRmTmEwTmZrdHFlS2VxNHV2dGRKRnVHRzZnUHZBdERGelcxbzRVVHBTVzlhdmxvRzEzUElKM0lXYjM3aUR3UUgxNVlHZ1lvMlpTUGIzdWFLcEM2V0VoTS1HS2NRQnd5a3ZqWXpJMlZ2aEFvUjlpcnl2MDhqYndKQkJfMDZodDdXejY4Zk9DUGdwSE80OVhSald1NkZBYkIyMy11bUpIeHplenVQbGI?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gac26320a00cf",
+    "type": "intl",
+    "src": "Money.pl",
+    "title": "Szczyt G20. Putin wystąpi online, Jetten chce większej pomocy dla Ukrainy - Money.pl",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLW9nbXJrWGNjRnhsZFpoVTQ1UVZPX2dVODZHNFNUZmo0UTlnVUxWRmp5TWdXbmFyM2ZIQ2x5LW9nRjUtbVlSMDl4OEtneWRueVZWUUtiRXB6bnNrMzI5Xy1Rb21iMXVNT0hEbWIwOXEzV1FfN0lQQjlDdWlzWERKd3NlYk14dkZEZUlQNUotSkJzLV9Vc0JCWFVYRHc1NHJkWFJiMXRyWnZaN2NYTDk4X1lkTW1NUXhPcVR2RmVnbU14UQ?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "ge94d910facbc",
     "type": "nl",
     "src": "AD",
@@ -48,6 +621,26 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLXZ4Zjh1X29YREhCa243NjF3d0h3d3pSTE9JdmtLRkJSVTBGaks0Nk9LSmVTaUhjMDVIcXVSM0ZXT2ZTd0R3bS1CZ2FmUm1Za0Q4a1l3NnJScnJaU1NiZlgzY2RTYnhncDFOUmZFdEVKQjVyNzNfUk1LVFhrZU93NUV1UWs1Zzl4OGlFQlZMcnhmVkdTb3Q0R3hRZ0dOQktKVFRFT0diQ3NPNEtvTzQzQ0FNRW5oX3Z0dmVnTXJ3UjhBZHF4UXYtM3B3?oc=5",
     "icon": "📰"
+  },
+  {
+    "id": "gb61a4c52b4c5",
+    "type": "nl",
+    "src": "Brabants Dagblad",
+    "title": "Jetten vliegt naar Miami voor top, die voor Nederland op een ongekend lastig moment komt - Brabants Dagblad",
+    "date": "2026-12-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVnNSTUtMcGd2dm1ENVRiVW9sYWFmU2REV2xnX0J2NkZPeHhNQkJXTUxFaXllZnBTcl9IQ0xaYmh3b1U2TkdjYV90MnNidXdZX0hvelBEQmN1eVN4Wjk0cFAtMXl6ODRXMWc0TUtieVFfdTFoZk9LN2REcmloUjdFT1MtT3BnQ3VWaWU3V1VwSEFCLWlQQU5NcjlUTTVmcEpueVQ2cm1PemxyX0dxaVBHUHdwbDB0ZGNIMElyYkdJbHBvQQ?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g38ab7ff951ef",
+    "type": "intl",
+    "src": "La Nación Costa Rica",
+    "title": "Países Bajos pedirá a Trump frenar proyecto de ley sobre exportación de chips en Estados Unidos - La Nación Costa Rica",
+    "date": "2026-12-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanFUZjZhVFU5c0tuYWdPU1BSQmFGNUZkTXoyMld6SF84a3Blbk1CdjdsbDU0bkRJdnlXQ0xHU1R4U1lGNXhBSDVIRkw0a09GbG5IYmZOVHFNRzlabDlwR2Y1Zm9mLVhlZXVFSTZ0aXhneXBPcjVMeGNmWWg5aTN2OXV3Z2JieHpoQUZLNFlLbjFUczVBN3RSZFNJUHpFRHNJcFVkMnpoTHhSZF9tbWhaajhQa0ZqeFk?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "gf898ffecbbab",
@@ -169,6 +762,16 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQT1luWTMtaGhtbzhaX2JYdzg4VFVHTE5TMUlhbkJobEtRb0wwRGRGdnZBXzJ5U2Q2b1k1V1ZqbW1mSWY4QmJ2UW53STJ5bnNsMzltZlVzSFBZdWRQcFY3bXR3N1dfV2JJcWw4cW05YnA0enBvUHRtdnpmYUc0M3hwS0lzeUlFc0U3QkdYOEswcDRta0pLbGtpWmRQZVBvMXByaTBFc1Q0b2dNVEFlenNqNjJR?oc=5",
     "icon": "📰"
+  },
+  {
+    "id": "g7616ecc6fab4",
+    "type": "intl",
+    "src": "NL Times",
+    "title": "PM Jetten responds after Serbia factory explosion kills 7, injures over 1,000 - NL Times",
+    "date": "2026-12-12",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcjVDOGRYMjJCbGNwY1hRVktqV3VFd0F6MlBFOE9qRmxteFJKWUE0UW1CbkVvMzZ4SnJvOEpTeVFnMExVaHlvMDFSbnhCNnpZQndCel9vb01VcTVXZ2tPQ3QzQ1c4cVYwemhFYkxDTkR4ZFpROG5yaVpINFpzS21CVDZlTzN5d2ZwalhFZ2JVZ2c2T042cVZwT1BB?oc=5",
+    "flag": "🇬🇧"
   },
   {
     "id": "gd12cfb9f9f07",
@@ -670,6 +1273,16 @@
     "date": "2026-12-10",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVUNsalNHbThtVC1uQS13NENEUWFKaDJfNUlVa241WFlTVURBMjlYSmVxd1FfejctWWZBbGQyZV9GdXhzZldaNHlZR2FOa2lBWXJZZ2doTHF6eHlyenYyb2N6SEhtMThKd2pKUnBZTDVXVnlxS2hTN2d0aVpvWGI4RndCWUhIWXdGbXVtdHR4MTBic2RaemV3b1A3bFNIalc0ODZ6QTFjQy1hQQ?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "ga79595314d3b",
+    "type": "nl",
+    "src": "NOS",
+    "title": "Kabinet: scenario dat ander land achter waterstoflek zit 'nadrukkelijk op tafel' - NOS",
+    "date": "2026-12-10",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQd0ZLYnBIdkpFUVVsbFJPeGkxcllCMGhrbDVrbGJXbnItS3d2UG9zT2RLSEJpcE52Q1hUTkdFR0E2UFBJRk5kOTF6R1ZaN0tMXzBSVVJ6SUZzTC1YeVpSb0pTVFU5OVJhWk84ZjFPQmVGT0dSMFZ1VEhuS1BhWTZOcldHTGdUR2NpWXpLSmlvTm5Dck5LUE1zdXlta25lOTJhNTlnX0RkOFJSZUhm?oc=5",
     "icon": "📰"
   },
   {
@@ -1876,6 +2489,16 @@
     "flag": "🌍"
   },
   {
+    "id": "gf5157ff7fd96",
+    "type": "intl",
+    "src": "elysee.fr",
+    "title": "Séminaire gouvernemental franco-néerlandais. - elysee.fr",
+    "date": "2026-12-02",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSVNrUXh4UnhpQ2xSMkltVi05QlJfVTA0d0dTcGxlVnpBN0hrOUUzQzNsTXVOZnphNEtzczYwUXpyeXEtUWV2cGRzX1M3UWxxUDdfcnExbXVPZDlNaldJVHZDS3ZKaGlDRHZXSEtOd3pIMkt6dVVfbDRlbHpjeG5FQjdGWXJPVWI2ZDV2NzFBTndhY2w2SWY0?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "gd4558bf3864f",
     "type": "nl",
     "src": "Trouw",
@@ -2737,6 +3360,26 @@
     "date": "2026-11-26",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQbnFxaklidXk1aHFJaUlyQTE2MHVmLWc0b1VGVlI2UVBkc2hIM0Jfb2djNGFjcEZrb3FNUVduMnhncHNnYlE2Y3N2ZV8zc1dCc3N2Y0RuX25lNjZCVlh3UFkyczFiVjAyV243LWlVZENMUUVadUlSTWp3SGpKdEFhNGU3SkxlSkczX2I1QWU2RzNUSnRrQ2lXRnJqYjVOdlJFdmgwTXk0alhjbVEyZU5MNnJWUV9xRWUzcnhZSTAyelpsUkhYdUtqQzhhVm9wbHd2V2tRYkR5Tnc5Q1h5cTc2U0dUM1FQUmFNVDRQQ3l5S1g1UXF5UVBnSjRzd29mbDNYNGJjOU52M2tRUdIBhwJBVV95cUxOdWFKdkEyWG45dlh1RkZnMkxtd0IwZWZaSXBnbVF0dEI0dWNKRXFSNnI0QnhJZjRPazRwV2thUkpqVEc3M2djaVhZeC0wLWdTWVNuUVA2TVg4RkFZN0ZfVlY2MUxwczFsTm1naGRTemlNamJLbXdDaEQzUldSLUI2bzlaOTI4dUZ3SUtzNDdxM1VYZ2RwSEhRTEJpSmxHQXNqeWhKUEIxTmdiWEtMUlpuRkhHMGNGZ3IzODRPQ0ZSSzJ4Y1kyMGM5Y2hFLW80SVBraXNJODZlUVhvNVNQRlNOcnlQeE5UT0pKQXVCbDNxVEhyeWt6ZlNMV2VOQm5WYzZLRUJRbFotaw?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gae6b9b96993c",
+    "type": "intl",
+    "src": "Укрінформ - актуальні новини України та світу",
+    "title": "ЄС має стати пліч-о-пліч з українцями - прем’єр Нідерландів про допомогу з фінансуванням - Укрінформ - актуальні новини України та світу",
+    "date": "2026-11-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNakYxMnZ0VWsyVjBRVm1TRmFUWnBGSnZHbFJ6ZlEyUGc4N2hpTnU5TVhQVklFdG1adUVKVUR3bzZJX3BqYXBmby1TandxVXBaeEk3SHQ0c0w3QU43MVgxWTZMTjRUc2I5YmF6MFg3dldTTWJySUtuTkp6cmwyQjRiTGd2X1pZUEV0ejNtVGg1N1MyRlFDNWlCdGhNaFJLUmxXUHM1ZjRuaGJmS3RiWC1sc2pfWVZKUG8xeWg1cnhSUFFUSTdKenpIZXJwOFQyYmY1aHJr0gHYAUFVX3lxTE0zNmhTaTdJY0ZoeUdrSk9LTVJlWmhkWEJJWmdOMzVFZDQwY3k1WV9iczloa2NvTHRFdEY4Y1hEMzFCT3NwNzVxb081STlRQ3lzSkZ1UTV1cTV4TlFXRjNISkpMQUk0R0xBV0FxRlNHN1JNWm9FbklfYUlOTk9rbktDYVVUWlFwWGkyekJtUlduMFh5ZHFnWWYyWWFpVmlrR3cyNHpQOU5QaUJmeHB6VlJpQmpZN3NWem1VQUl4ckFMbUh3M0NSS3VRZFQ2Ylpuc09ORE1RcG5Dcw?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g4553308300b3",
+    "type": "intl",
+    "src": "Money.pl",
+    "title": "\"Nie do przyjęcia\". Kolejny taki głos ws. nowego budżetu UE - Money.pl",
+    "date": "2026-11-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSlJuV2ZRUlNSRGtsSm9rcmpOcGZvQXpjTnBFcmtQZ1NYSEJZLWM5ZldDaFVVajhXX2VXUlJKdEtNVkxWZEN4R0NSeldBMjIwSHJoR2YwRnc5RlJzYXdqSm1peHpubmNZT2FIVVVlMUdycVRGWi1PMFBoelJCNlF6UHdua3haUmNjdk84TzN4TnNnVzdlQ3U4eVVOMGx1VGJHajVlc29FQXdta21LZVAw?oc=5",
     "flag": "🌍"
   },
   {
@@ -5410,6 +6053,16 @@
     "date": "2026-11-15",
     "sent": "n",
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWFJlUHN5YVZUbE5fOFE4aHMtQmhwRXNkUE5WeFBOVm9odG9qajBCUzBBVkJHenZGVlJXNTQtQWR4cThNSDVJM0V1U1dHNmdfaVZMZWJXQ0lyZWFEeVRqZzNiOGhTV1BnS210X1hrazYtd3JRSnlaQkI4dkkwQURSVDVKRHIzcmFESHR0WGRXTU43aFFWTnd3ZlVYeUJLSlhtSEhNcFFBV3gzNFEwajRyZ2MxQ3hfM0RIcUZLR1BQYW5WdUE?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gcbbc672e21dd",
+    "type": "intl",
+    "src": "Euronews.com",
+    "title": "Правительство Нидерландов на грани роспуска: коалиция ведёт переговоры - Euronews.com",
+    "date": "2026-11-15",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4xWkJFRFYyUlYwd01VQ3lKblhYSXd1RHFIQW42WGFBV3doZEJvU1lLRk9oVnQ2TGtmbV9HX0R0RG9OODlSaVNpdloza1ZVNmozVTM5N0ZhYmZ2NE1YWTg4ZkNlZw?oc=5",
     "flag": "🌍"
   },
   {
@@ -12526,6 +13179,16 @@
     "date": "2026-10-23",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPdjlXWDdwUlZUTmpKMTBaM0hFQU9tVlVuZFM0MWFPRGVHemZObmZDTFk4bjhBT2h1N3VadzMxYzE3eF9QSzEyc2ZPQ2k0RU8teUtobGVQYmcxZHZYZENBR0JmU2EtR2tueVNFdnhDWGFuTkRmOF9kaV81THU4Y1NMamJTLTFJak91UDBndTJBNVhPQ1ZZRVozSGtZUERYVTI0YkZwQ2FlQ2FnOVJfaExVTHYzTm9heHBSajFEbTdXYnhtNkFrdnFFajU2TnZBSUU3T3dvNUlXZ3p1MUxXWXlBWm1Gd2VRQ0NoMFJ5bERVT2xhbnpjVVhNWVhpZw?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g884edbd40edc",
+    "type": "intl",
+    "src": "DEON.pl",
+    "title": "Premier Holandii i jego partner, by mieć dziecko, skorzystali z pomocy dwóch kobiet. „Europa idzie do przodu” - DEON.pl",
+    "date": "2026-10-23",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQ21hM2Zsb3Zpekd0X0xzc25aa1lkTGdqUEt4WHZCdHJDVkxjajZJX3BESnN1OXpucmg3SW9PUHZ6S2pPYU1GWmNmdEF0UndvdWFlZjg2X3lqRktTeDloOTRlU0JUekgzdXVWM0pSeTVSTVgyOFRPblZqakRhS0I3eW81eHNpSll5R1Y1VUsxdE5FYl9DVDMyMUQ4Ym1mQ05iR2stbENuLU5XeF93Ui1jNElLa252ZERaTWhRZlJ2enFFNnlHTmNzM0RvUnZLSUXSAdQBQVVfeXFMUEphdzNUSUtUbThHN0hlR1ZhR3FseWxKQTdjb290TThKQWdzV2llWWw2T3k0YVotUjdfbTFyYTNSeUN1QjlPZ0JTM003bjhnM1JFTE1DTXVtZm5JbEZhbUhTSzdBOEU3ZDhQUVE0LWlNQTZ0dFRGcVdFUDVLdmF3T0JXSTFSWER5Vk5Gc1BGZWYwVW5tdTFPMjVVM3VOalNRM0JjX2loTmJfRDJNRUlyRVRDWDMzakxyNlIwUkNQaWQxZlowbGlCSExTSXZHaE84WlRSb0o?oc=5",
     "flag": "🌍"
   },
   {
@@ -32040,6 +32703,17 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT0gyLS13S2tpbENIYlF0RkFOU1drTE5RNjJWN1dPbVoxcnFNU0lFSHdscmViZnNkSE9VWEF6dFdtamFvUFFmYkFjTk9DLTg4a1BOLThjOHB0NnN4RGJlQVJVZ1lwM0dFeWxqSF9nXy1JQWNJRkhRLU91bEJ1MmRJaTFyLUl3cUMxWXRGU3U4ZkQxRldVS3c?oc=5",
     "flag": "🌍"
+  },
+  {
+    "id": "g7fcdc3b5b055",
+    "type": "nl",
+    "src": "Wynia's Week",
+    "title": "Nederland betaalt, Brussel bepaalt. Durft Rob Jetten daar een punt achter te zetten? - Wynia's Week",
+    "date": "2026-08-01",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0JqeS1uVDJXNzI1aldreGpPN3dhTDV6X0hEX3dsRjE1bGdCdTQ3VDNwMzE5d2xLRlBzSjlIbnNMRGh4cEptOV9TdjJuZWNRemsxWU4xaW1qa2ZrazBTSU1DZ3BBVjZ0a0c5NkhiNHIyS0F5WTRSQXJWR1E0aFhHTkRGRjE0V3FLZ2QzbzhEdGgzN1B2MXFrUm03cVdlLWZqLVZkQ2pyeWllX3pr?oc=5",
+    "icon": "📰",
+    "lr": "right"
   },
   {
     "id": "gab2121ee1bcb",
