@@ -1,45 +1,5 @@
 [
   {
-    "datum": "2026-12-15",
-    "tijd": "2026-",
-    "titel": "Stemmingen (inclusief schriftelijke stemming)",
-    "locatie": "Plenaire zaal",
-    "soort": "Stemmingen",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09439"
-  },
-  {
-    "datum": "2026-12-15",
-    "tijd": "2026-",
-    "titel": "Regeling van werkzaamheden ",
-    "locatie": "Plenaire zaal",
-    "soort": "Regeling van werkzaamheden",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A09440"
-  },
-  {
-    "datum": "2026-12-15",
-    "tijd": "2026-",
-    "titel": "Tweeminutendebat Regulier Verblijf (CD 8/10)",
-    "locatie": "Plenaire zaal",
-    "soort": "Plenair debat (tweeminutendebat)",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07458"
-  },
-  {
-    "datum": "2026-12-15",
-    "tijd": "2026-",
-    "titel": "Tweeminutendebat Vreemdelingen- en asielbeleid (CD 29/10)",
-    "locatie": "Plenaire zaal",
-    "soort": "Plenair debat (tweeminutendebat)",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08078"
-  },
-  {
-    "datum": "2026-12-15",
-    "tijd": "2026-",
-    "titel": "Regels over de marktordening van het aanbod van voorzieningen op verzorgingsplaatsen (Wet voorzieningen verzorgingsplaatsen) (36976)",
-    "locatie": "Plenaire zaal",
-    "soort": "Plenair debat (wetgeving)",
-    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07702"
-  },
-  {
     "datum": "2026-12-16",
     "tijd": "",
     "titel": "Aanvang middagvergadering: Regeling van werkzaamheden",
@@ -174,5 +134,37 @@
     "locatie": "Plenaire zaal",
     "soort": "Plenair debat (tweeminutendebat)",
     "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A06331"
+  },
+  {
+    "datum": "2026-12-17",
+    "tijd": "2026-",
+    "titel": "Tweeminutendebat Integriteit openbaar bestuur (CD 24/9)",
+    "locatie": "Plenaire zaal",
+    "soort": "Plenair debat (tweeminutendebat)",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07161"
+  },
+  {
+    "datum": "2026-12-17",
+    "tijd": "2026-",
+    "titel": "Tweeminutendebat Burgerschap en participatieve democratie (CD 1/10)",
+    "locatie": "Plenaire zaal",
+    "soort": "Plenair debat (tweeminutendebat)",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07363"
+  },
+  {
+    "datum": "2026-12-17",
+    "tijd": "2026-",
+    "titel": "Tweeminutendebat Slavernijverleden (CD 15/10)",
+    "locatie": "Plenaire zaal",
+    "soort": "Plenair debat (tweeminutendebat)",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A07867"
+  },
+  {
+    "datum": "2026-12-17",
+    "tijd": "2026-",
+    "titel": "Debat over energiearmoede",
+    "locatie": "Plenaire zaal",
+    "soort": "Plenair debat (debat)",
+    "url": "https://www.tweedekamer.nl/debat_en_vergadering/plenaire_vergaderingen/details/activiteit?id=2026A08334"
   }
 ]

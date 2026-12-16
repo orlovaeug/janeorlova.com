@@ -138737,13 +138737,14 @@
     "indiener": "BBB",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27712&did=2026D64217",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk3629e8abad",
@@ -138751,13 +138752,14 @@
     "indiener": "BBB",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27714&did=2026D64219",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkecce37b3bc",
@@ -138779,13 +138781,14 @@
     "indiener": "BBB",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27715&did=2026D64220",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkfd160607a5",
@@ -138793,13 +138796,14 @@
     "indiener": "CDA",
     "datum": "2026-12-07",
     "thema": "Defensie",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27593&did=2026D63915",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk5244ba4dc0",
@@ -138807,13 +138811,14 @@
     "indiener": "CDA",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27706&did=2026D64210",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk9dd6d3db77",
@@ -138835,13 +138840,14 @@
     "indiener": "SGP",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27708&did=2026D64212",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk71352e8009",
@@ -138849,13 +138855,14 @@
     "indiener": "SGP",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27707&did=2026D64211",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk26abbf6eb4",
@@ -138863,13 +138870,14 @@
     "indiener": "CU",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27702&did=2026D64202",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk460eaa7f55",
@@ -138877,13 +138885,14 @@
     "indiener": "CU",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27704&did=2026D64205",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk1dd368e4ad",
@@ -138891,13 +138900,14 @@
     "indiener": "VVD",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27700&did=2026D64197",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk3415e6495c",
@@ -138905,13 +138915,14 @@
     "indiener": "CU",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27701&did=2026D64201",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkf00f221273",
@@ -138919,13 +138930,14 @@
     "indiener": "VVD",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27698&did=2026D64194",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk1fa58550ed",
@@ -138933,13 +138945,14 @@
     "indiener": "PVV",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27697&did=2026D64193",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk1a7ca79bcd",
@@ -138947,13 +138960,14 @@
     "indiener": "JA21",
     "datum": "2026-12-07",
     "thema": "Buitenlandse Zaken",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27591&did=2026D63909",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk49f186cafc",
@@ -138961,13 +138975,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-07",
     "thema": "Buitenlandse Zaken",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27587&did=2026D63903",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk809152df8e",
@@ -138975,13 +138990,14 @@
     "indiener": "PVV",
     "datum": "2026-12-07",
     "thema": "Buitenlandse Zaken",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27590&did=2026D63908",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk281e649fd2",
@@ -138989,13 +139005,14 @@
     "indiener": "D66",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27696&did=2026D64191",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkad2c72fe58",
@@ -139003,13 +139020,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27693&did=2026D64186",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkb3a15a937f",
@@ -139017,13 +139035,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-07",
     "thema": "Financiën",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27695&did=2026D64190",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk08b0c21078",
@@ -139255,13 +139274,14 @@
     "indiener": "50PLUS",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28075&did=2026D65029",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk4097687ac1",
@@ -139283,13 +139303,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28074&did=2026D65028",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tka049407526",
@@ -139311,13 +139332,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28050&did=2026D64982",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk1f021bd6d0",
@@ -139325,13 +139347,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28049&did=2026D64981",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkf6a33379aa",
@@ -139339,13 +139362,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28048&did=2026D64980",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tka0fa1fbcf2",
@@ -139353,13 +139377,14 @@
     "indiener": "FvD",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28042&did=2026D64968",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkdd38fa2832",
@@ -139367,13 +139392,14 @@
     "indiener": "PVV",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28041&did=2026D64966",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk549dbcdb80",
@@ -139395,13 +139421,14 @@
     "indiener": "SP",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28033&did=2026D64955",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk534167c342",
@@ -139409,13 +139436,14 @@
     "indiener": "PVV",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28039&did=2026D64963",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk6b952812ab",
@@ -139423,13 +139451,14 @@
     "indiener": "SGP",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28038&did=2026D64962",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tke826cb447f",
@@ -139437,13 +139466,14 @@
     "indiener": "CU",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28037&did=2026D64961",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk41f6b1cee3",
@@ -139465,13 +139495,14 @@
     "indiener": "VVD",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28035&did=2026D64958",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk3867917b6d",
@@ -139479,13 +139510,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28032&did=2026D64954",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkd4b8ba06f7",
@@ -139493,13 +139525,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28031&did=2026D64953",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkbe5ec16cd0",
@@ -139507,13 +139540,14 @@
     "indiener": "CU",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27944&did=2026D64748",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkea2f3d6647",
@@ -139521,13 +139555,14 @@
     "indiener": "CDA",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27940&did=2026D64740",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tka73a57acd6",
@@ -139535,13 +139570,14 @@
     "indiener": "JA21",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27939&did=2026D64739",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk5a0175ac7b",
@@ -139549,13 +139585,14 @@
     "indiener": "JA21",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27938&did=2026D64738",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkffdd1e7eb5",
@@ -139563,13 +139600,14 @@
     "indiener": "JA21",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27937&did=2026D64737",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkfe7fd03f01",
@@ -139577,13 +139615,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27936&did=2026D64736",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk3d5e93bc59",
@@ -139591,13 +139630,14 @@
     "indiener": "D66",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27934&did=2026D64734",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk234086501a",
@@ -139605,13 +139645,14 @@
     "indiener": "D66",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27933&did=2026D64733",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk15b9b12954",
@@ -139633,13 +139674,14 @@
     "indiener": "SP",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27931&did=2026D64730",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk74a116d1a5",
@@ -139647,13 +139689,14 @@
     "indiener": "SP",
     "datum": "2026-12-09",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27929&did=2026D64728",
     "toelichting": "",
     "stemmen": {},
-    "archief": true
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk934b397ea4",
@@ -141381,13 +141424,14 @@
     "indiener": "SP",
     "datum": "2026-12-10",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28199&did=2026D65281",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk26793d4fb9",
@@ -141401,7 +141445,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28200&did=2026D65282",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkba595697a9",
@@ -141409,13 +141453,14 @@
     "indiener": "BBB",
     "datum": "2026-12-10",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28201&did=2026D65283",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk730bffe6aa",
@@ -141423,13 +141468,14 @@
     "indiener": "JA21",
     "datum": "2026-12-10",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28196&did=2026D65278",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk684c2fade4",
@@ -141437,13 +141483,14 @@
     "indiener": "SGP",
     "datum": "2026-12-10",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28198&did=2026D65280",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk59cd65d2e9",
@@ -141451,13 +141498,14 @@
     "indiener": "VVD",
     "datum": "2026-12-10",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "conform",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28197&did=2026D65279",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkecad59ea44",
@@ -141465,13 +141513,14 @@
     "indiener": "Volt",
     "datum": "2026-12-10",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28193&did=2026D65275",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk0f62df5975",
@@ -141479,13 +141528,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-10",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28195&did=2026D65277",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk0de000d2a6",
@@ -141493,13 +141543,14 @@
     "indiener": "Volt",
     "datum": "2026-12-10",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28192&did=2026D65274",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkb1bde1b654",
@@ -141507,13 +141558,14 @@
     "indiener": "DENK",
     "datum": "2026-12-10",
     "thema": "Overig",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28194&did=2026D65276",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk16895bb388",
@@ -142135,7 +142187,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28089&did=2026D65054",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk1440d986ec",
@@ -142149,7 +142201,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28254&did=2026D65447",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkc518ee171f",
@@ -142163,7 +142215,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28255&did=2026D65448",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk6e96f82266",
@@ -142177,7 +142229,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28257&did=2026D65452",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk10bc433423",
@@ -142191,7 +142243,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28256&did=2026D65451",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkb386f1332b",
@@ -142205,7 +142257,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28251&did=2026D65442",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk4a0c37e861",
@@ -142219,7 +142271,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28253&did=2026D65446",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk147bd889a3",
@@ -142233,7 +142285,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28250&did=2026D65441",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkb6c406976c",
@@ -142247,7 +142299,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28248&did=2026D65438",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tke326464894",
@@ -142261,7 +142313,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28249&did=2026D65439",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk89c14c451d",
@@ -142275,7 +142327,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28246&did=2026D65436",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk1ea95fba92",
@@ -142289,7 +142341,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28244&did=2026D65434",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkc3581c2103",
@@ -142303,7 +142355,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28247&did=2026D65437",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkd9b9dd2fbe",
@@ -142317,7 +142369,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28252&did=2026D65444",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk6c52968e84",
@@ -142331,7 +142383,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28245&did=2026D65435",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk67a3745e49",
@@ -142381,13 +142433,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-14",
     "thema": "Klimaat & Energie",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28504&did=2026D66156",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tk7f756197a7",
@@ -142395,13 +142448,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-14",
     "thema": "Klimaat & Energie",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28506&did=2026D66161",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkc3f2f010d6",
@@ -142409,13 +142463,14 @@
     "indiener": "GL-PvdA",
     "datum": "2026-12-14",
     "thema": "Bereikbaarheid",
-    "status": "in_behandeling",
+    "status": "aangenomen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28487&did=2026D66111",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": false,
+    "stemmen_na": true
   },
   {
     "id": "tkd6bc4d72e2",
@@ -142423,12 +142478,380 @@
     "indiener": "SP",
     "datum": "2026-12-14",
     "thema": "Bereikbaarheid",
-    "status": "in_behandeling",
+    "status": "verworpen",
     "alignment": "strijdig",
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28482&did=2026D66099",
     "toelichting": "",
     "stemmen": {},
+    "archief": false,
+    "stemmen_na": true
+  },
+  {
+    "id": "tk44664dae00",
+    "titel": "Motie van het lid Vondeling - Vreemdelingenbeleid",
+    "indiener": "PVV",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28694&did=2026D66684",
+    "toelichting": "",
+    "stemmen": {},
     "archief": false
+  },
+  {
+    "id": "tk17068861c3",
+    "titel": "Motie van het lid Westerveld - Vreemdelingenbeleid",
+    "indiener": "GL-PvdA",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28707&did=2026D66698",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk32b03b366a",
+    "titel": "Motie van de leden Diederik van Dijk en Ceulemans - Vreemdelingenbeleid",
+    "indiener": "SGP",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28706&did=2026D66697",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkeb864c84ad",
+    "titel": "Motie van het lid Ceulemans - Vreemdelingenbeleid",
+    "indiener": "JA21",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28705&did=2026D66696",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkc45db66c64",
+    "titel": "Motie van het lid Ceulemans c.s. - Vreemdelingenbeleid",
+    "indiener": "JA21",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28704&did=2026D66695",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk7d4a7e80ae",
+    "titel": "Motie van het lid Ceulemans c.s. - Vreemdelingenbeleid",
+    "indiener": "JA21",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28703&did=2026D66694",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk46c8bf43aa",
+    "titel": "Motie van de leden Ceulemans en Diederik van Dijk - Vreemdelingenbeleid",
+    "indiener": "JA21",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28701&did=2026D66691",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk928de6ca86",
+    "titel": "Motie van de leden Ellian en Straatman - Vreemdelingenbeleid",
+    "indiener": "VVD",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "conform",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28700&did=2026D66690",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk8595837ca8",
+    "titel": "Motie van het lid Van Baarle - Vreemdelingenbeleid",
+    "indiener": "DENK",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28699&did=2026D66689",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk6287ecb961",
+    "titel": "Motie van het lid Van Baarle - Vreemdelingenbeleid",
+    "indiener": "DENK",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28698&did=2026D66688",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkf2799351fc",
+    "titel": "Motie van het lid Van Baarle - Vreemdelingenbeleid",
+    "indiener": "DENK",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28697&did=2026D66687",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk2575505627",
+    "titel": "Motie van het lid Van Baarle - Vreemdelingenbeleid",
+    "indiener": "DENK",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28696&did=2026D66686",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk20b76c9b61",
+    "titel": "Motie van het lid Vondeling - Vreemdelingenbeleid",
+    "indiener": "PVV",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28695&did=2026D66685",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk769c7844df",
+    "titel": "Motie van het lid Russcher - Vreemdelingenbeleid",
+    "indiener": "FvD",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28692&did=2026D66682",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkaa3e31b713",
+    "titel": "Motie van het lid Russcher - Vreemdelingenbeleid",
+    "indiener": "FvD",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28693&did=2026D66683",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkf2ab2c2429",
+    "titel": "Motie van het lid Russcher - Vreemdelingenbeleid",
+    "indiener": "FvD",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28690&did=2026D66679",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tka19099cffc",
+    "titel": "Motie van de leden Ceulemans en Boomsma - Vreemdelingenbeleid",
+    "indiener": "JA21",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28682&did=2026D66663",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk8e3ca813d5",
+    "titel": "Motie van het lid Vondeling - Vreemdelingenbeleid",
+    "indiener": "PVV",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28679&did=2026D66660",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk9037576234",
+    "titel": "Motie van het lid Westerveld - Vreemdelingenbeleid",
+    "indiener": "GL-PvdA",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28683&did=2026D66664",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk561fd3a055",
+    "titel": "Motie van het lid Lammers - Vreemdelingenbeleid",
+    "indiener": "Gr.Markuszower",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28685&did=2026D66668",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkc2abb7049f",
+    "titel": "Motie van het lid Lammers - Vreemdelingenbeleid",
+    "indiener": "Gr.Markuszower",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28684&did=2026D66665",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkf4b8d7c9a4",
+    "titel": "Motie van het lid Vondeling - Vreemdelingenbeleid",
+    "indiener": "PVV",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28678&did=2026D66659",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tkb8d756fa42",
+    "titel": "Motie van de leden Ceulemans en Boomsma - Vreemdelingenbeleid",
+    "indiener": "JA21",
+    "datum": "2026-12-15",
+    "thema": "Overig",
+    "status": "in_behandeling",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28680&did=2026D66661",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false
+  },
+  {
+    "id": "tk2a1771d811",
+    "titel": "Gewijzigde motie van de leden Stultiens en Kostić over de afdeling invordering bij de Belastingdienst ontzien van bezuinigingen en de capaciteit inzetten om de openstaande belastingschuld alsnog te innen (t.v.v. 37060-3) - Najaarsnota 2026",
+    "indiener": "GL-PvdA",
+    "datum": "2026-12-15",
+    "thema": "Financiën",
+    "status": "aangenomen",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28575&did=2026D66351",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false,
+    "stemmen_na": true
+  },
+  {
+    "id": "tk403645395f",
+    "titel": "Gewijzigde motie van het lid Jimmy Dijk over aansluiten bij de oproep van zes EU-landen om een overwinstbelasting voor energiebedrijven in te voeren (t.v.v. 21501-20-2483) - Europese Raad",
+    "indiener": "SP",
+    "datum": "2026-12-15",
+    "thema": "Klimaat & Energie",
+    "status": "aangenomen",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28567&did=2026D66336",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false,
+    "stemmen_na": true
+  },
+  {
+    "id": "tk3318458709",
+    "titel": "Gewijzigde motie van het lid Van der Plas over stijging van de vrachttarieven gelijktrekken met de indexatie onder de huidige Waddenveerconcessie (37020-A-31) - Vaststelling van de begrotingsstaat van het Mobiliteitsfonds voor het jaar 2027",
+    "indiener": "BBB",
+    "datum": "2026-12-15",
+    "thema": "Bereikbaarheid",
+    "status": "aangenomen",
+    "alignment": "strijdig",
+    "vergadering": "",
+    "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28562&did=2026D66327",
+    "toelichting": "",
+    "stemmen": {},
+    "archief": false,
+    "stemmen_na": true
   }
 ]
