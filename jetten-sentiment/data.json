@@ -32,6 +32,208 @@
     "flag": "🌍"
   },
   {
+    "id": "g8abb06a1ba66",
+    "type": "nl",
+    "src": "NRC",
+    "icon": "📰",
+    "title": "Terugblik op de G20: Jetten, Poetin en de grote Trump-show",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://www.nrc.nl/nieuws/2026/12/16/terugblik-op-de-g20-jetten-poetin-en-de-grote-trump-show-in-het-nieuws-a4943972",
+    "lr": "right"
+  },
+  {
+    "id": "g47101cf0096c",
+    "type": "nl",
+    "src": "RTL Nieuws",
+    "icon": "📺",
+    "title": "Rob Jetten onthult wanneer hij en zijn verloofde Nicolás Keenan hun kind verwachten",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://www.rtl.nl/boulevard/artikel/5670915/rob-jetten-onthult-wanneer-hij-en-verloofde-nicolas-hun-kind-verwachten"
+  },
+  {
+    "id": "gaa637980d721",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Premier Jetten onder hoogspanning naar Chinese president Xi, toekomst ASML op het spel - De Telegraaf",
+    "date": "2026-12-16",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxONXhHN0x4RElCN1BETTRoazEwSnJOUzNWQ1FUZ0lUbmdfNEdneVJBeG9ZX0Fjek5RVXl3b1hzaFVlNzZ1cHZwNVFZVjg4Um4wSUtUQTRvenBOaHZ1M2twOXF0WU16aFg0WnIzTTFtOGIxMXNQbXFGR2huZWcwSXNfYWtWN2hpZWIwdkY0VUVTR2dUWjN2ZkhjdENYVTBLcThXZm10TnJrODI1VXZ1WmxoQ0V6QlpXWWc0MEF2YXgtWjBILVg1dGIxYXQtcnJYbEE?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "g8176fc8b2d5a",
+    "type": "nl",
+    "src": "Leidsch Dagblad",
+    "title": "Premier Jetten en minister Sterk bezoeken ’verbindend restaurant’ VanHarte in Noordwijkerhout. ’Ze hielpen mee in de keuken en de bediening’ - Leidsch Dagblad",
+    "date": "2026-12-16",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxPdDh1aWVyTjQ3Zy10WlFVT2lUcGlIVzhmSXd3NkZFVlNXT2trR1NMUkNqZW1zV3FVZjFjaE5GOHNpcDd6R25yYkRUZDNkZmhCN3VKLUtMdFp1U2UwaGJKMzdVX2Rybzd2UDNrSVpPMEhWNmd5Q29aYU1lNDNYeU9SNmZnMEdaaDhRLXZDMXlaSnlHTXc2Uk5Jd1BobHVUb0YydlRhbDdteDBsSEZ1ZmE1cExEOUZ2bU1lRll6U3ZFb1pfZTdrZ3NsTW1nMUhnWi03Ml8zUUh0em1Hd1BQSl9yQVZIWHl2OC1kcXVuYmdpRzNFNUdMWUVlZGk0ckszb004bGFRQjNrQkJjMnhhak93N25UcUFjb2NPaGpuM3FpU2t3Q2lZY094aFBNaWhNRng2cnc?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g6328f70666e0",
+    "type": "nl",
+    "src": "Welingelichte Kringen",
+    "title": "Rob Jetten vertelt op de G20-top in Miami wanneer zijn kind komt, en wat hij de rest van de wereld wil laten zien - Welingelichte Kringen",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNM29WRWZTZGpmUzdpZjl6ajY2ZjZQdExZallEd1ZNRm9LN2IyLTJZMTRreUZqa1NTUVdPZ1VYdlV5T3NXaFpmQlB5NGxlN0JZenVfUm9NM1l1VUxSNjJxNVFpZjdxWi1yYnAzRGhwT2RJX2Jvc3QxNXloNmJYd0RPXzZJRVNKMk9JTGdEVmszSWlMekg4NTNXR3VyNmttM3RwU3VKYkVsUF9yLVdDMDROcVUzMWVJamlCWlpyZmptai1ncTJhbEZOQnY2WmNrWHR0ZXRXb3BkT3R3Q1lFRHloaFEwR0RPOGJYVEZydmJUMURCMkE3MnRPZ0VLUFY?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gf6f8d410e9f2",
+    "type": "nl",
+    "src": "NU",
+    "title": "Video | Rob Jetten tegen Amerikaanse pers: 'We verwachten ons kindje in april' - NU",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcXJGMGdkNmhiTHlrdnZveGI5TDRmb2ZodDB4SlpWNzdjaUJEX09Va2dOdGtrQ3VvOHRNemhXb2o1YVpqc29NQ2RkNm5CdmRkeHczZWZPNFRmeFV6Q3htNmZiVFRTQk54ekRfbVU1eUVLOUViYi1LR21zU2VMQlFyVVdvVGZReXFWQVlsVDBZLUFrTHNpYXhHZXBQdlFZYXE2cE54dUZB?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gdfd2670b110b",
+    "type": "nl",
+    "src": "LINDA.",
+    "title": "Rob Jetten verklapt wanneer hij zijn eerste kindje verwacht - LINDA.",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNclZpNmstYUZBSzBpaWU0eE1INVhPMmJoT2NuYjV2bTM5NEdGenFXbU1vRWktYndUUWYxaDBrWjJJRDFsdVVDUjdaT1luaEZscVdpcmhXZF9VNHlsSE5qQ3M3Q0lhOWtzTnl2WFFtc3ZES1NMMVNKUDRnTmQxLTFmOA?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g09d6b1abcd10",
+    "type": "nl",
+    "src": "Bollenstreek Omroep",
+    "title": "Rob Jetten en minister Sterk koken, serveren en eten mee in Noordwijkerhout - Bollenstreek Omroep",
+    "date": "2026-12-16",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRHBaMlRqSzRlYzRTSkowWUpwdEVEVkRyRmg3b1BZUlZsb3Q0T2d3M2NQbjI3alJ5ZWRYSEUwQ3pPenZlM3oxcXdVcHVnUEdUbWFWRzQyRFZONzA2YUFJdUU5c081MWsweGN0ZlVCVFZDeW1yc1pHcHlCX0I3RTJpU3ZKVTFYVmxFMWZlWWNnRE1zclVuazF1RDNETHRHU1BWZXJKYVZ2Tms4cVMwbEE?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g6bcad709a72d",
+    "type": "nl",
+    "src": "MT/Sprout",
+    "title": "Jetten: US ontvankelijk voor argumenten tegen Match Act - Nvidia-topman Jensen Huang bekent meer affaires - MT/Sprout",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQT0tMME04aWpCU0ZPbGMydFBDcm03MDhBVU1yZ1E1QjJJVmI2RU5ESGo4UXp5dWZNbXFoQTlNZG5tV3U5X2tvdmFCQ2QzLUczWmlVSzlTSFFlbEFEZlMyRFRkYnVpMHFwTVhzT19rMkR5VHN6QjRXdGhuT21CbVlPdHhlQ1k1X2ZvTVpLZzlZakFjbHdHSXBCOGZabUpaQm04aW5ReVVpU3Y3cVR6V0tkdUpubVE0dkdBWmk3c0JJZWk2eXRpTnJ1NA?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gde903ee4a0c9",
+    "type": "nl",
+    "src": "Noordhollands Dagblad",
+    "title": "Nederland en China willen open dialoog en elkaar niet verrassen - Noordhollands Dagblad",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON2tzWnVicWNnbXRWUFZmaXhLanNLWmo4a3JObjVUTEEtOUk2dmpnWHpXNU9uank4a3E2WHZYN05rZW91aTZvaVRPclo1X0pmQTdJUENXOEd1MVNrUTdGdk5iYWsyaTBuUTgyMHVDa21IdXkzeWVleUtyb2tVWENaYndyNFNNcHBwVTNJVUNYb25SaEF1SGkyOUpLM3MzdzV3UkhrWUl4YWVSaVBOd3J2OW16RDc4MlI5QXpreEZDRHd1dDA?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g5f96d205dc2d",
+    "type": "nl",
+    "src": "NU",
+    "title": "Rob Jetten en Nicolás Keenan verwachten hun kind in april - NU",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSERZUDB1R2dUU0g3R0wwTlVrS1VsckREMk5YdlFubnZpalFIdGdwWF9lclZObjUzZTVMWE5GaFA4bWJrYm9VU2FJSGtGUEdDYm1TSURoMmJ5R0dueDFmeVhQdTVQdWVfQ2d1WnZqTjh5VlVPck4wQjRRZ24xellSajdkbXlvX3NBOVhocG9TSDJ1RWVFaDBzOVFkaWcybm9a?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g87ed1cfb5323",
+    "type": "nl",
+    "src": "Headliner.nl",
+    "title": "D66 en CDA laten VVD en premier Jetten stikken voor Brusselse energiebelasting met 77 tegen 73 - Headliner.nl",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQWlQYW4zcHJ4c3dDc1lzYlRXQlRfM1lNRVhyc3dLbFM4SjktMHZwbGNhN2Zjbm5LRFVlanRGWWp0eGRQRk9FN3Q1eks4OHhxVHlTellfR1VEbDRRR3N5SFJfYWE4OTFzQUtCRmNPckVoRGVoWWhCbDhKUjBaSU5oMDZtd2REOVY0X2pYV3ltSlFFUFhyWmRDWmk2clk0cmZkT25Fc3ZwX283NUV0dHZYMWxpX0g0YVBMaWJSVWR0ZFZLc29PX3J2d3dYQkg0bGJKMFg5ZlZPb3JLWFVmeDV4U2w5b28?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gab0defafb121",
+    "type": "nl",
+    "src": "RTL.nl",
+    "title": "Rob Jetten onthult wanneer hij en zijn verloofde Nicolás Keenan hun kind verwachten - RTL.nl",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMnVpc25FUHpyblYteE8yV1o1Y0R2ak5qNThXX1lKTmhhR1pBZ2d6bDVjYktQOXVnanZLT0pibEVod1JXOVBVRHN2T1lyQWJYWmVyR0lKUGlvWGtMVDFKbnlzRjJwXzJwLTFjZ0RIV1NZTml6bDQ4aG1HUTRmYTZJd1RVMHpKMC0zNHZSYUVmUkJCM1VIbGVIbkh1VWh5djR0VzF1YzY0R1gzZWJyN0c5eXdtcnU4bUU?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g14b581a372b8",
+    "type": "intl",
+    "src": "Reuters",
+    "title": "Dutch PM says he told Trump MATCH Act is a 'bad, bad bill' - Reuters",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcEJXV0RHT19xdy1tMFg1QS1ld0pWWTlHR0NiQU1CVi1VbTkyd0RTQkRCUTRuaElYTTZlLWo1a0h0dVZoTHd3ZENtcW5teW81Y0M1TXZ5OWxtTGFOYWhGcF9ZZXRXaWJJSWt2QTM3Mml4aVRYbmViNkQ4aThJN1Zyb0J3OUtQZ3dHQUZGTnZMRmQyRDkwXzZZX1RCMkdwU0wzWFZV?oc=5",
+    "flag": "🇺🇸"
+  },
+  {
+    "id": "g5892b8701fef",
+    "type": "intl",
+    "src": "Facebook",
+    "title": "Prime Minister Rob Jetten of the Kingdom of the Netherlands on President William Samoei Ruto's remarks regarding making the global South part of global growth - Facebook",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVlRya09Hc2taYnFVTEhLTlI4VlpTa3JtbzNKMTk1U2pEZjFmZWhtM3EtVF9HeF9Wb1RjY2syVkIwbFRtSThlRi1laFBlaUNWd1RiVkdDbV96cmlaYVhZRjhzUlhSZWVVZVVWZGlwYTN6X0ZlOGpzcWRHMUtGYk9KQ0NYeU1tX2dBLW40UERxdkc2UG8yQm9wZTVGVDZuWUVuYVk4aXZOSUt1Y2MwTENVVVZsWmVwMFk5SlZmVHgzVHBQdjgwNXZaM0tuZ2N3ZjFRX1FaX1lmYlVKRUpXekM0?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g37546dc67710",
+    "type": "intl",
+    "src": "IO+",
+    "title": "Netherlands and US seek way out for ASML in MATCH Act - IO+",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeGFFbjJMYnVhZ1JWSHgweE4wUC1xQTZDS05UMW42VldZOGVybWxraXlwU3Z3aW1LRWgzc1Y5NUstWDIwUzVZMmdXUnhlWU9DTVc5bmZRc2tBMDI3a2tMWU5ZREo4Nl9vdVowd2x2Q28zUFloczRhbm1MZGswanZ6SWRQR01ob00?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g5dd1d71bec2f",
+    "type": "intl",
+    "src": "The News International",
+    "title": "Dutch PM opposes US MATCH Act, calls it a 'bad, bad bill' - The News International",
+    "date": "2026-12-16",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSTVqekk1Rm1WSjRfNFpvOUVTRFpUeUlUbXIyZHNDWnN3dlB3eEJsSzF1V1dMeFRhWUZKNnFhTHhyaGhvYW5oWm02VENJenBzOV9QT3Z3Wm5PTmVHbHRlVDg4SDRiMWpiaGx3X3dUb2pBTFVIeHFselNFQ24tYm81TVNaUWoydHN1WTFnTXVhU25lekltSjJVSmRDUdIBlwFBVV95cUxNZFVxUFJXSzl1QmpuX3JNeVFHWnBYd2x5UVpxM09PWVFZVDI4amhWVW9hZlo5RXVFaDhxVEFtZmhOeC1XTTluYWRaSTgyTmVqN0dXelVjS3JWYS1CUGRtR1pWUi0wTnhnbWNITG1zX184RzFTbGhTYkl6bXdNd1REZ3JZa2dZVmNJcUVab3VLT2s2SFZ5czA4?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g511ee4cdd3a6",
+    "type": "intl",
+    "src": "NL Times",
+    "title": "Former ASML CEO says Dutch politicians must take risks to protect welfare state - NL Times",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYkJuQVNZTUxqQnFvRTM1UlhHbi13U0VBeXpueDlYOFFmTzlDSlJ1QVVIbG5ZSVpZbTZZbkh3ZmlERnJMOTc2WXh1a3R1amxkbWdqMjhURTdoOHQwNUhscmxEd3lpTjVtNE9tNmFPX2FMdU5NTnFkaGJrdjczTnZnZGhQREJvUVRXU1BESmszMm44elRXZlg0b09xTHprWE1WRm84TFd1VW1VQQ?oc=5",
+    "flag": "🇬🇧"
+  },
+  {
+    "id": "g26c8132a78c8",
+    "type": "intl",
+    "src": "Communications Today",
+    "title": "Xi and Dutch PM Jetten discuss semiconductors in first face-to-face meeting - Communications Today",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMzFQd2tMRGxIWXlkVlpvcWtUXzF0blZmcTVGVXNHc2c4WTRueTZHb2YyenhuaU83RkhpMy1lUEJNdmhRTnhSTVVHbl9SVzJvT05RZ1AweHZ6czR2YVlOYlZsM3NMX2pQZzZaOC1DYWQ0d3owRFBjRzhycmFrX2dzTHJxQnVCSFBQelJVUjlJTVdQaWhCYmVKNEZtSmREdS15T29sTjBEbUZxcnp1VDJTbUI2WnE?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g79440fd7f888",
+    "type": "intl",
+    "src": "Focus on Africa",
+    "title": "Kenya, Ruto rafforza i rapporti con Olanda e Francia al G20 - Focus on Africa",
+    "date": "2026-12-16",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZmFWRDcxVmZINVBqeEFMenVmZUtuMDFTUElJQ3N3bGEtQWxLMF80S1RLbXA5b21ocWRXSWpoZWxHRUIySkdKNHRIWENpLVJCVXdmWlk4NVRtcXVlU093SzljY1BoRnZ3NGZFRDd6TlpZSTBqSEwyR1BZZnpEVVkzTWl4N1kwTEZjTk1BaDVxcw?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
     "id": "gee58812a689a",
     "type": "nl",
     "src": "De Telegraaf",
@@ -359,6 +561,36 @@
     "date": "2026-12-15",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOc1EzdzdWOGNDLUJCLXlOeXU4ekJpeVBBd1B4eno4TmRkTm5xd3hxNlprQnFtbHJacUlQNHVTRWRCbW1JNE1kZUM5dHpfQmd1N3htNjlvVENoVmk0WkdJV2MyVFlCdDVoUmdBZ1FJOW5yRk5ZWXJLWDRlb1dkUkQ3VHlXNUwwdVBkS19MT1UxcUtiY2hTcUZCMXM5YnJIX2NpQ3NEMEZqTE9FUUJVTDNYQkdSWDU0LTh1OUIw0gHAAUFVX3lxTE9hRXI2OGdmcHVFYW9LY3pleGhCcENHR3NwclNOMzNPOVNNenNmeURVV0hiUjltckp4eGR0RUFldzRqUzZ5cnF2WXpuMGdBS2M4cmMxUUhlN3dKTG1BNDg3c3NLbm5IalpBajBmWU9id2NOTEo3VjhRZXZpYUowNm9wakxlamJCclJWSlp4YllHN2VBcHIyd1lPckl5MDRZTFF5MVJZdVlKWXhSYk0xNlF3SHpoUlJxN0ktcTlPYUNDWA?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g4469a3b9eb45",
+    "type": "intl",
+    "src": "The Sun",
+    "title": "Melania Trump beams in bridal-like white dress alongside handsome Dutch PM as first family represents USA with style - The Sun",
+    "date": "2026-12-15",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzd6ejBDdkZ4SEhjQ2t1QXpVdlJxRWs5N1Z4QjZDSlVMOU51OUdhZTBxT0VPQ3VORnhiYm5TN1ZndjRlOVhxcHNvcWtwZVRkRjZZREJYNXZZN1VLeFJyR0VPY29CRFJCYl8wTFJ2VmdCd0xKMWJJSHVHeGZTM0poMDFxT0NxZmU0WkZPVw?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g282b09b5f43a",
+    "type": "intl",
+    "src": "EL PAÍS",
+    "title": "Claudia Sheinbaum tiende lazos con otros países en el G-20 ante el vacío de un acuerdo comercial con Trump - EL PAÍS",
+    "date": "2026-12-15",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQl9WQTRpX0Qxb3lQa0ZKQmVSUVRhekd0MXE0UC1MQ0VYX0VEWEhZc2x2b1ZKU3VvREJKSFJuODVuT2k5LXltdFFhRm90aGhueFVxNGswWEJCSWFhd0JiMURFRHJCakJ4d2xBTzRlU0ZOSlRQVklDeXV2WVhyd0w0d1RwcW5ockVXNE1IWXQ1LUFTMTkzWmNnUjZ1ODFIVVJCMmxYTHg1dm1PODNmQUx3ZzltUXZtZlo3NDVfTGRiTnFKdkpSZHlYMG9ObzBEYzZLVDRNWEJoMTdQYzBVQS1jVTVKSHJuV0l5TmNzWFhn0gGCAkFVX3lxTFBNRXJJdkt2bWNWVTZTT3BhZzFwN29HVG5HcERLZDdpTFpyb0gzQkVhOU1KdUdodVNqRkVPa0V6bzZrRWJlblpiTTZlWVJOaV9yb3otcW1OdkJhdlZQUm9oMEVZT0NIM1lES2J0RkV0bUZxOVVncmtCU3BwejU5Z241VmFlMXlXSEVSQ2pCYngzM2kySWZneVFYUHlTRkw5ckRwQk92SllSOWFoRnFzc1h0ejVhT0RMRjBYTzFodXNfQV9YSkZkWHJlN2FPanNueWNWYmFPeUZmWG0tV0FReHhYeV9BR01tSUFTTEZqZE5rNHRYRE5lRjFERUNkeHhkVjd3QQ?oc=5",
+    "flag": "🇪🇸"
+  },
+  {
+    "id": "g9268b805d359",
+    "type": "intl",
+    "src": "Khabar.kz",
+    "title": "Глава государства встретился с Премьер-министром Нидерландов Робом Йеттеном - Khabar.kz",
+    "date": "2026-12-15",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdzVUSlR5OVFRNVNzUzN3eUN4Mk92MnYzQXRLTmRUTHRTR1FTNl82S3Fub1lvbjN1X1dqMVpTcEhySFVUaVFfWHkyeFdrZy1Odks0WHZPQTJiVkF1U25XaXRMcHdYSmpyYmlkaDNmWERMT0JRZGZFd2NWMlB3TzBwQ05sNkxNdkRTU0RFbVo0cGhMVVo3WWFsclhMaWNTei1Jdl84ODVCU3ppOF9RYzJFZk5UMGxsUkpP?oc=5",
     "flag": "🌍"
   },
   {
@@ -909,6 +1141,16 @@
     "date": "2026-12-14",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQnMyakFzU1Jadzc3VDdncHVwUXh5TEF4TjlZc0c2SlAzWFo2anhza0NwV3lfMUF4STAwQlJRMnRoZFhSLW5GNjJ3eE5iYUZ2VGdJZnhod21vcUhrNUJlWGJoaVR1VWZNek15WmZVdmR0dmYtVzJ2dHZXVE9BRmFXS2p3WWx6QWN3UVNzaWNSUHlnVlBCNG9XSldmNHpaS0VGamlVeFVjOWgxYTlOT3lnbTBjZDdiUXF3NWE4MkVXM2RRLU5iNDJDNkJuRzM1aGc?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g78c98b5e1a1c",
+    "type": "intl",
+    "src": "Euronews",
+    "title": "Dutch PM vows to lobby Trump against US chip export crackdown - Euronews",
+    "date": "2026-12-14",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWVNNRUlnSWdYdnRRanJ3Y1djaDZBRHNvem5oc0IyWkxtanZYcm1wN1dCaXhrbzFYOGxjUTF2bG5KUndHYlJKMmtFN3pZcW5Eel9ncU9VQW9PZ09Tb29wNm92SnhJYlotSWNGNnE4dy1tNHBlRXhLZlFZWlBjUHF2NXdpLVhVcHhuSWJGX3JkaG5ubzdmN2g1QWt3dk9adw?oc=5",
     "flag": "🌍"
   },
   {
@@ -1928,6 +2170,16 @@
     "flag": "🌍"
   },
   {
+    "id": "g8aaf849db360",
+    "type": "nl",
+    "src": "sargasso.nl",
+    "title": "Het kabinet-Jetten is geen experiment - sargasso.nl",
+    "date": "2026-12-08",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EaDFTbFlyQWRHYUczVklydnJNSWxESXNHYnBnWDFQeDhKZ2V0UmJhSWIwdHNKbHU4MUZpTlM4Y3dPWHNSWWlWMjY0WVotUVJvX1NCaTFLLVZJTFpsM2V4V0UxSVRnVGNhdVE?oc=5",
+    "icon": "📰"
+  },
+  {
     "id": "gf69cfa494628",
     "type": "nl",
     "src": "Omroep Brabant",
@@ -2545,6 +2797,16 @@
     "date": "2026-12-03",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9vNGtqV2FzSjljR2hON3AzM2RHYjRUQTA0YUwwUzlHbGpIajU1QUVtcWdUQVpYTjJzQUtpenJ5RFYtRVAzd3NlMGFwSDNQUkQ0c084ZExlLTk?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gbca425b0e2bc",
+    "type": "intl",
+    "src": "Vietnam.vn",
+    "title": "Прем'єр-міністр Нідерландів попереджає США щодо законопроекту MATCH. - Vietnam.vn",
+    "date": "2026-12-03",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBRd2Iwai1vdGZiMkR3QU9TSE9HQ0d3aGYyQm5RSmNMcFY1VElUNnlwMkN3amc4dUhZWUlCTlY2bDJWOVM2TFdyV1oxUXNvZ2VoWEEzRkFTVFhTMUJUVVhyUUxrR2h5UkhYa0Y1TkFUTEdQUnNMXzBCekxJQQ?oc=5",
     "flag": "🌍"
   },
   {
@@ -5837,6 +6099,26 @@
     "flag": "🌍"
   },
   {
+    "id": "g127e695f3ef5",
+    "type": "nl",
+    "src": "Nieuw Rechts",
+    "title": "Kabinet-Jetten zet vaart achter klimaatplannen: rekening van 16 miljard euro dreigt - Nieuw Rechts",
+    "date": "2026-11-17",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeUxqNGhucVBfRlJzMkMtNC1jb0ZOQzcydlhtT3k3cDBMdHlOd0RIYjJSSU5pODlGd0g1V1J3cjczN2RwbzJoWU1lR3dHYUpoZml2Mm5LS2JseC0wYktEaWl5ZnF6Y05WR09TdjVoUGN5bDZYUTZPVXJJSzlQT1JWeGJnUnhHVWxFVFBtWG1GRkNpVkZ6cEFrS3B3QTJ6X3pzNzF0Vnc4RDJiaVVDVkRBWHRR?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "gea08261757be",
+    "type": "intl",
+    "src": "NRZ",
+    "title": "Zerstrittene Regierungskoalition in Niederlanden legt Streit bei und beendet Krise - NRZ",
+    "date": "2026-11-17",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRjdDci1xSk9zbGtJSzg1SllmSUVxY1BUeHVOM1VLd190M2o3aFk3aE5CNjNlOFpiVTc2MHVBb0FyUzlmYjdSdE9HV3Fqb1FJNE9nV2dfNWtnQ1RfUy1fQm9pV2lVc19aenUxZFo1NzlzbDg1cGt6QVlzSXpOZWZuQmo3OHJZRWM3dGZLQlNMZzZaQVJxVzhQMmhhdVR5bWYzMGdoemtkVlotOWRFQ19nb2NNRkdtNFZldDVPYjZkZ0cyUl9TWThYX1VpdGV1ck1H?oc=5",
+    "flag": "🌍"
+  },
+  {
     "id": "g27259a227f7d",
     "type": "nl",
     "src": "Rijnmond",
@@ -8179,6 +8461,16 @@
     "icon": "📰"
   },
   {
+    "id": "gfdefeb3e25eb",
+    "type": "intl",
+    "src": "STERN.de",
+    "title": "Niederländischer Regierungschef Jetten wendet Bruch der Regierungskoalition vorerst ab - STERN.de",
+    "date": "2026-11-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkNQRUc2dnBwY2NRdHlfQ0pyeU5jbVQycUZjMmFENHV3aVk3WVZzTldfdDNDcWpDWlY3TkxVdnBDTW1pRWZGWFZBNjQtbGdDWExBQ0hJLTlqXzhGbUlTdHpDMVRpUV9qTk9nU1poNlBfUmMzRktad2h3anlmbGhaQU00UnkzUXpmY0lMbjhJNzdKQ0hEZW56bnZuQmRnMm9lbGJoYnJ4WWZ1d3B5UnJ5WVZ0a2paZThyMzVFaXRaUF9XMVdzQUE?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
     "id": "gad56a21ce3be",
     "type": "nl",
     "src": "AD",
@@ -9051,6 +9343,16 @@
     "date": "2026-11-12",
     "sent": "p",
     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNakZiSnRudjZvNFBjXzQ5SVNQWk9VMWVYbVBCYmpCMXNxaWtySkxhU0RseUtWSmxIdFRqdmV2d3NCOW1UTTBwYnl5cTV5bjVySDBqVGF5SzhTUkh0WE9IaFFCUWxWcjBwWm9CSmlqM3J2bUdSd0Y5MHFJSjJPcEtLNjRxS1JPU2ZrT0xiYXM4TmI0OWNKWXNmWHY3SUplZUxMVHVsQXZUeTI0VzVJLTdz?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g75212f671f7d",
+    "type": "intl",
+    "src": "Daily Sitka Sentinel",
+    "title": "Dutch prime minister concedes his coalition needs 'serious fresh start' after anger at tax deal - Daily Sitka Sentinel",
+    "date": "2026-11-12",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQaEg5cDFvdEhUcXB3U3JrVnBMLWxQX2VxLWxpVmF2YUtyOWpIamRpVDlyWGR5cVJadlpHWGdkZTNvSUItQzNTd19hWnBRYmU0Qzh1Mng3NGRhNTdQaHJKVVViRzJyUEI3VFZ5eXd5YUxOcWpESVFfbHlJbjdXbnZBcHFiRlVhOWRzeE5Jd3gzcFk0dDNzd3ZVNnpWaFRKblhNbVRVWE5xQVdnWV9yNS1SWWJvRExyOGlqb0p5TFlGYUVDV1N5aVBOS0lxUHBsTXFtRnY1UA?oc=5",
     "flag": "🌍"
   },
   {
