@@ -138742,9 +138742,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27712&did=2026D64217",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "VVD": "tegen",
+      "DENK": "tegen",
+      "BBB": "voor",
+      "50PLUS": "tegen",
+      "Keijzer": "voor",
+      "PvdD": "voor",
+      "CDA": "tegen",
+      "JA21": "tegen",
+      "SP": "voor",
+      "FvD": "voor",
+      "Volt": "tegen",
+      "Gr.Markuszower": "voor",
+      "SGP": "voor",
+      "PRO": "tegen",
+      "PVV": "voor",
+      "CU": "voor",
+      "D66": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk3629e8abad",
@@ -138757,9 +138774,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27714&did=2026D64219",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "50PLUS": "tegen",
+      "CDA": "tegen",
+      "SP": "voor",
+      "JA21": "voor",
+      "PvdD": "tegen",
+      "PVV": "voor",
+      "PRO": "tegen",
+      "DENK": "voor",
+      "FvD": "voor",
+      "VVD": "tegen",
+      "BBB": "voor",
+      "SGP": "voor",
+      "D66": "tegen",
+      "Gr.Markuszower": "voor",
+      "Volt": "tegen",
+      "CU": "voor",
+      "Keijzer": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkecce37b3bc",
@@ -138786,9 +138820,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27715&did=2026D64220",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "SGP": "voor",
+      "BBB": "voor",
+      "D66": "voor",
+      "DENK": "voor",
+      "Volt": "voor",
+      "SP": "voor",
+      "VVD": "voor",
+      "CDA": "voor",
+      "JA21": "voor",
+      "FvD": "voor",
+      "PVV": "voor",
+      "Keijzer": "voor",
+      "Gr.Markuszower": "voor",
+      "CU": "voor",
+      "50PLUS": "voor",
+      "PRO": "voor",
+      "PvdD": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkfd160607a5",
@@ -138801,9 +138852,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27593&did=2026D63915",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Keijzer": "tegen",
+      "Volt": "voor",
+      "Gr.Markuszower": "voor",
+      "50PLUS": "voor",
+      "SGP": "voor",
+      "JA21": "voor",
+      "SP": "tegen",
+      "PRO": "voor",
+      "PVV": "voor",
+      "FvD": "tegen",
+      "VVD": "voor",
+      "D66": "voor",
+      "BBB": "voor",
+      "PvdD": "tegen",
+      "DENK": "tegen",
+      "CU": "voor",
+      "CDA": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk5244ba4dc0",
@@ -138816,9 +138884,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27706&did=2026D64210",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "DENK": "voor",
+      "CU": "voor",
+      "PvdD": "voor",
+      "SP": "voor",
+      "Gr.Markuszower": "voor",
+      "CDA": "voor",
+      "D66": "voor",
+      "BBB": "voor",
+      "Keijzer": "voor",
+      "SGP": "voor",
+      "FvD": "voor",
+      "PVV": "tegen",
+      "Volt": "voor",
+      "JA21": "voor",
+      "50PLUS": "voor",
+      "PRO": "voor",
+      "VVD": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk9dd6d3db77",
@@ -138845,9 +138930,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27708&did=2026D64212",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PvdD": "tegen",
+      "SGP": "voor",
+      "SP": "voor",
+      "Keijzer": "voor",
+      "FvD": "voor",
+      "PVV": "voor",
+      "CDA": "voor",
+      "50PLUS": "voor",
+      "VVD": "voor",
+      "Gr.Markuszower": "voor",
+      "DENK": "voor",
+      "Volt": "voor",
+      "BBB": "voor",
+      "PRO": "tegen",
+      "CU": "voor",
+      "D66": "voor",
+      "JA21": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk71352e8009",
@@ -138860,9 +138962,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27707&did=2026D64211",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "D66": "voor",
+      "Keijzer": "voor",
+      "FvD": "voor",
+      "CU": "voor",
+      "VVD": "voor",
+      "DENK": "voor",
+      "SGP": "voor",
+      "Gr.Markuszower": "voor",
+      "Volt": "tegen",
+      "PRO": "tegen",
+      "50PLUS": "voor",
+      "SP": "tegen",
+      "CDA": "voor",
+      "BBB": "voor",
+      "JA21": "voor",
+      "PVV": "voor",
+      "PvdD": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk26abbf6eb4",
@@ -138875,9 +138994,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27702&did=2026D64202",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Keijzer": "voor",
+      "SP": "voor",
+      "VVD": "voor",
+      "PvdD": "tegen",
+      "BBB": "voor",
+      "PRO": "tegen",
+      "Gr.Markuszower": "voor",
+      "FvD": "voor",
+      "CDA": "voor",
+      "SGP": "voor",
+      "JA21": "voor",
+      "Volt": "voor",
+      "50PLUS": "voor",
+      "PVV": "voor",
+      "DENK": "voor",
+      "CU": "voor",
+      "D66": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk460eaa7f55",
@@ -138890,9 +139026,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27704&did=2026D64205",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PvdD": "voor",
+      "Gr.Markuszower": "voor",
+      "SP": "voor",
+      "PRO": "voor",
+      "DENK": "voor",
+      "D66": "voor",
+      "SGP": "voor",
+      "Keijzer": "voor",
+      "Volt": "voor",
+      "BBB": "voor",
+      "JA21": "voor",
+      "CU": "voor",
+      "CDA": "voor",
+      "VVD": "voor",
+      "PVV": "voor",
+      "50PLUS": "voor",
+      "FvD": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk1dd368e4ad",
@@ -138905,9 +139058,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27700&did=2026D64197",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "SP": "voor",
+      "Keijzer": "voor",
+      "PvdD": "tegen",
+      "BBB": "voor",
+      "DENK": "voor",
+      "JA21": "voor",
+      "VVD": "voor",
+      "CDA": "voor",
+      "Volt": "voor",
+      "Gr.Markuszower": "voor",
+      "PVV": "voor",
+      "CU": "voor",
+      "SGP": "voor",
+      "D66": "voor",
+      "PRO": "voor",
+      "FvD": "voor",
+      "50PLUS": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk3415e6495c",
@@ -138920,9 +139090,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27701&did=2026D64201",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "BBB": "voor",
+      "PvdD": "voor",
+      "DENK": "voor",
+      "PRO": "voor",
+      "Volt": "voor",
+      "SP": "voor",
+      "CDA": "voor",
+      "Gr.Markuszower": "tegen",
+      "JA21": "voor",
+      "SGP": "voor",
+      "Keijzer": "tegen",
+      "D66": "voor",
+      "FvD": "tegen",
+      "VVD": "voor",
+      "CU": "voor",
+      "PVV": "tegen",
+      "50PLUS": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkf00f221273",
@@ -138935,9 +139122,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27698&did=2026D64194",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "SGP": "voor",
+      "Volt": "voor",
+      "Keijzer": "voor",
+      "JA21": "voor",
+      "Gr.Markuszower": "voor",
+      "D66": "voor",
+      "SP": "voor",
+      "PvdD": "voor",
+      "CU": "voor",
+      "DENK": "voor",
+      "CDA": "voor",
+      "FvD": "voor",
+      "PVV": "voor",
+      "BBB": "voor",
+      "50PLUS": "voor",
+      "PRO": "voor",
+      "VVD": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk1fa58550ed",
@@ -138950,9 +139154,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27697&did=2026D64193",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Gr.Markuszower": "voor",
+      "PRO": "tegen",
+      "Keijzer": "voor",
+      "VVD": "tegen",
+      "JA21": "voor",
+      "SGP": "voor",
+      "PvdD": "tegen",
+      "DENK": "voor",
+      "50PLUS": "tegen",
+      "FvD": "voor",
+      "BBB": "voor",
+      "PVV": "voor",
+      "Volt": "tegen",
+      "SP": "voor",
+      "CU": "voor",
+      "CDA": "tegen",
+      "D66": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk1a7ca79bcd",
@@ -138965,9 +139186,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27591&did=2026D63909",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "SP": "tegen",
+      "DENK": "tegen",
+      "FvD": "voor",
+      "SGP": "voor",
+      "JA21": "voor",
+      "Keijzer": "voor",
+      "BBB": "voor",
+      "50PLUS": "voor",
+      "Gr.Markuszower": "voor",
+      "D66": "tegen",
+      "Volt": "tegen",
+      "CU": "tegen",
+      "CDA": "tegen",
+      "VVD": "tegen",
+      "PRO": "tegen",
+      "PvdD": "tegen",
+      "PVV": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk49f186cafc",
@@ -138980,9 +139218,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27587&did=2026D63903",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PVV": "tegen",
+      "VVD": "voor",
+      "PvdD": "voor",
+      "CU": "voor",
+      "CDA": "voor",
+      "D66": "voor",
+      "DENK": "voor",
+      "FvD": "voor",
+      "SGP": "voor",
+      "50PLUS": "voor",
+      "Gr.Markuszower": "tegen",
+      "Keijzer": "tegen",
+      "Volt": "voor",
+      "PRO": "voor",
+      "BBB": "voor",
+      "SP": "voor",
+      "JA21": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk809152df8e",
@@ -138995,9 +139250,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27590&did=2026D63908",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "CU": "tegen",
+      "PVV": "voor",
+      "JA21": "voor",
+      "VVD": "tegen",
+      "Gr.Markuszower": "voor",
+      "Volt": "tegen",
+      "50PLUS": "tegen",
+      "PvdD": "tegen",
+      "DENK": "tegen",
+      "BBB": "voor",
+      "FvD": "tegen",
+      "SP": "tegen",
+      "Keijzer": "voor",
+      "CDA": "tegen",
+      "PRO": "tegen",
+      "D66": "tegen",
+      "SGP": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk281e649fd2",
@@ -139010,9 +139282,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27696&did=2026D64191",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "VVD": "voor",
+      "JA21": "voor",
+      "Keijzer": "voor",
+      "PvdD": "voor",
+      "SP": "voor",
+      "CU": "voor",
+      "Gr.Markuszower": "voor",
+      "FvD": "voor",
+      "D66": "voor",
+      "50PLUS": "voor",
+      "Volt": "voor",
+      "CDA": "voor",
+      "PVV": "voor",
+      "BBB": "voor",
+      "SGP": "voor",
+      "PRO": "voor",
+      "DENK": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkad2c72fe58",
@@ -139025,9 +139314,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27693&did=2026D64186",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "50PLUS": "voor",
+      "SP": "voor",
+      "Volt": "voor",
+      "BBB": "voor",
+      "Gr.Markuszower": "voor",
+      "Keijzer": "voor",
+      "DENK": "voor",
+      "CDA": "voor",
+      "VVD": "voor",
+      "PRO": "voor",
+      "FvD": "voor",
+      "JA21": "voor",
+      "PvdD": "voor",
+      "SGP": "voor",
+      "D66": "voor",
+      "CU": "voor",
+      "PVV": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkb3a15a937f",
@@ -139040,9 +139346,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27695&did=2026D64190",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "DENK": "voor",
+      "CDA": "voor",
+      "JA21": "voor",
+      "CU": "voor",
+      "Keijzer": "voor",
+      "SP": "voor",
+      "SGP": "tegen",
+      "BBB": "voor",
+      "D66": "voor",
+      "FvD": "voor",
+      "PvdD": "voor",
+      "50PLUS": "voor",
+      "Gr.Markuszower": "voor",
+      "PRO": "voor",
+      "PVV": "tegen",
+      "Volt": "voor",
+      "VVD": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk08b0c21078",
@@ -139279,9 +139602,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28075&did=2026D65029",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Keijzer": "voor",
+      "D66": "voor",
+      "PvdD": "voor",
+      "DENK": "voor",
+      "PRO": "voor",
+      "CDA": "voor",
+      "FvD": "voor",
+      "SGP": "voor",
+      "50PLUS": "voor",
+      "Gr.Markuszower": "voor",
+      "VVD": "voor",
+      "BBB": "voor",
+      "Volt": "tegen",
+      "CU": "voor",
+      "JA21": "voor",
+      "SP": "voor",
+      "PVV": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk4097687ac1",
@@ -139308,9 +139648,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28074&did=2026D65028",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "CDA": "tegen",
+      "SGP": "tegen",
+      "50PLUS": "tegen",
+      "CU": "voor",
+      "FvD": "tegen",
+      "SP": "voor",
+      "BBB": "tegen",
+      "D66": "tegen",
+      "PVV": "tegen",
+      "Keijzer": "tegen",
+      "Gr.Markuszower": "tegen",
+      "PvdD": "voor",
+      "Volt": "voor",
+      "DENK": "voor",
+      "PRO": "voor",
+      "JA21": "tegen",
+      "VVD": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tka049407526",
@@ -139337,9 +139694,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28050&did=2026D64982",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PVV": "voor",
+      "VVD": "tegen",
+      "FvD": "tegen",
+      "CDA": "tegen",
+      "CU": "voor",
+      "PRO": "voor",
+      "Keijzer": "voor",
+      "BBB": "tegen",
+      "50PLUS": "voor",
+      "SGP": "tegen",
+      "DENK": "voor",
+      "Volt": "voor",
+      "D66": "tegen",
+      "JA21": "tegen",
+      "SP": "voor",
+      "PvdD": "voor",
+      "Gr.Markuszower": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk1f021bd6d0",
@@ -139352,9 +139726,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28049&did=2026D64981",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "CDA": "tegen",
+      "JA21": "tegen",
+      "Gr.Markuszower": "voor",
+      "50PLUS": "voor",
+      "VVD": "tegen",
+      "SP": "voor",
+      "DENK": "voor",
+      "PvdD": "voor",
+      "SGP": "tegen",
+      "PRO": "voor",
+      "D66": "voor",
+      "CU": "voor",
+      "Keijzer": "tegen",
+      "FvD": "tegen",
+      "Volt": "voor",
+      "PVV": "voor",
+      "BBB": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkf6a33379aa",
@@ -139367,9 +139758,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28048&did=2026D64980",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "JA21": "voor",
+      "PRO": "voor",
+      "CU": "voor",
+      "Gr.Markuszower": "voor",
+      "50PLUS": "voor",
+      "CDA": "voor",
+      "SP": "voor",
+      "PVV": "voor",
+      "FvD": "tegen",
+      "Volt": "voor",
+      "VVD": "voor",
+      "DENK": "voor",
+      "BBB": "voor",
+      "PvdD": "voor",
+      "D66": "voor",
+      "SGP": "voor",
+      "Keijzer": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tka0fa1fbcf2",
@@ -139382,9 +139790,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28042&did=2026D64968",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PvdD": "tegen",
+      "CU": "tegen",
+      "DENK": "tegen",
+      "Volt": "tegen",
+      "Gr.Markuszower": "voor",
+      "FvD": "voor",
+      "PVV": "tegen",
+      "BBB": "tegen",
+      "Keijzer": "tegen",
+      "SP": "tegen",
+      "D66": "tegen",
+      "SGP": "tegen",
+      "VVD": "tegen",
+      "PRO": "tegen",
+      "JA21": "tegen",
+      "CDA": "tegen",
+      "50PLUS": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tkdd38fa2832",
@@ -139397,9 +139822,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28041&did=2026D64966",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "SGP": "voor",
+      "Volt": "tegen",
+      "DENK": "tegen",
+      "BBB": "tegen",
+      "SP": "voor",
+      "PRO": "tegen",
+      "CDA": "tegen",
+      "Keijzer": "voor",
+      "PvdD": "voor",
+      "JA21": "tegen",
+      "D66": "tegen",
+      "FvD": "voor",
+      "PVV": "voor",
+      "Gr.Markuszower": "voor",
+      "CU": "voor",
+      "VVD": "tegen",
+      "50PLUS": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk549dbcdb80",
@@ -139426,9 +139868,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28033&did=2026D64955",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "CDA": "tegen",
+      "CU": "voor",
+      "FvD": "voor",
+      "D66": "tegen",
+      "50PLUS": "voor",
+      "PVV": "voor",
+      "Volt": "voor",
+      "Gr.Markuszower": "tegen",
+      "PRO": "voor",
+      "Keijzer": "voor",
+      "BBB": "voor",
+      "SGP": "tegen",
+      "JA21": "tegen",
+      "VVD": "tegen",
+      "PvdD": "voor",
+      "DENK": "voor",
+      "SP": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk534167c342",
@@ -139441,9 +139900,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28039&did=2026D64963",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Keijzer": "voor",
+      "VVD": "tegen",
+      "SP": "voor",
+      "CU": "voor",
+      "DENK": "voor",
+      "PvdD": "voor",
+      "SGP": "voor",
+      "FvD": "voor",
+      "D66": "tegen",
+      "BBB": "voor",
+      "Volt": "tegen",
+      "JA21": "tegen",
+      "50PLUS": "voor",
+      "PVV": "voor",
+      "PRO": "tegen",
+      "CDA": "tegen",
+      "Gr.Markuszower": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk6b952812ab",
@@ -139456,9 +139932,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28038&did=2026D64962",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Volt": "voor",
+      "50PLUS": "voor",
+      "PvdD": "voor",
+      "FvD": "voor",
+      "CDA": "voor",
+      "CU": "voor",
+      "SGP": "voor",
+      "PRO": "voor",
+      "SP": "voor",
+      "PVV": "voor",
+      "Gr.Markuszower": "voor",
+      "VVD": "voor",
+      "D66": "voor",
+      "Keijzer": "voor",
+      "JA21": "voor",
+      "DENK": "voor",
+      "BBB": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tke826cb447f",
@@ -139471,9 +139964,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28037&did=2026D64961",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Keijzer": "voor",
+      "SGP": "voor",
+      "BBB": "voor",
+      "CDA": "voor",
+      "PVV": "voor",
+      "D66": "voor",
+      "SP": "voor",
+      "Volt": "voor",
+      "JA21": "voor",
+      "CU": "voor",
+      "FvD": "voor",
+      "PvdD": "voor",
+      "50PLUS": "voor",
+      "DENK": "voor",
+      "VVD": "voor",
+      "PRO": "voor",
+      "Gr.Markuszower": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk41f6b1cee3",
@@ -139500,9 +140010,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28035&did=2026D64958",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Gr.Markuszower": "voor",
+      "CDA": "voor",
+      "Keijzer": "voor",
+      "PRO": "voor",
+      "PvdD": "voor",
+      "FvD": "voor",
+      "D66": "voor",
+      "PVV": "voor",
+      "VVD": "voor",
+      "JA21": "voor",
+      "DENK": "voor",
+      "Volt": "voor",
+      "50PLUS": "voor",
+      "CU": "voor",
+      "BBB": "voor",
+      "SP": "voor",
+      "SGP": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk3867917b6d",
@@ -139515,9 +140042,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28032&did=2026D64954",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PVV": "voor",
+      "Keijzer": "voor",
+      "FvD": "tegen",
+      "Volt": "voor",
+      "DENK": "voor",
+      "CDA": "voor",
+      "JA21": "voor",
+      "PRO": "voor",
+      "50PLUS": "voor",
+      "VVD": "voor",
+      "PvdD": "voor",
+      "CU": "voor",
+      "Gr.Markuszower": "voor",
+      "BBB": "voor",
+      "SP": "voor",
+      "D66": "voor",
+      "SGP": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkd4b8ba06f7",
@@ -139530,9 +140074,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28031&did=2026D64953",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "BBB": "voor",
+      "Keijzer": "voor",
+      "50PLUS": "voor",
+      "DENK": "voor",
+      "SGP": "voor",
+      "D66": "voor",
+      "PRO": "voor",
+      "SP": "voor",
+      "Volt": "voor",
+      "Gr.Markuszower": "voor",
+      "CU": "voor",
+      "JA21": "voor",
+      "CDA": "voor",
+      "VVD": "voor",
+      "PvdD": "voor",
+      "PVV": "voor",
+      "FvD": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tkbe5ec16cd0",
@@ -139545,9 +140106,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27944&did=2026D64748",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Gr.Markuszower": "voor",
+      "PVV": "tegen",
+      "BBB": "voor",
+      "DENK": "voor",
+      "VVD": "tegen",
+      "Keijzer": "voor",
+      "SGP": "voor",
+      "FvD": "tegen",
+      "SP": "voor",
+      "CDA": "voor",
+      "JA21": "voor",
+      "D66": "voor",
+      "PvdD": "voor",
+      "50PLUS": "voor",
+      "PRO": "voor",
+      "Volt": "voor",
+      "CU": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkea2f3d6647",
@@ -139560,9 +140138,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27940&did=2026D64740",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Volt": "tegen",
+      "Gr.Markuszower": "voor",
+      "PRO": "tegen",
+      "CDA": "voor",
+      "DENK": "voor",
+      "FvD": "tegen",
+      "SGP": "voor",
+      "VVD": "voor",
+      "BBB": "voor",
+      "Keijzer": "voor",
+      "CU": "voor",
+      "PVV": "voor",
+      "D66": "voor",
+      "SP": "tegen",
+      "JA21": "voor",
+      "PvdD": "tegen",
+      "50PLUS": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tka73a57acd6",
@@ -139575,9 +140170,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27939&did=2026D64739",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "SP": "voor",
+      "PvdD": "voor",
+      "BBB": "voor",
+      "CU": "voor",
+      "FvD": "voor",
+      "PRO": "voor",
+      "Volt": "voor",
+      "Gr.Markuszower": "voor",
+      "SGP": "voor",
+      "PVV": "voor",
+      "50PLUS": "voor",
+      "VVD": "voor",
+      "JA21": "voor",
+      "Keijzer": "tegen",
+      "D66": "voor",
+      "CDA": "voor",
+      "DENK": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk5a0175ac7b",
@@ -139590,9 +140202,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27938&did=2026D64738",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PVV": "voor",
+      "PvdD": "voor",
+      "PRO": "voor",
+      "Gr.Markuszower": "voor",
+      "Keijzer": "voor",
+      "VVD": "voor",
+      "SGP": "voor",
+      "DENK": "voor",
+      "CDA": "voor",
+      "Volt": "voor",
+      "50PLUS": "voor",
+      "JA21": "voor",
+      "SP": "voor",
+      "FvD": "voor",
+      "D66": "voor",
+      "CU": "voor",
+      "BBB": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkffdd1e7eb5",
@@ -139605,9 +140234,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27937&did=2026D64737",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "D66": "voor",
+      "Volt": "voor",
+      "CDA": "voor",
+      "CU": "voor",
+      "BBB": "voor",
+      "PVV": "tegen",
+      "JA21": "voor",
+      "PvdD": "voor",
+      "VVD": "voor",
+      "SGP": "voor",
+      "SP": "voor",
+      "Gr.Markuszower": "voor",
+      "50PLUS": "voor",
+      "FvD": "tegen",
+      "Keijzer": "voor",
+      "PRO": "voor",
+      "DENK": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkfe7fd03f01",
@@ -139620,9 +140266,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27936&did=2026D64736",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "D66": "tegen",
+      "PvdD": "voor",
+      "CDA": "tegen",
+      "DENK": "voor",
+      "Volt": "voor",
+      "VVD": "tegen",
+      "PVV": "voor",
+      "Keijzer": "tegen",
+      "CU": "voor",
+      "PRO": "voor",
+      "JA21": "voor",
+      "BBB": "tegen",
+      "Gr.Markuszower": "tegen",
+      "50PLUS": "voor",
+      "SGP": "tegen",
+      "FvD": "tegen",
+      "SP": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk3d5e93bc59",
@@ -139635,9 +140298,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27934&did=2026D64734",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PRO": "voor",
+      "Keijzer": "voor",
+      "FvD": "tegen",
+      "CDA": "voor",
+      "50PLUS": "voor",
+      "Gr.Markuszower": "voor",
+      "SGP": "voor",
+      "SP": "voor",
+      "PVV": "tegen",
+      "Volt": "voor",
+      "D66": "voor",
+      "BBB": "voor",
+      "PvdD": "voor",
+      "DENK": "voor",
+      "JA21": "voor",
+      "VVD": "voor",
+      "CU": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk234086501a",
@@ -139650,9 +140330,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27933&did=2026D64733",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "CDA": "voor",
+      "PRO": "voor",
+      "Volt": "voor",
+      "SP": "voor",
+      "CU": "voor",
+      "PVV": "voor",
+      "VVD": "voor",
+      "DENK": "voor",
+      "Keijzer": "voor",
+      "BBB": "voor",
+      "D66": "voor",
+      "PvdD": "voor",
+      "SGP": "voor",
+      "FvD": "voor",
+      "JA21": "voor",
+      "50PLUS": "voor",
+      "Gr.Markuszower": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk15b9b12954",
@@ -139679,9 +140376,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27931&did=2026D64730",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "CU": "voor",
+      "SP": "voor",
+      "Keijzer": "voor",
+      "D66": "tegen",
+      "DENK": "voor",
+      "PvdD": "voor",
+      "FvD": "tegen",
+      "CDA": "tegen",
+      "50PLUS": "voor",
+      "BBB": "voor",
+      "Volt": "voor",
+      "PVV": "tegen",
+      "JA21": "voor",
+      "Gr.Markuszower": "tegen",
+      "PRO": "voor",
+      "VVD": "tegen",
+      "SGP": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk74a116d1a5",
@@ -139694,9 +140408,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z27929&did=2026D64728",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PRO": "voor",
+      "50PLUS": "voor",
+      "PVV": "tegen",
+      "PvdD": "voor",
+      "Keijzer": "tegen",
+      "FvD": "tegen",
+      "CU": "voor",
+      "VVD": "tegen",
+      "JA21": "voor",
+      "D66": "tegen",
+      "SGP": "voor",
+      "SP": "voor",
+      "CDA": "tegen",
+      "DENK": "voor",
+      "Gr.Markuszower": "tegen",
+      "BBB": "tegen",
+      "Volt": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk934b397ea4",
@@ -141429,9 +142160,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28199&did=2026D65281",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "CU": "voor",
+      "PvdD": "voor",
+      "D66": "tegen",
+      "Gr.Markuszower": "voor",
+      "DENK": "voor",
+      "Keijzer": "tegen",
+      "BBB": "tegen",
+      "PVV": "voor",
+      "PRO": "voor",
+      "Volt": "voor",
+      "JA21": "tegen",
+      "SP": "voor",
+      "SGP": "tegen",
+      "50PLUS": "voor",
+      "CDA": "tegen",
+      "VVD": "tegen",
+      "FvD": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk26793d4fb9",
@@ -141458,9 +142206,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28201&did=2026D65283",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "VVD": "tegen",
+      "PRO": "tegen",
+      "SP": "tegen",
+      "Gr.Markuszower": "voor",
+      "CU": "tegen",
+      "50PLUS": "tegen",
+      "PVV": "voor",
+      "SGP": "voor",
+      "BBB": "voor",
+      "D66": "tegen",
+      "FvD": "voor",
+      "DENK": "tegen",
+      "Volt": "tegen",
+      "CDA": "tegen",
+      "PvdD": "tegen",
+      "Keijzer": "voor",
+      "JA21": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk730bffe6aa",
@@ -141473,9 +142238,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28196&did=2026D65278",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Volt": "voor",
+      "CU": "voor",
+      "Keijzer": "voor",
+      "FvD": "voor",
+      "DENK": "voor",
+      "Gr.Markuszower": "voor",
+      "50PLUS": "voor",
+      "PRO": "voor",
+      "PvdD": "voor",
+      "JA21": "voor",
+      "CDA": "voor",
+      "SP": "voor",
+      "D66": "voor",
+      "PVV": "voor",
+      "VVD": "voor",
+      "BBB": "voor",
+      "SGP": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk684c2fade4",
@@ -141488,9 +142270,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28198&did=2026D65280",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Keijzer": "voor",
+      "SGP": "voor",
+      "VVD": "tegen",
+      "PVV": "tegen",
+      "CU": "voor",
+      "PvdD": "tegen",
+      "PRO": "tegen",
+      "BBB": "voor",
+      "CDA": "tegen",
+      "FvD": "tegen",
+      "JA21": "tegen",
+      "SP": "tegen",
+      "50PLUS": "voor",
+      "D66": "tegen",
+      "Volt": "tegen",
+      "Gr.Markuszower": "voor",
+      "DENK": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk59cd65d2e9",
@@ -141503,9 +142302,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28197&did=2026D65279",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Gr.Markuszower": "voor",
+      "BBB": "voor",
+      "JA21": "voor",
+      "D66": "voor",
+      "Keijzer": "voor",
+      "SP": "voor",
+      "Volt": "voor",
+      "SGP": "voor",
+      "PVV": "voor",
+      "PvdD": "voor",
+      "DENK": "tegen",
+      "VVD": "voor",
+      "FvD": "voor",
+      "PRO": "voor",
+      "CU": "voor",
+      "50PLUS": "voor",
+      "CDA": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tkecad59ea44",
@@ -141518,9 +142334,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28193&did=2026D65275",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "JA21": "tegen",
+      "CDA": "voor",
+      "DENK": "voor",
+      "50PLUS": "voor",
+      "D66": "voor",
+      "Gr.Markuszower": "tegen",
+      "SP": "voor",
+      "SGP": "tegen",
+      "VVD": "voor",
+      "PRO": "voor",
+      "FvD": "tegen",
+      "PVV": "tegen",
+      "Keijzer": "tegen",
+      "Volt": "voor",
+      "BBB": "tegen",
+      "PvdD": "voor",
+      "CU": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk0f62df5975",
@@ -141533,9 +142366,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28195&did=2026D65277",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "SGP": "voor",
+      "BBB": "voor",
+      "Keijzer": "voor",
+      "FvD": "tegen",
+      "PRO": "voor",
+      "DENK": "voor",
+      "CDA": "voor",
+      "50PLUS": "voor",
+      "PvdD": "voor",
+      "PVV": "tegen",
+      "Gr.Markuszower": "tegen",
+      "D66": "voor",
+      "JA21": "voor",
+      "CU": "voor",
+      "SP": "voor",
+      "VVD": "voor",
+      "Volt": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk0de000d2a6",
@@ -141548,9 +142398,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28192&did=2026D65274",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "DENK": "voor",
+      "SGP": "tegen",
+      "50PLUS": "voor",
+      "PvdD": "voor",
+      "SP": "voor",
+      "Gr.Markuszower": "tegen",
+      "PVV": "tegen",
+      "CU": "voor",
+      "D66": "voor",
+      "Keijzer": "tegen",
+      "Volt": "voor",
+      "BBB": "voor",
+      "VVD": "voor",
+      "PRO": "voor",
+      "JA21": "voor",
+      "CDA": "voor",
+      "FvD": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tkb1bde1b654",
@@ -141563,9 +142430,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28194&did=2026D65276",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "Gr.Markuszower": "tegen",
+      "PRO": "voor",
+      "PvdD": "voor",
+      "50PLUS": "tegen",
+      "CU": "tegen",
+      "D66": "voor",
+      "Volt": "voor",
+      "DENK": "voor",
+      "FvD": "tegen",
+      "BBB": "tegen",
+      "PVV": "tegen",
+      "CDA": "tegen",
+      "Keijzer": "tegen",
+      "JA21": "tegen",
+      "SP": "voor",
+      "SGP": "tegen",
+      "VVD": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk16895bb388",
@@ -142438,9 +143322,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28504&did=2026D66156",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "VVD": "tegen",
+      "DENK": "tegen",
+      "CU": "voor",
+      "Keijzer": "voor",
+      "PRO": "voor",
+      "SGP": "voor",
+      "PvdD": "tegen",
+      "Volt": "voor",
+      "PVV": "tegen",
+      "SP": "tegen",
+      "D66": "voor",
+      "BBB": "voor",
+      "CDA": "voor",
+      "50PLUS": "voor",
+      "JA21": "tegen",
+      "FvD": "tegen",
+      "Gr.Markuszower": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk7f756197a7",
@@ -142453,9 +143354,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28506&did=2026D66161",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "JA21": "tegen",
+      "DENK": "tegen",
+      "CU": "voor",
+      "CDA": "tegen",
+      "SGP": "tegen",
+      "PvdD": "voor",
+      "Gr.Markuszower": "tegen",
+      "50PLUS": "tegen",
+      "PVV": "voor",
+      "PRO": "voor",
+      "D66": "voor",
+      "Keijzer": "tegen",
+      "SP": "voor",
+      "FvD": "tegen",
+      "BBB": "voor",
+      "Volt": "voor",
+      "VVD": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tkc3f2f010d6",
@@ -142468,9 +143386,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28487&did=2026D66111",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "FvD": "tegen",
+      "D66": "voor",
+      "BBB": "tegen",
+      "DENK": "voor",
+      "Gr.Markuszower": "tegen",
+      "VVD": "tegen",
+      "50PLUS": "voor",
+      "PVV": "tegen",
+      "PRO": "voor",
+      "Volt": "voor",
+      "CU": "voor",
+      "Keijzer": "tegen",
+      "SP": "voor",
+      "PvdD": "voor",
+      "CDA": "voor",
+      "SGP": "voor",
+      "JA21": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tkd6bc4d72e2",
@@ -142483,9 +143418,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28482&did=2026D66099",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PvdD": "voor",
+      "Gr.Markuszower": "tegen",
+      "SP": "voor",
+      "PVV": "voor",
+      "50PLUS": "voor",
+      "Volt": "voor",
+      "Keijzer": "tegen",
+      "CU": "voor",
+      "D66": "tegen",
+      "FvD": "voor",
+      "PRO": "voor",
+      "VVD": "tegen",
+      "DENK": "voor",
+      "BBB": "tegen",
+      "SGP": "tegen",
+      "JA21": "tegen",
+      "CDA": "tegen"
+    },
+    "archief": false
   },
   {
     "id": "tk44664dae00",
@@ -142820,9 +143772,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28575&did=2026D66351",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "CDA": "tegen",
+      "D66": "voor",
+      "JA21": "voor",
+      "50PLUS": "voor",
+      "DENK": "voor",
+      "SP": "voor",
+      "Volt": "voor",
+      "VVD": "tegen",
+      "PVV": "voor",
+      "BBB": "voor",
+      "CU": "voor",
+      "FvD": "tegen",
+      "Gr.Markuszower": "tegen",
+      "SGP": "tegen",
+      "PvdD": "voor",
+      "PRO": "voor",
+      "Keijzer": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk403645395f",
@@ -142835,9 +143804,26 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28567&did=2026D66336",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "VVD": "tegen",
+      "Volt": "voor",
+      "CU": "voor",
+      "DENK": "voor",
+      "BBB": "tegen",
+      "50PLUS": "tegen",
+      "Keijzer": "tegen",
+      "Gr.Markuszower": "tegen",
+      "PVV": "tegen",
+      "FvD": "tegen",
+      "D66": "voor",
+      "PRO": "voor",
+      "SP": "voor",
+      "CDA": "voor",
+      "JA21": "tegen",
+      "SGP": "tegen",
+      "PvdD": "voor"
+    },
+    "archief": false
   },
   {
     "id": "tk3318458709",
@@ -142850,8 +143836,25 @@
     "vergadering": "",
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28562&did=2026D66327",
     "toelichting": "",
-    "stemmen": {},
-    "archief": false,
-    "stemmen_na": true
+    "stemmen": {
+      "PvdD": "tegen",
+      "CDA": "voor",
+      "PVV": "voor",
+      "Volt": "tegen",
+      "SP": "voor",
+      "VVD": "voor",
+      "SGP": "voor",
+      "Gr.Markuszower": "voor",
+      "DENK": "voor",
+      "FvD": "voor",
+      "BBB": "voor",
+      "D66": "tegen",
+      "50PLUS": "voor",
+      "CU": "voor",
+      "JA21": "voor",
+      "PRO": "voor",
+      "Keijzer": "voor"
+    },
+    "archief": false
   }
 ]
