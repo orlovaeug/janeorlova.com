@@ -1,5 +1,68 @@
 [
   {
+    "id": "g8712f674fd16",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "icon": "📰",
+    "title": "Bart Nijman: kabinet-Jetten jaagt met dwangwet stemmers naar rechtse partijen",
+    "date": "2026-12-20",
+    "sent": "u",
+    "link": "https://www.telegraaf.nl/opinie/bart-nijman-kabinet-jetten-jaagt-met-dwangwet-stemmers-naar-rechtse-partijen/166507201.html",
+    "lr": "right"
+  },
+  {
+    "id": "g073336b6da39",
+    "type": "nl",
+    "src": "Omroep West",
+    "title": "Rob Jetten moet kinderkamer in orde maken tijdens kerstvakantie: 'Hebben werk te verzetten' - Omroep West",
+    "date": "2026-12-20",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNejM2QUF2YzZ6aUZlcGNKNm55U1NiQ215S0VQc250dDBVcnQycWc4dzRNa0tEcGJEOEtTdFBxTW1sckh2c1p2dUljOVBQRmh6Sk9nSVpaNzhsTW5LT1NaOWRDM2FkbDBvcF9Lc3dIYVFjdm9kMEtrYXVuVU9HdmlmLW5VZDZMT2xhQTlRWG52bHNoenZhSDM1V280LVNEdTF4enQtMFJITnl6UHBlTHFMYXZ0LV9SRnliVnI5cHQyNGxOekpfZkRWeUxScw?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g30467b9e5893",
+    "type": "nl",
+    "src": "Omroep West",
+    "title": "Rob Jetten gaat in kerstvakantie klussen aan kinderkamer: 'Hebben nog werk te verzetten' - Omroep West",
+    "date": "2026-12-20",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFJfbC1BWWlUNjNRaWw4aVpoTm5KeEtCN1BKR1N5VHR1eWp6VHJXaXFDTXl0UFdiOC04dFdiUnQ0aHdhOWlhTFFPY1B3Q0VaNVhYdUI1NTBoM3dMWUpGZ0lDMU81U0dfRC1hbDQ0dVNuWEhvZDNISVFPbjVZYTFRVlN3Rm52bDZHWkxuVXBtUFFwSTVRVGRzd09WMXF5Zmk4LXpYaFRYMl9qOGUwZjlrTmM3VGVyQXNkQ08yOHRvak5xaE9CNm1B?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "ga30cc0a93c1c",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Bart Nijman: kabinet-Jetten jaagt met dwangwet stemmers naar rechtse partijen - De Telegraaf",
+    "date": "2026-12-20",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZDF4YXZoS3RTQ2NWWllMZldDVzd3UHZrYUl0MXljTFFOZDhEMTdrUEw4dmVtVXprU05qWFpaUGo2ZFh5QXZfYWg5a2Qxa0JJZnpaTjdBNjVES3JmYWVPbTZpVmZoY0tENllWZFhRMGlGZWl0a3hlb3kxSHJsVTJ4bmw1SEdmU0RCZ1VWWHltaEtLMjVKRFAyNVh5YUJ1UGlqQy1BWnFqbXlPWW9xSkdHb01JUUNUa3hGeV83c3NzV1k?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
+    "id": "g3e2e63e2161a",
+    "type": "intl",
+    "src": "De Dagelijkse Standaard",
+    "title": "Brussel en kabinet-Jetten (D66) jagen digitale ID-wallet zonder light-versie naar bank en rijbewijs - De Dagelijkse Standaard",
+    "date": "2026-12-20",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOMzJ6TXcxejZUdHVSdGVjMERoYXdzQWxpY3pBejVIMHNudFg1RlZUdFU4N1E4cjBqbk1meEkzUDlGMjlLY2RqSTR1WjNVcmdIbFd1QTZQYjN0dm5SM3RhSGdzMlFRTFZEWXJWYk82aGM0Z3p2UFJuSll1V3JhLUZJNHBfVEQ1S290RVVnLUVaMHprODZ1Rlh6ZG8tQXNJYU9xNW1VUE5GU0tuTkRkbnkyZHExNTVjX1NsQXZTR19B?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
+    "id": "ga9f7edac4996",
+    "type": "nl",
+    "src": "De Telegraaf",
+    "title": "Kabinet krijgt volle laag na vertrek Boskalis: 40% van internationale bedrijven overweegt vlucht uit Nederland - De Telegraaf",
+    "date": "2026-12-20",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQUE0zTWFFSXFwNmZCMUlXcDk0Y1JUQkJFVzhkV2lMQmFSV2hOQlRFQ2p1MjBJdW1BMkVRcFNkaE5WMjlWdV84aHRxckVmSV9RN1hFdHZXX293bnVHNEptZlh1VlJmalRiMnNCWGNna1RTMnhKN2xuYUlPNjR0Q2JjbnJmRUhFZmNndF85TkxtQ19RWGplSHQ4bVUzV2ZWX0lSVlBCd0pYMTRaMmktaFZaaEtHRC1reHpSTDVBbGVrYUNOcjFQaGRxdnBaVGk5RU1rM3M1dVBfaUFCcEo2SmZvUTI3ejdDcDhicE9zTWN4bnc?oc=5",
+    "icon": "📰",
+    "lr": "right"
+  },
+  {
     "id": "g57044336332e",
     "type": "nl",
     "src": "bnnvara",
@@ -60,6 +123,37 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMjgyTWduaGhsMDgybzFXeFp2dUFPSVJHdUJ0NWxqTDNmRUxycTNYMUJQajhkdUZJY3pGNWlEdUNwNy1BU2trOHh3NWFMYmlUYnNMVkhaNDhkVUdYcTFISUR4bU55UC1XM1RuVzVQbkZIdGdTcFFtUWRBNnpfYWI0RHJGNTlEeUw3UTh2ZHhyNi1pUUVNUl9IbVZrMklIdnkzNEpXWGpYTjIwWTFiWXc?oc=5",
     "flag": "🌍"
+  },
+  {
+    "id": "gfcf4069c2ffe",
+    "type": "intl",
+    "src": "De Dagelijkse Standaard",
+    "title": "Totale afgang: D66 van Jetten stort van 26 naar 12 zetels - De Dagelijkse Standaard",
+    "date": "2026-12-19",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcHlBSmN1NmIzS2xXWmlmRGNJVlJYNV9YRTBSaGtjck05aHNiZmpiNlM1MWFjUzFHMVlpelZJSEFiLUtldFNjTXZXN3p1cnI4VzZXd2pWdDFnZG1VakM3cFNnNy1tNjIzWWg3RURCVTFFMGdOd3BXTm5OdS04YkRYNnNWRFUxdmpBTGpHcHowQkw2RFhSMkxQdEJ2X0F5Ri16RXZZaE8xYUQ?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
+    "id": "g9817104d3ba1",
+    "type": "nl",
+    "src": "NU",
+    "title": "Kabinet en lokale besturen betreuren vertrek Boskalis: 'Verontrustend signaal' - NU",
+    "date": "2026-12-19",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOb0RFZFUzWWl1RThpcDdfY1paWGJBUGFWcjJOTzBHU0RlNF91cklXWnhWYXFpaUtvbmFpNy10cUw2TTVUNjJHc2c1NHIxQWNpcEtaWWxFVXh1UEp3YWVuOHVhWjdHVVJmbmdYckxWTTdfNWxZa2FDOFdlMS1teVNkNmktUHNkcVBLNExTRkZ1MXpOU0tuMzlTaTFET1JyOEZTbWg3NldEZGtvWjJjbGZfcjJ6RXowQQ?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g9acc12a8b8c6",
+    "type": "nl",
+    "src": "bnr.nl",
+    "title": "Minderheidskabinet-Jetten zocht een jaar lang naar meerderheden: ‘Onvoldoende nagedacht’ - bnr.nl",
+    "date": "2026-12-19",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOdGM3cFB5QzRBT3p1TEZ1dmxwczhsY19ORDBBQlc5dEJLQlN5Yy1tcVd2bVpTcTZhelJBeFhQYW5zMGNlWUxoVDdvVDhKdWI2ZDA1aDhTWHNKb3hJVkhUUWpzNHBCTjBLM0dKVC0xNmw2RUpCWUNZeE14bmtOR2tQYkZxdl96ZkYzYjBBRzJFV0FsUnB2aWhwQ3R5QmxtU2FSeEc5alZQal9xbE9UME1IcHFHMWdvel9Pb3dMeTB1SGNvWm0zaVNWeklUTVRuMFNRWEE?oc=5",
+    "icon": "📰",
+    "lr": "right"
   },
   {
     "id": "g42dfaddcb9ca",
@@ -335,6 +429,26 @@
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNnl3UzFaM0FhT3R5Z1NTMWdoTDhGS1VoT3FoZHZKbFh0VFVUTG9MTkZaekRvanZNUmJIeUdIX19DNnN6RFBBaVQ3eWF6a3BsQXI5TktWaGViWk53UTMzM1VDbTlwbUp1aVFvekR5RkxhY2dBRlByeTRKN0NlcktNeXFBTGlGRkxjbVZyXzcxQ013ME95eVhSVkRaWmpoR0hpZjViUURBbUY2bVBQSG9GZnl3dzVrS0s3aG9CSlN5VllnQVdWOHJoY0FKZzI3UW9lQmU00gHuAUFVX3lxTE5ZZGFhaE56SU1KbzFfMkU3MEwxd05TUWwtaHpVMnVHZ0g2a0lUNlhna1pJblZrMUQ5Sm1iMXhpTWVNNm9aRDlmcDVHaWctUE41SThWaTlsQnBWYXktX3VBQWNfQXk3TmFPRHlWTjhLeE1PRHZKb0Qyc2x6dDJJNmk1RXM4OXU5WTBwLU16UTgxMWVxWTVSdDVuUms3RU45Y28tWHZHX0lzSUpCZm1zT2RFTUFZb3BGa0dJUV9kTWRIbVhNQnY2Y3E4SHZMVVNBbGxOelM2SGY2Vjl0anBRYTFFRnZtMUlmVE1mZFp6d1E?oc=5",
     "flag": "🌍"
+  },
+  {
+    "id": "g511953c1f8ed",
+    "type": "nl",
+    "src": "Newsbit",
+    "title": "Boskalis vertrekt uit Nederland: premier Jetten spreekt van wake-upcall - Newsbit",
+    "date": "2026-12-18",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSGFFOFZWbldQallCYWR5VUZEYktyUzdwVWJYVkJMRkdyR2N4UkppN2JTbVdLYUhPYzhWQ1dMaGp5VFdOaWpfclVSOEtwdUg4Q09sUUw0YUQ5U2VUenZuLUpUNEhFZXl1ZElzcmZEYWdFS21Zb00zOFVoLVowZXhNN1NMUE8yYm5FODhFX1d5eEx0RUN4?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g99897623a2e4",
+    "type": "nl",
+    "src": "pzc.nl",
+    "title": "Een jaar van crisisberaad voor het kabinet-Jetten, maar ook van deze doorbraken - pzc.nl",
+    "date": "2026-12-18",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTDY3NzYyZVE1M1VobDJvUGlFZy13RmdSN2dXWnFGTW5nWmRlMWNuMlFIdUhlVHhmM0U3ZmtfYmYtWU5BUlltRE91ZV9rNTNlM0luMXVtRjBuajQ4Nl8zeVFoN0FldzJFelBjTmhPdGtMNXhsQXV2Q0xMSEdxeWx5Nl9kZlJqMjZ6T1JJOFV3MUxhcjVrLXBvV0VucEFrU1lBTDZqXy1POWktYkRURU00UFliSXp1aGM?oc=5",
+    "icon": "📰"
   },
   {
     "id": "g0f897b3d6794",
@@ -1366,6 +1480,16 @@
     "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYjdvejlJQUthVVZMTDktaEJXMHVtZkgtMGhPV21XbWo1UUpfOHhYb3prUEFvTFhuVm56R1c4eXNlSFFtbjFsXzlvT28tSXkzdEp0clhhZk5kb3ExY29jQzE1UlNtOXBEUVMxRHkybzYwS0VpaTctS1k0SU5aRnlFb3V2MG40UV91TVppaGZwTnhxUnpyRFdLYXIzY2ZvZy1sLUhpa0lWS3ZidmlNSkxyQTg2VEE3TXp0OFRtRXNVYmdncHY3RHd5Y3l2Zw?oc=5",
     "icon": "📰",
     "lr": "right"
+  },
+  {
+    "id": "gec2c19e25833",
+    "type": "intl",
+    "src": "Укрінформ - актуальні новини України та світу",
+    "title": "Прем’єр Нідерландів висловив Трампу занепокоєння щодо посилення обмежень США на експорт обладнання до Китаю - Укрінформ - актуальні новини України та світу",
+    "date": "2026-12-15",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUjNLZExwdHFXSWg1RG43dFo1Y0h5WDBOaXFfTlhTWDJ6NWdDYl9nbFFCb2JLVW02eW5oQ3JuV1k2ZktMNy0tVEVYMEhHbWFySVk3WTJfTkFMOTZiOVhnM3RSd3JlZlNjTUFYZ1pTak8xbDE2SG0tTVktbzNpaEphMlpkSm4xc2xDeGw3YTh1dkdkZVFXeHVZWkVxSm51SEJhVDlUQWtSZU5JX0JLaFpyLW9tdjMwNl9UX2tEZ2tVZTdvNklaVG5XV3ZtS2dQRXdiLV80STRmaEJBSFNTUm9rVGpQLVdhR0VqSnBfR9IB8gFBVV95cUxQUnBFT3ZkN1dUZjhNUjEtNEpZcGw2TmhhN0Q5V2tKRkxiLXlTVXR3ZGJ3RUZjWkM0WDkyaXJ2Ynh5RmpXV3NQYkdFZS12YWVONXJsa01GUGRvcmZSeWN1Z2N5UGV4WHQtSzl6ejd5U3Rsdmd6bXB6czhRVUlXd0VDdUVHbU5sUkU3Rl9HUl94Q3BpdGlfeElPbjdLVFZfOGhaVmFfUk9tak9mVHplN0VTMjVlWWctOGpLdkxJYW53Vjd3WG43WUZOa1ZfbHdFTDdRZVYzSDc3MmRTY1NrVmo1UFFIUTBKeGswYy1oS1AxYlZyZw?oc=5",
+    "flag": "🌍"
   },
   {
     "id": "gfef712607e58",
@@ -9325,6 +9449,16 @@
     "flag": "🌍"
   },
   {
+    "id": "gb7c9294d5e29",
+    "type": "intl",
+    "src": "Frankfurter Rundschau",
+    "title": "Niederländische Regierung droht am Streit über Reichensteuer zu zerbrechen - Frankfurter Rundschau",
+    "date": "2026-11-13",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZVB2TFV3bWpTaVJDUEVxVzEyeXFmWk81NjY1RllrenZLbXBVcEsyUlF6WE10NEp3MFVpTWhPY3BSRFotVHlocXBJb2I2OXQ4ZVJWaEl6dkVXdEJrUjV0ZjlHcE9BYThDRlJkeFVpeGQ1bmluMlpFbGN3b0ZCbEdfeHdROTRYNDJ4YzRCcEQ3YjJ2aGMwMmRzOFdXYVg0VmRYdkZYVTNMUExhdw?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
     "id": "gad56a21ce3be",
     "type": "nl",
     "src": "AD",
@@ -10227,6 +10361,16 @@
     "date": "2026-11-12",
     "sent": "p",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ3o3bEJQdHhZMTdVSEFRbWQxenFOU0dxRzFHUzRDX0dOa1EtOWcxRFhZbHBKMnlPM2M0RjVYRlRlUWM5ZF9mcWVkRG1rM1FoYjcySzRtdlduZ0QtakVGQXpMUHhYanBtWUxPU3VNOVBHM1h6UFpPX1ZwbDN5M0lDX252MlJoUGViaS04eV90OWV6T0lqSmZGYWRUSk5rZnl2U2VfNjViTUVrVmZ0TXJyQzhR?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "gd0f8ae108642",
+    "type": "intl",
+    "src": "kare11.com",
+    "title": "Dutch coalition near collapse as 1 party is upset over tax deal with opposition - kare11.com",
+    "date": "2026-11-12",
+    "sent": "n",
+    "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdnoxaWhoQ0hyMmludklFcWJwQVd0RUhUT3Zpc0s5OWNmakdNRXFjajNQYy1Ndi1XT2d2UUFRUUFIWHNtLXAzZ2lpdmFpS2g0UER4N2ljYkZIall3bGttbGJiaUpyeW1NTDhVX2VhaEpMTmZyTkVpNVNIc1lMVW5uNjhyUGI3WS13aTNBN1pNVXVKNHVuMzROS2RGMzRTazFCZHAzbURHaDlsOG96S3k5bUZETVZBcG00aFRnZWpCNDk0ejZzYjJvV19SZjhFUjBTNDU3eEN2Wl8yVlVkbTB2N2tCWjliMGVxUGlXLUx5WUdEOTVyNjV6RC02YUFISzc0eDdXSld3UXdxRHc?oc=5",
     "flag": "🌍"
   },
   {
