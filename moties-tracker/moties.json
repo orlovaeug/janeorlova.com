@@ -144714,7 +144714,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28992&did=2026D67483",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk1a89d3d9d7",
@@ -144792,7 +144792,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28978&did=2026D67461",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tk2d64c3a67a",
@@ -144934,7 +144934,7 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z28965&did=2026D67445",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   },
   {
     "id": "tkf2fec9ba00",
@@ -146921,6 +146921,6 @@
     "tk_url": "https://www.tweedekamer.nl/kamerstukken/moties/detail?id=2026Z29083&did=2026D67852",
     "toelichting": "",
     "stemmen": {},
-    "archief": false
+    "archief": true
   }
 ]
