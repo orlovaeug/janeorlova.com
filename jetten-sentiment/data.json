@@ -1,5 +1,35 @@
 [
   {
+    "id": "g86020514fb9e",
+    "type": "intl",
+    "src": "De Dagelijkse Standaard",
+    "title": "Jetten (D66) velt zijn oordeel vóór de Finnen klaar zijn - De Dagelijkse Standaard",
+    "date": "2026-12-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTVN2UzRvbk5BLVhPeW1jY0hreW9yTGtOU2s0QUZGajFNMGxPcDMwZWN6Q3JCVFdqdHA1SGxBM2FHUUlzMHVOYVFLSl96RlZIMmpOQXZTY0pEczdsY1BrMkhMMWxtSEFGM3pNbkdnLTMxWXBRM3VWMFRxbUhoX254ZlFYdnFjdnBTenBSNzZXQ0YxNE1VaXJGODZWMEs0cllKQmtaNnVOYmpzemk5aGFoQWczbHZEaGNVOXlqOA?oc=5",
+    "flag": "🇩🇪"
+  },
+  {
+    "id": "g24aa56f1a271",
+    "type": "nl",
+    "src": "Headliner.nl",
+    "title": "Na maart 2027: welke plannen van het kabinet-Jetten lopen mogelijk vast in de Eerste Kamer? - Headliner.nl",
+    "date": "2026-12-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQeW5jWlNqU0U5ZWFQZWxQZi1pdmM5U09IMEFRdllXV1llM1FHYVJQdXNvYS01YWZLMWxEeFkyZnBVdEZvMXI0dVNmaUNETlVPSi1NdVBGRmtjSEtVaUloTXhPNzdtU0E4aFI1RVlwUThjaHhmM3ZrNThDRDZROUpHRjl6dk1OUUU3Yml0WDljWGhCZzBmb2IyNlVETTl2dmhHLTVKUXF1Q0I4TmRuZ3M1Wng0ekUwalJVS2I1WVBBMkNPelViV29TRG9fcVY1UTlGdFYw?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g1f6cf72d0ca5",
+    "type": "nl",
+    "src": "NieuwRechts",
+    "title": "Na maart 2027: welke plannen van het kabinet-Jetten lopen mogelijk vast in de Eerste Kamer? - NieuwRechts",
+    "date": "2026-12-26",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORzV3Z1BaMmxTcTVCRUp4NWtoTWl5b3JxSE1LekdSQ0VGRnJuVzJpbGQyMVRJQzRyT0U0ZWRuc2JHV0xJcW5xd0VZd1ZDeXBkNFZLSG9NWnFfRzRTbnN2ZzZ1VTVvVF9xR3lSdWdJVFRSTDRYVWkzYUk4VllFaWFrQnFZQ3pfdXc?oc=5",
+    "icon": "📰"
+  },
+  {
     "id": "g39400151dff2",
     "type": "nl",
     "src": "AD",
@@ -152,6 +182,16 @@
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTEhpYWNreW1kNU5Xa0pZNmFETDdDaDJGdS15NGVtbVFMemJUVUF3dmFucEVnblQ5bmVacEZLeU1sNFdXZ3ZMRFdJVnBHdkY5UmV2dWI2UGRsVy1EUjNDNFdQbDA3VnFBMEp0azA4RkJRODRBS1ZJQ0ptRHY3UlB1N1JXME1tRGdJeXg1WWMtMTZkMTlEUkxJa3B0a2tSV1VqVGc1WjZ2NEs2S0g0SFlibEd2S2VVWmNKMDJjdmZsVm8yc0k3a1czN2ViVDZaVmM?oc=5",
     "icon": "📰",
     "lr": "right"
+  },
+  {
+    "id": "g13a825267ea5",
+    "type": "nl",
+    "src": "Vandaag Inside",
+    "title": "Rob Jetten deelt kerstwens: ‘Dat lijkt me een heel goed voornemen voor het komende jaar’ - Vandaag Inside",
+    "date": "2026-12-24",
+    "sent": "p",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVVRKakdPRU5EdkU3Ri1SYThYUU1TLVhLazNnNWFEbnBJSUppVFFuQWdZYVNBQnhCbmRwNnloZ3lkdkd0aEVuSjJXN3hHWGlpdHF1aHE1WmdMMEpJSWhNVGt3NnNFRThSZjRmR3BNWE1mdE8zUm9oQ2Z1aUxoZURnM1hjdGRMcUZlOTM4b3FpUjZsV2xoN0M4Ukk0X19OSmFPX3lZYzI4UlBuWUNyYWp0TFdVZnFOWm9hUWJvRkJvNzZMNkJWWWJ3RWV3OHRXR0ZqUjBISThZM29YNE5p?oc=5",
+    "icon": "📰"
   },
   {
     "id": "g01fd1bdaaba1",
@@ -526,6 +566,16 @@
     "date": "2026-12-22",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ0R4dkZCX3dobzR4REZ0eG5DVmdHMFVRcXI2QXRpbUQ1amk1VnVsMjZsNDhUQ3dlSU1JbEw3SUJDdG5DenFwcXlrQkUwdFJZWUUycHctenoyalZqdHFzbjNRbERTYnRvUzhMVXdPLTlQY095emN3dkQ5dEVGdDZwRjdObHMxcDJHbEJocXdYcVFRb3pBekdJcEhwRFBxTkVta0RJQWxfc3ZveDlzRXRTVg?oc=5",
+    "icon": "📰"
+  },
+  {
+    "id": "g4de08718ccd5",
+    "type": "nl",
+    "src": "AD.nl",
+    "title": "De ‘bad bill’ is een feit: nu moet het kabinet proberen de schade te beperken - AD.nl",
+    "date": "2026-12-22",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQN0lCbHV2UFFUaFctRnVSeUVGVGVtTjZZZ1ViOEJmVFpCSExQcXJiZVkyczZIaWJmQl9uNElTbFpPSjZ6ZzV2OEtjazJma0xqSVhfU1REQkREamtuRXBieGd2bVdSNjMydjlPOGFUTklaT3hQYWNDZG00b190UXhGWXBlTDU2QzFNdkotcVVyR19CbzZMVTZyMHBpS0xXaVdteXF1cnFsdVZwMHdpVDlMbA?oc=5",
     "icon": "📰"
   },
   {
@@ -3907,6 +3957,16 @@
     "date": "2026-12-08",
     "sent": "u",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb3VtaXVyUlFVblJVUDh1bkdCdjFhNHQtVEo5ZkpkUmZBUW1xOF9pNlZhYk11anFycjJLa2Q3QVpuVXpKNU5UQ0JCTFBMY0NvbFliNGNnaFlfSTdwN2NHVEF3Y09mSVRQZzAwcjlkRjhLOVF6MWdDMno0Wmd3U09rR0I5N0J4dWlIdFpMX1cxZkpUUjVNMGhVMm5BcXFvSGVrZy12VWYzLW52RkxkV3FobW5PMGdKVTBxZFJMb19RWVM?oc=5",
+    "flag": "🌍"
+  },
+  {
+    "id": "g4bcfb43f9232",
+    "type": "intl",
+    "src": "out.tv",
+    "title": "The Netherlands’ first openly gay prime minister makes visibility his mission - out.tv",
+    "date": "2026-12-08",
+    "sent": "u",
+    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYlJjWmJCbE56akRrenVUelFrOE50cjVLS2JYTVcxUnlraEVCb0dfeFdRdi0zakFqWTVMM29sZ0hGUE1JclpPUnFsd3BkVmdEVUFKQ0lCZF9sTjVaVnJySkx5cmhvUk02SzEtSk9jUC02Rkt2Yy0wYU13OFJFazhqakZOR0V6NzNycmFaMFlqZWI5Y1JkQlBxMm9tN0lwVFEwTXljR3h3VFN4QQ?oc=5",
     "flag": "🌍"
   },
   {
